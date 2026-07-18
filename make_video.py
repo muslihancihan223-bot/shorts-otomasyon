@@ -1,52 +1,233 @@
-[
-  "Your brain uses about 20 percent of your body's total energy, even though it only makes up 2 percent of your body weight. Right now, just watching this video, your brain is burning calories faster than any other organ.",
-  "Psychologists found that people who talk to themselves out loud are not crazy. Self-talk actually improves focus, memory and problem solving. The smartest people you know probably do it when nobody is watching.",
-  "Your brain physically cannot tell the difference between a real experience and a vividly imagined one. That's why athletes visualize winning, and why your heart races during a scary movie even though you know it's fake.",
-  "If you can't sleep at night, it might be because your brain treats your bed as a thinking zone. Psychologists say if you lie awake for more than 20 minutes, you should get up, or your brain learns that bed means worry.",
-  "The average person makes about 35,000 decisions every single day. That's why by evening, choosing what to watch feels impossible. It's called decision fatigue, and your willpower is literally a limited resource.",
-  "Studies show that your brain rewards you for gossip. Hearing secrets about others activates the same pleasure centers as food and money. Evolution wired us this way because information about the tribe meant survival.",
-  "People remember the beginning and the end of events far better than the middle. It's called the serial position effect. That's why job interviews are won in the first and last two minutes.",
-  "Your memory is not a recording. Every time you remember something, your brain rebuilds the memory from scratch and changes small details. Some of your favorite childhood memories may have never happened the way you think.",
-  "Psychologists discovered that buying experiences makes people happier than buying things. A trip becomes a better story every year, while a new phone becomes boring in about two months.",
-  "The fastest way to make someone like you is to ask them questions about themselves. Talking about ourselves activates the same brain regions as eating good food. Great listeners are remembered as great talkers.",
-  "Your brain has a negativity bias. One insult can outweigh ten compliments because your ancestors survived by remembering threats, not praise. You are literally wired to overthink criticism.",
-  "If you write down your worries for five minutes before an exam or interview, your performance improves. Scientists call it offloading. Your brain stops using energy to hold the fear and uses it to think instead.",
-  "Smiling, even a fake smile, can trick your brain into feeling slightly happier. The facial muscles send feedback signals that lower stress hormones. Your face doesn't just show emotions, it creates them.",
-  "The human brain is more creative when it's tired. That's why your best ideas show up in the shower at midnight. A tired brain filters less, so unusual connections slip through.",
-  "People who swear more are often more honest, according to research. Swearing is linked to emotional transparency. The person who never curses might be filtering a lot more than words.",
-  "Your brain keeps working on unsolved problems even after you stop thinking about them. It's called the Zeigarnik effect. That's why answers suddenly appear hours later, out of nowhere.",
-  "Eye contact of more than about four seconds with a stranger triggers either connection or threat. There is almost no in-between. That's why long eye contact feels either romantic or terrifying.",
-  "Being ignored activates the same brain regions as physical pain. Scientists found that rejection literally hurts. Painkillers have even been shown to reduce the sting of social exclusion.",
-  "Your brain makes up about 40 percent of what you see. Your eyes only capture fragments, and your mind fills in the rest based on expectations. Two people can look at the same thing and honestly see different worlds.",
-  "If you want to remember something forever, teach it to someone else. Explaining forces your brain to reorganize information deeply. This is why teachers often learn more than students.",
-  "Loneliness is more dangerous to your health than smoking 15 cigarettes a day, according to long-term studies. Human connection isn't a luxury. Your body treats it as a biological need.",
-  "The color red makes people act faster but think less accurately. That's why sale signs and warning labels are red. Your attention gets hijacked before your logic wakes up.",
-  "People underestimate how much others like them after a first conversation. Psychologists call it the liking gap. The person you think you bored probably walked away thinking you were great.",
-  "Music gives you chills because your brain releases dopamine when a song violates and then satisfies your expectations. Your favorite drop is literally a chemical reward for being surprised correctly.",
-  "Your brain decides whether it trusts someone within about one tenth of a second of seeing their face. Everything after that first impression is mostly your logic writing excuses for a decision already made.",
-  "Doing nothing is not wasted time. Your brain's default mode network, active during daydreaming, is where self-reflection and creativity happen. Boredom is a feature, not a bug.",
-  "Holding a warm drink makes you judge people as warmer and friendlier. Physical warmth and emotional warmth share brain circuits. Coffee meetings work for a reason.",
-  "The more you try to suppress a thought, the stronger it comes back. Psychologists call it the white bear effect. Try not to think of a white bear right now. Exactly.",
-  "People are more honest when they are tired, and more likely to lie in the afternoon than in the morning. Self-control runs out during the day, and honesty takes effort.",
-  "Your brain replays embarrassing memories at random because it tags them as important survival lessons. That cringe moment from years ago isn't haunting you. Your brain thinks it's protecting you.",
-  "Speaking in a second language makes people more rational. Decisions made in a foreign language carry less emotional weight, so the logical option feels easier to choose.",
-  "The average person spends about one third of their waking hours mind-wandering. And research shows a wandering mind is usually a less happy mind. Attention is one of the strongest predictors of happiness.",
-  "If a task takes less than two minutes, doing it immediately changes your brain's relationship with procrastination. Small completed tasks release dopamine, which fuels starting the next one.",
-  "Handwriting notes beats typing for memory. Writing is slower, so your brain is forced to summarize and process instead of copying. Slower input, deeper storage.",
-  "Your pupils dilate when you look at someone you love, and people unconsciously find dilated pupils more attractive. Your eyes leak your feelings before your words do.",
-  "Anger feels powerful, but it makes people measurably worse at spotting lies and risks. A calm person in a negotiation isn't just polite. They're seeing more of the board.",
-  "Nostalgia is a built-in antidepressant. Remembering good moments raises optimism and even makes rooms feel physically warmer. Your brain stores sunshine for cloudy days.",
-  "Around 95 percent of your decisions are made by your unconscious mind before your conscious brain writes the explanation. You are mostly a passenger who believes he's driving.",
-  "Naming your emotions reduces their power. Brain scans show that saying I feel anxious calms the amygdala. Feelings you can label are feelings you can manage.",
-  "Multitasking is a myth. Your brain just switches rapidly between tasks, losing up to 40 percent efficiency each time. The people who seem to do everything at once are just switching faster and burning out sooner.",
-  "We judge ourselves by our intentions but others by their actions. Psychologists call it the fundamental attribution error. Everyone is the hero of their own story, including the person who just cut you off.",
-  "Your attention span isn't broken. It's being trained. Every quick swipe teaches your brain that focus should be effortless. Deep focus is now a skill that compounds like money.",
-  "Small acts of kindness boost the giver's mood more than the receiver's. Helping others activates reward circuits stronger than treating yourself. Generosity is secretly selfish, and that's fine.",
-  "The brain treats your future self like a stranger. That's why saving money and starting diets feel like favors for someone else. People shown aged photos of themselves instantly save more.",
-  "Silence is not empty for your brain. Two minutes of silence lowers blood pressure more than relaxing music. In a world of noise, quiet is a performance enhancer.",
-  "Your gut produces about 90 percent of your body's serotonin. That's why stress hits your stomach and why food changes your mood. Your second brain lives in your belly.",
-  "Reading fiction measurably increases empathy. Living inside a character's head trains the same brain circuits you use to understand real people. Novels are flight simulators for human connection.",
-  "People perform better when someone believes in them, even if nothing else changes. It's called the Pygmalion effect. Expectations are invisible instructions, and we all follow them.",
-  "Laughing with someone synchronizes your brain waves with theirs. Shared laughter is one of the fastest bonding tools humans have. Inside jokes are literally shared neural patterns.",
-  "Your brain rewards progress, not completion. Crossing off small steps releases more total dopamine than finishing one giant task. Break big goals into visible pieces and you hack your own motivation."
+"""
+Otomatik YouTube Shorts uretici
+- facts.json'dan gunun fact'ini secer
+- edge-tts ile seslendirir (kelime zamanlamalariyla)
+- Pexels'ten dikey arkaplan videosu indirir (yoksa gradyan uretir)
+- ffmpeg ile 1080x1920 video olusturur, altyazilari gomer
+- YouTube Data API ile yukler
+"""
+
+import asyncio
+import datetime
+import json
+import os
+import random
+import subprocess
+import sys
+
+import requests
+
+VOICE = "en-US-ChristopherNeural"
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+PEXELS_QUERIES = [
+    "dark abstract background", "ink in water", "neon light abstract",
+    "clouds timelapse", "ocean waves aerial", "smoke black background",
+    "rain window night", "space nebula", "forest fog aerial",
 ]
+
+
+def log(msg):
+    print(f"[shorts] {msg}", flush=True)
+
+
+def pick_fact():
+    with open("facts.json", encoding="utf-8") as f:
+        facts = json.load(f)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    slot = 0 if now.hour < 15 else 1
+    idx = (now.timetuple().tm_yday * 2 + slot) % len(facts)
+    log(f"Fact #{idx} secildi ({len(facts)} fact icinde)")
+    return facts[idx]
+
+
+async def tts(text):
+    """Ses dosyasi uret + kelime zamanlamalarini dondur (saniye cinsinden)."""
+    import edge_tts
+
+    communicate = edge_tts.Communicate(text, VOICE, rate="+4%")
+    words = []
+    with open("voice.mp3", "wb") as f:
+        async for chunk in communicate.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                words.append({
+                    "start": chunk["offset"] / 10_000_000,
+                    "end": (chunk["offset"] + chunk["duration"]) / 10_000_000,
+                    "text": chunk["text"],
+                })
+    return words
+
+
+def audio_duration(path):
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=noprint_wrappers=1:nokey=1", path],
+        capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+def download_background(duration):
+    """Pexels'ten dikey video indir; olmazsa None dondur."""
+    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if not key:
+        log("PEXELS_API_KEY yok, gradyan arkaplan kullanilacak")
+        return None
+    try:
+        query = random.choice(PEXELS_QUERIES)
+        log(f"Pexels aramasi: {query}")
+        r = requests.get(
+            "https://api.pexels.com/videos/search",
+            headers={"Authorization": key},
+            params={"query": query, "orientation": "portrait", "per_page": 15},
+            timeout=30)
+        r.raise_for_status()
+        videos = r.json().get("videos", [])
+        if not videos:
+            return None
+        video = random.choice(videos)
+        files = sorted(video["video_files"], key=lambda x: x.get("height") or 0,
+                       reverse=True)
+        url = files[0]["link"]
+        log("Arkaplan indiriliyor...")
+        with requests.get(url, stream=True, timeout=120) as resp:
+            resp.raise_for_status()
+            with open("bg.mp4", "wb") as f:
+                for chunk in resp.iter_content(chunk_size=1 << 20):
+                    f.write(chunk)
+        return "bg.mp4"
+    except Exception as e:
+        log(f"Pexels hatasi ({e}), gradyan arkaplana geciliyor")
+        return None
+
+
+def ass_time(t):
+    h = int(t // 3600)
+    m = int((t % 3600) // 60)
+    s = t % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+
+
+def build_subtitles(words, chunk_size=3):
+    """Kelimeleri 3'erli gruplayip ASS altyazi dosyasi uret."""
+    header = """[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines = []
+    for i in range(0, len(words), chunk_size):
+        group = words[i:i + chunk_size]
+        start = group[0]["start"]
+        end = group[-1]["end"] + 0.08
+        text = " ".join(w["text"] for w in group).upper()
+        text = text.replace("{", "").replace("}", "")
+        lines.append(
+            f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}")
+    with open("subs.ass", "w", encoding="utf-8") as f:
+        f.write(header + "\n".join(lines) + "\n")
+
+
+def render(bg, duration):
+    total = duration + 0.6
+    if bg:
+        inputs = ["-stream_loop", "-1", "-i", bg]
+        vf = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,"
+              "crop=1080:1920,eq=brightness=-0.08:saturation=0.9,"
+              "ass=subs.ass[v]")
+    else:
+        inputs = ["-f", "lavfi", "-i",
+                  "color=c=0x0d0d1a:s=1080x1920:r=30"]
+        vf = "[0:v]ass=subs.ass[v]"
+    cmd = ["ffmpeg", "-y", *inputs, "-i", "voice.mp3",
+           "-filter_complex", vf, "-map", "[v]", "-map", "1:a",
+           "-t", f"{total:.2f}",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+           "-movflags", "+faststart", "output.mp4"]
+    log("Video render ediliyor...")
+    subprocess.run(cmd, check=True)
+    log("Render tamam: output.mp4")
+
+
+def make_title(text):
+    words = text.split()
+    title = ""
+    for w in words:
+        if len(title) + len(w) + 1 > 70:
+            break
+        title = (title + " " + w).strip()
+    title = title.rstrip(",.;:") + "... 🤯 #Shorts"
+    return title[:100]
+
+
+def upload(fact_text):
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
+
+    creds = Credentials(
+        token=None,
+        refresh_token=os.environ["REFRESH_TOKEN"].strip(),
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=os.environ["CLIENT_ID"].strip(),
+        client_secret=os.environ["CLIENT_SECRET"].strip(),
+        scopes=SCOPES)
+    youtube = build("youtube", "v3", credentials=creds)
+
+    body = {
+        "snippet": {
+            "title": make_title(fact_text),
+            "description": fact_text +
+            "\n\n#shorts #psychology #facts #didyouknow #psychologyfacts",
+            "tags": ["shorts", "psychology", "facts", "did you know",
+                     "psychology facts", "brain facts"],
+            "categoryId": "27",
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en-US",
+        },
+        "status": {
+            "privacyStatus": "public",
+            "selfDeclaredMadeForKids": False,
+        },
+    }
+    log("YouTube'a yukleniyor...")
+    media = MediaFileUpload("output.mp4", chunksize=-1, resumable=True,
+                            mimetype="video/mp4")
+    request = youtube.videos().insert(
+        part="snippet,status", body=body, media_body=media)
+    response = None
+    while response is None:
+        status, response = request.next_chunk()
+        if status:
+            log(f"Yukleme: %{int(status.progress() * 100)}")
+    log(f"YUKLENDI ✅  Video ID: {response['id']}")
+    log(f"Link: https://youtube.com/shorts/{response['id']}")
+    priv = response.get("status", {}).get("privacyStatus")
+    log(f"Gizlilik durumu: {priv}")
+
+
+def main():
+    fact = pick_fact()
+    log(f"Metin: {fact[:80]}...")
+    words = asyncio.run(tts(fact))
+    if not words:
+        log("HATA: TTS kelime zamanlamasi donmedi")
+        sys.exit(1)
+    dur = audio_duration("voice.mp3")
+    log(f"Ses suresi: {dur:.1f}s, {len(words)} kelime")
+    bg = download_background(dur)
+    build_subtitles(words)
+    render(bg, dur)
+    upload(fact)
+
+
+if __name__ == "__main__":
+    main()

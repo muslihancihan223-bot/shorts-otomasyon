@@ -1,33 +1,15 @@
-"""
-Bu script SADECE BIR KEZ kendi bilgisayarinda calistirilir.
-YouTube hesabina giris yapip GitHub'a koyacagimiz REFRESH_TOKEN'i uretir.
+# Shorts Otomasyon
 
-Kullanim:
-  pip install google-auth-oauthlib
-  python get_token.py
-"""
+Tam otomatik YouTube Shorts uretim sistemi.
 
-from google_auth_oauthlib.flow import InstalledAppFlow
+**Akis:** facts.json -> edge-tts seslendirme -> Pexels arkaplan -> ffmpeg render -> YouTube upload
 
-print("Google Cloud'daki OAuth istemci bilgilerini gir.")
-client_id = input("Client ID: ").strip()
-client_secret = input("Client Secret: ").strip()
+**Zamanlama:** Her gun 14:00 ve 20:00 (TR) — `.github/workflows/daily.yml`
 
-config = {
-    "installed": {
-        "client_id": client_id,
-        "client_secret": client_secret,
-        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-        "token_uri": "https://oauth2.googleapis.com/token",
-        "redirect_uris": ["http://localhost"],
-    }
-}
+**Gerekli Secrets (Settings -> Secrets and variables -> Actions):**
+- `CLIENT_ID` — Google OAuth istemci kimligi
+- `CLIENT_SECRET` — Google OAuth istemci sirri
+- `REFRESH_TOKEN` — `get_token.py` ile uretilir
+- `PEXELS_API_KEY` — pexels.com/api adresinden ucretsiz
 
-flow = InstalledAppFlow.from_client_config(
-    config, scopes=["https://www.googleapis.com/auth/youtube.upload"])
-creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
-
-print("\n" + "=" * 60)
-print("REFRESH TOKEN (bunu GitHub Secrets'a REFRESH_TOKEN olarak ekle):")
-print(creds.refresh_token)
-print("=" * 60)
+**Manuel test:** Actions sekmesi -> "Gunluk Shorts Uret ve Yukle" -> Run workflow

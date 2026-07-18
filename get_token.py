@@ -1,43 +1,33 @@
-name: Gunluk Shorts Uret ve Yukle
+"""
+Bu script SADECE BIR KEZ kendi bilgisayarinda calistirilir.
+YouTube hesabina giris yapip GitHub'a koyacagimiz REFRESH_TOKEN'i uretir.
 
-on:
-  workflow_dispatch:      # Manuel calistirma butonu (test icin)
-  schedule:
-    - cron: "0 11 * * *"  # Her gun 14:00 TR saati
-    - cron: "0 17 * * *"  # Her gun 20:00 TR saati
+Kullanim:
+  pip install google-auth-oauthlib
+  python get_token.py
+"""
 
-jobs:
-  make-short:
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
-    steps:
-      - name: Kodu indir
-        uses: actions/checkout@v4
+from google_auth_oauthlib.flow import InstalledAppFlow
 
-      - name: Python kur
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+print("Google Cloud'daki OAuth istemci bilgilerini gir.")
+client_id = input("Client ID: ").strip()
+client_secret = input("Client Secret: ").strip()
 
-      - name: ffmpeg ve fontlari kur
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+config = {
+    "installed": {
+        "client_id": client_id,
+        "client_secret": client_secret,
+        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+        "token_uri": "https://oauth2.googleapis.com/token",
+        "redirect_uris": ["http://localhost"],
+    }
+}
 
-      - name: Python paketlerini kur
-        run: pip install -q -r requirements.txt
+flow = InstalledAppFlow.from_client_config(
+    config, scopes=["https://www.googleapis.com/auth/youtube.upload"])
+creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
 
-      - name: Video uret ve yukle
-        env:
-          CLIENT_ID: ${{ secrets.CLIENT_ID }}
-          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
-          REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python make_video.py
-
-      - name: Videoyu artefakt olarak sakla (kontrol icin)
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: video
-          path: output.mp4
-          if-no-files-found: ignore
-          retention-days: 3
+print("\n" + "=" * 60)
+print("REFRESH TOKEN (bunu GitHub Secrets'a REFRESH_TOKEN olarak ekle):")
+print(creds.refresh_token)
+print("=" * 60)
