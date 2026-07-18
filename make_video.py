@@ -59,6 +59,22 @@ async def tts(text):
     return words
 
 
+def estimate_words(text, duration):
+    """TTS kelime zamanlamasi vermezse: sureyi kelimelere esit dagit."""
+    tokens = text.split()
+    if not tokens:
+        return []
+    start_pad, end_pad = 0.15, 0.25
+    usable = max(duration - start_pad - end_pad, 1.0)
+    per = usable / len(tokens)
+    words = []
+    t = start_pad
+    for tok in tokens:
+        words.append({"start": t, "end": t + per, "text": tok})
+        t += per
+    return words
+
+
 def audio_duration(path):
     out = subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -218,10 +234,13 @@ def main():
     fact = pick_fact()
     log(f"Metin: {fact[:80]}...")
     words = asyncio.run(tts(fact))
-    if not words:
-        log("HATA: TTS kelime zamanlamasi donmedi")
-        sys.exit(1)
     dur = audio_duration("voice.mp3")
+    if not words:
+        log("TTS kelime zamanlamasi gelmedi, tahmini zamanlama kullaniliyor")
+        words = estimate_words(fact, dur)
+    if not words:
+        log("HATA: altyazi uretilemedi")
+        sys.exit(1)
     log(f"Ses suresi: {dur:.1f}s, {len(words)} kelime")
     bg = download_background(dur)
     build_subtitles(words)
