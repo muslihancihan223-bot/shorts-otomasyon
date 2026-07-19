@@ -1,252 +1,326 @@
+# -*- coding: utf-8 -*-
 """
-Otomatik YouTube Shorts uretici
-- facts.json'dan gunun fact'ini secer
-- edge-tts ile seslendirir (kelime zamanlamalariyla)
-- Pexels'ten dikey arkaplan videosu indirir (yoksa gradyan uretir)
-- ffmpeg ile 1080x1920 video olusturur, altyazilari gomer
-- YouTube Data API ile yukler
+Shorts Otomasyon v2 - Trend konulu mini-hikaye (kisa film) sistemi
+Akis:
+  1) state.json'da bekleyen Part 2 var mi? Varsa onu uret (aksam videosu).
+  2) Yoksa trending.py ile gunun trend konusunu al.
+  3) Gemini ile hook -> gerilim -> cliffhanger yapisinda senaryo uret (JSON).
+     Senaryo uzunsa Gemini 2 bolume boler: Part 1 simdi, Part 2 state.json'a.
+  4) edge-tts seslendirme (en-US-ChristopherNeural) + kelime zamanlamali ASS altyazi.
+  5) Pexels dikey arkaplan (yoksa koyu gradyan) + ffmpeg 1080x1920 render.
+  6) YouTube'a public upload (kategori 27).
+Yedekler: trend yoksa / Gemini hata verirse eski facts.json davranisina doner.
 """
-
+import os
+import sys
+import json
+import re
+import math
+import random
 import asyncio
 import datetime
-import json
-import os
-import random
 import subprocess
-import sys
+import urllib.request
+import urllib.parse
 
-import requests
+ROOT = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(ROOT, "state.json")
+FACTS_FILE = os.path.join(ROOT, "facts.json")
+WORK = os.path.join(ROOT, "out")
+os.makedirs(WORK, exist_ok=True)
 
 VOICE = "en-US-ChristopherNeural"
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
-PEXELS_QUERIES = [
-    "dark abstract background", "ink in water", "neon light abstract",
-    "clouds timelapse", "ocean waves aerial", "smoke black background",
-    "rain window night", "space nebula", "forest fog aerial",
-]
+MAX_PART_WORDS = 135   # ~55 saniye konusma
+GEMINI_MODEL = "gemini-2.5-flash"
 
+# ---------------------------------------------------------------- state
+def load_state():
+    try:
+        with open(STATE_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {"pending": None}
 
-def log(msg):
-    print(f"[shorts] {msg}", flush=True)
+def save_state(st):
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=2)
 
+# ---------------------------------------------------------------- gemini
+def gemini(prompt):
+    key = os.environ["GEMINI_API_KEY"]
+    url = ("https://generativelanguage.googleapis.com/v1beta/models/"
+           + GEMINI_MODEL + ":generateContent?key=" + key)
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 1200},
+    }
+    req = urllib.request.Request(
+        url, data=json.dumps(body).encode("utf-8"),
+        headers={"Content-Type": "application/json"})
+    data = json.loads(urllib.request.urlopen(req, timeout=90).read())
+    return data["candidates"][0]["content"]["parts"][0]["text"]
 
-def pick_fact():
-    with open("facts.json", encoding="utf-8") as f:
+def parse_json_block(text):
+    text = re.sub(r"```json|```", "", text).strip()
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("JSON bulunamadi")
+    return json.loads(m.group(0))
+
+def make_story(topic):
+    """Gemini'den mini-hikaye senaryosu ister. parts: 1 veya 2 metin."""
+    prompt = (
+        "You are a viral YouTube Shorts scriptwriter. Write a gripping mini-story "
+        "(short film style narration) about this trending topic:\n\n"
+        "TOPIC: " + topic + "\n\n"
+        "Rules:\n"
+        "- Spoken English, energetic, simple words.\n"
+        "- First sentence must be a strong hook that stops the scroll.\n"
+        "- Build tension, reveal something surprising.\n"
+        "- Each part must be 100-" + str(MAX_PART_WORDS) + " words (about 50 seconds of speech).\n"
+        "- If the story genuinely needs more depth, use EXACTLY 2 parts and make "
+        "Part 1 end on a cliffhanger sentence (do NOT resolve it). Otherwise use 1 part.\n"
+        "- No emojis inside the narration text.\n"
+        "- Family friendly, no graphic violence, no politics-bashing, no medical or financial advice.\n\n"
+        "Return ONLY valid JSON, nothing else:\n"
+        "{\n"
+        '  "title": "clickbaity but honest title, max 70 chars",\n'
+        '  "visual_query": "2-3 English words for stock footage search",\n'
+        '  "hashtags": ["#shorts", "... 3 more relevant tags"],\n'
+        '  "parts": ["part 1 narration", "part 2 narration (only if needed)"]\n'
+        "}"
+    )
+    story = parse_json_block(gemini(prompt))
+    # guvenlik: alanlari dogrula
+    assert story.get("title") and story.get("parts"), "eksik alan"
+    story["parts"] = [p.strip() for p in story["parts"] if p and p.strip()][:2]
+    story.setdefault("visual_query", "cinematic city night")
+    story.setdefault("hashtags", ["#shorts"])
+    return story
+
+# ---------------------------------------------------------------- yedek: facts.json
+def fallback_fact():
+    with open(FACTS_FILE, "r", encoding="utf-8") as f:
         facts = json.load(f)
-    now = datetime.datetime.now(datetime.timezone.utc)
-    slot = 0 if now.hour < 15 else 1
+    now = datetime.datetime.utcnow()
+    slot = 0 if now.hour < 14 else 1
     idx = (now.timetuple().tm_yday * 2 + slot) % len(facts)
-    log(f"Fact #{idx} secildi ({len(facts)} fact icinde)")
-    return facts[idx]
+    fact = facts[idx]
+    return {
+        "title": "Psychology Fact You Didn't Know 🧠 #" + str(idx + 1),
+        "visual_query": "abstract brain dark",
+        "hashtags": ["#shorts", "#psychology", "#facts", "#didyouknow"],
+        "parts": [fact],
+    }
 
-
-async def tts(text):
-    """Ses dosyasi uret + kelime zamanlamalarini dondur (saniye cinsinden)."""
+# ---------------------------------------------------------------- tts
+async def _tts_async(text, mp3_path):
     import edge_tts
-
-    communicate = edge_tts.Communicate(text, VOICE, rate="+4%")
     words = []
-    with open("voice.mp3", "wb") as f:
-        async for chunk in communicate.stream():
+    com = edge_tts.Communicate(text, VOICE)
+    with open(mp3_path, "wb") as f:
+        async for chunk in com.stream():
             if chunk["type"] == "audio":
                 f.write(chunk["data"])
             elif chunk["type"] == "WordBoundary":
                 words.append({
-                    "start": chunk["offset"] / 10_000_000,
-                    "end": (chunk["offset"] + chunk["duration"]) / 10_000_000,
-                    "text": chunk["text"],
+                    "start": chunk["offset"] / 1e7,
+                    "dur": chunk["duration"] / 1e7,
+                    "word": chunk["text"],
                 })
     return words
 
+def tts(text, mp3_path):
+    words = asyncio.run(_tts_async(text, mp3_path))
+    dur = media_duration(mp3_path)
+    if not words:  # kelime zamanlamasi gelmezse esit dagit
+        toks = text.split()
+        step = dur / max(len(toks), 1)
+        words = [{"start": i * step, "dur": step, "word": w}
+                 for i, w in enumerate(toks)]
+    return words, dur
 
-def estimate_words(text, duration):
-    """TTS kelime zamanlamasi vermezse: sureyi kelimelere esit dagit."""
-    tokens = text.split()
-    if not tokens:
-        return []
-    start_pad, end_pad = 0.15, 0.25
-    usable = max(duration - start_pad - end_pad, 1.0)
-    per = usable / len(tokens)
-    words = []
-    t = start_pad
-    for tok in tokens:
-        words.append({"start": t, "end": t + per, "text": tok})
-        t += per
-    return words
+def media_duration(path):
+    out = subprocess.check_output([
+        "ffprobe", "-v", "quiet", "-show_entries", "format=duration",
+        "-of", "csv=p=0", path])
+    return float(out.strip())
 
-
-def audio_duration(path):
-    out = subprocess.run(
-        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
-         "-of", "default=noprint_wrappers=1:nokey=1", path],
-        capture_output=True, text=True, check=True)
-    return float(out.stdout.strip())
-
-
-def download_background(duration):
-    """Pexels'ten dikey video indir; olmazsa None dondur."""
-    key = os.environ.get("PEXELS_API_KEY", "").strip()
-    if not key:
-        log("PEXELS_API_KEY yok, gradyan arkaplan kullanilacak")
-        return None
-    try:
-        query = random.choice(PEXELS_QUERIES)
-        log(f"Pexels aramasi: {query}")
-        r = requests.get(
-            "https://api.pexels.com/videos/search",
-            headers={"Authorization": key},
-            params={"query": query, "orientation": "portrait", "per_page": 15},
-            timeout=30)
-        r.raise_for_status()
-        videos = r.json().get("videos", [])
-        if not videos:
-            return None
-        video = random.choice(videos)
-        files = sorted(video["video_files"], key=lambda x: x.get("height") or 0,
-                       reverse=True)
-        url = files[0]["link"]
-        log("Arkaplan indiriliyor...")
-        with requests.get(url, stream=True, timeout=120) as resp:
-            resp.raise_for_status()
-            with open("bg.mp4", "wb") as f:
-                for chunk in resp.iter_content(chunk_size=1 << 20):
-                    f.write(chunk)
-        return "bg.mp4"
-    except Exception as e:
-        log(f"Pexels hatasi ({e}), gradyan arkaplana geciliyor")
-        return None
-
-
-def ass_time(t):
-    h = int(t // 3600)
-    m = int((t % 3600) // 60)
-    s = t % 60
-    return f"{h}:{m:02d}:{s:05.2f}"
-
-
-def build_subtitles(words, chunk_size=3):
-    """Kelimeleri 3'erli gruplayip ASS altyazi dosyasi uret."""
+# ---------------------------------------------------------------- altyazi (ASS)
+def build_ass(words, path):
     header = """[Script Info]
-ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
 
 [V4+ Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,2,5,60,60,0,1
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: W,Arial Black,92,&H00FFFFFF,&H00000000,&H80000000,-1,6,0,5,60,60,850
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+    def ts(t):
+        h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
+        return "%d:%02d:%05.2f" % (h, m, s)
     lines = []
-    for i in range(0, len(words), chunk_size):
-        group = words[i:i + chunk_size]
-        start = group[0]["start"]
-        end = group[-1]["end"] + 0.08
-        text = " ".join(w["text"] for w in group).upper()
-        text = text.replace("{", "").replace("}", "")
-        lines.append(
-            f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}")
-    with open("subs.ass", "w", encoding="utf-8") as f:
-        f.write(header + "\n".join(lines) + "\n")
+    # 2-3 kelimelik gruplar halinde goster (okumasi kolay)
+    i = 0
+    while i < len(words):
+        grp = words[i:i + 3]
+        start = grp[0]["start"]
+        end = grp[-1]["start"] + grp[-1]["dur"]
+        txt = " ".join(w["word"] for w in grp).upper()
+        txt = txt.replace("{", "").replace("}", "")
+        lines.append("Dialogue: 0,%s,%s,W,,0,0,0,,%s" % (ts(start), ts(end), txt))
+        i += 3
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(header + "\n".join(lines))
 
+# ---------------------------------------------------------------- arkaplan
+def pexels_bg(query, out_path):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return None
+    try:
+        url = ("https://api.pexels.com/videos/search?query="
+               + urllib.parse.quote(query)
+               + "&orientation=portrait&size=medium&per_page=8")
+        req = urllib.request.Request(url, headers={"Authorization": key})
+        data = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        vids = data.get("videos", [])
+        random.shuffle(vids)
+        for v in vids:
+            files = sorted(v.get("video_files", []),
+                           key=lambda f: f.get("height") or 0, reverse=True)
+            for vf in files:
+                if (vf.get("height") or 0) >= 1080:
+                    urllib.request.urlretrieve(vf["link"], out_path)
+                    return out_path
+        return None
+    except Exception as e:
+        print("[pexels] hata:", e)
+        return None
 
-def render(bg, duration):
-    total = duration + 0.6
+# ---------------------------------------------------------------- render
+def render(mp3, ass, bg, out_mp4, dur):
     if bg:
-        inputs = ["-stream_loop", "-1", "-i", bg]
-        vf = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,"
-              "crop=1080:1920,eq=brightness=-0.08:saturation=0.9,"
-              "ass=subs.ass[v]")
+        vin = ["-stream_loop", "-1", "-i", bg]
+        vf = ("scale=1080:1920:force_original_aspect_ratio=increase,"
+              "crop=1080:1920,setsar=1,ass=" + ass)
     else:
-        inputs = ["-f", "lavfi", "-i",
-                  "color=c=0x0d0d1a:s=1080x1920:r=30"]
-        vf = "[0:v]ass=subs.ass[v]"
-    cmd = ["ffmpeg", "-y", *inputs, "-i", "voice.mp3",
-           "-filter_complex", vf, "-map", "[v]", "-map", "1:a",
-           "-t", f"{total:.2f}",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-           "-movflags", "+faststart", "output.mp4"]
-    log("Video render ediliyor...")
-    subprocess.run(cmd, check=True)
-    log("Render tamam: output.mp4")
+        vin = ["-f", "lavfi", "-i",
+               "color=c=0x0d0d1a:s=1080x1920:d=" + str(math.ceil(dur))]
+        vf = "setsar=1,ass=" + ass
+    cmd = (["ffmpeg", "-y"] + vin + ["-i", mp3,
+           "-t", "%.2f" % (dur + 0.3),
+           "-vf", vf,
+           "-map", "0:v", "-map", "1:a",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+           "-pix_fmt", "yuv420p", "-r", "30",
+           "-c:a", "aac", "-b:a", "192k",
+           "-shortest", out_mp4])
+    subprocess.check_call(cmd)
 
-
-def make_title(text):
-    words = text.split()
-    title = ""
-    for w in words:
-        if len(title) + len(w) + 1 > 70:
-            break
-        title = (title + " " + w).strip()
-    title = title.rstrip(",.;:") + "... 🤯 #Shorts"
-    return title[:100]
-
-
-def upload(fact_text):
+# ---------------------------------------------------------------- youtube
+def upload(video_path, title, description, tags):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
-
     creds = Credentials(
-        token=None,
-        refresh_token=os.environ["REFRESH_TOKEN"].strip(),
+        None,
+        refresh_token=os.environ["REFRESH_TOKEN"],
+        client_id=os.environ["CLIENT_ID"],
+        client_secret=os.environ["CLIENT_SECRET"],
         token_uri="https://oauth2.googleapis.com/token",
-        client_id=os.environ["CLIENT_ID"].strip(),
-        client_secret=os.environ["CLIENT_SECRET"].strip(),
-        scopes=SCOPES)
-    youtube = build("youtube", "v3", credentials=creds)
-
+    )
+    yt = build("youtube", "v3", credentials=creds)
     body = {
         "snippet": {
-            "title": make_title(fact_text),
-            "description": fact_text +
-            "\n\n#shorts #psychology #facts #didyouknow #psychologyfacts",
-            "tags": ["shorts", "psychology", "facts", "did you know",
-                     "psychology facts", "brain facts"],
+            "title": title[:100],
+            "description": description,
+            "tags": [t.lstrip("#") for t in tags],
             "categoryId": "27",
-            "defaultLanguage": "en",
-            "defaultAudioLanguage": "en-US",
         },
-        "status": {
-            "privacyStatus": "public",
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
     }
-    log("YouTube'a yukleniyor...")
-    media = MediaFileUpload("output.mp4", chunksize=-1, resumable=True,
-                            mimetype="video/mp4")
-    request = youtube.videos().insert(
-        part="snippet,status", body=body, media_body=media)
-    response = None
-    while response is None:
-        status, response = request.next_chunk()
-        if status:
-            log(f"Yukleme: %{int(status.progress() * 100)}")
-    log(f"YUKLENDI ✅  Video ID: {response['id']}")
-    log(f"Link: https://youtube.com/shorts/{response['id']}")
-    priv = response.get("status", {}).get("privacyStatus")
-    log(f"Gizlilik durumu: {priv}")
+    media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+    print("[youtube] yuklendi:", "https://youtube.com/shorts/" + resp["id"])
+    return resp["id"]
 
-
+# ---------------------------------------------------------------- ana akis
 def main():
-    fact = pick_fact()
-    log(f"Metin: {fact[:80]}...")
-    words = asyncio.run(tts(fact))
-    dur = audio_duration("voice.mp3")
-    if not words:
-        log("TTS kelime zamanlamasi gelmedi, tahmini zamanlama kullaniliyor")
-        words = estimate_words(fact, dur)
-    if not words:
-        log("HATA: altyazi uretilemedi")
-        sys.exit(1)
-    log(f"Ses suresi: {dur:.1f}s, {len(words)} kelime")
-    bg = download_background(dur)
-    build_subtitles(words)
-    render(bg, dur)
-    upload(fact)
+    state = load_state()
+    pending = state.get("pending")
 
+    if pending:
+        # AKSAM MODU: bekleyen Part 2'yi uret
+        print("[main] Bekleyen Part 2 bulundu:", pending["title"])
+        text = pending["text"]
+        title = pending["title"][:88] + " | Part 2"
+        hashtags = pending.get("hashtags", ["#shorts"])
+        visual = pending.get("visual_query", "cinematic dark")
+        desc = ("Part 2 of the story! Watch Part 1 on the channel.\n\n"
+                + " ".join(hashtags))
+        state["pending"] = None
+        save_state(state)
+    else:
+        # YENI KONU MODU
+        story = None
+        try:
+            from trending import get_trending_topics
+            topics = get_trending_topics()
+            if topics:
+                topic = random.choice(topics[:5])
+                print("[main] Secilen trend:", topic)
+                story = make_story(topic)
+        except Exception as e:
+            print("[main] trend/gemini hatasi, yedege geciliyor:", e)
+        if story is None:
+            story = fallback_fact()
+
+        parts = story["parts"]
+        text = parts[0]
+        hashtags = story.get("hashtags", ["#shorts"])
+        visual = story.get("visual_query", "cinematic dark")
+
+        if len(parts) > 1:
+            # Part 2'yi state'e kaydet -> aksam videosunda uretilecek
+            state["pending"] = {
+                "title": story["title"],
+                "text": parts[1],
+                "hashtags": hashtags,
+                "visual_query": visual,
+            }
+            save_state(state)
+            title = story["title"][:88] + " | Part 1"
+            desc = ("Part 2 drops TONIGHT at 8 PM - subscribe so you don't miss it!\n\n"
+                    + " ".join(hashtags))
+        else:
+            title = story["title"][:100]
+            desc = " ".join(hashtags)
+
+    if "#shorts" not in [h.lower() for h in hashtags]:
+        hashtags.insert(0, "#shorts")
+    if "#shorts" not in title.lower() and len(title) <= 92:
+        title += " #shorts"
+
+    # --- uretim
+    mp3 = os.path.join(WORK, "voice.mp3")
+    ass = os.path.join(WORK, "subs.ass")
+    bg = os.path.join(WORK, "bg.mp4")
+    mp4 = os.path.join(WORK, "final.mp4")
+
+    words, dur = tts(text, mp3)
+    print("[main] ses suresi: %.1f sn" % dur)
+    build_ass(words, ass)
+    bg_path = pexels_bg(visual, bg)
+    render(mp3, ass, bg_path, mp4, dur)
+    upload(mp4, title, desc, hashtags)
+    print("[main] tamamlandi.")
 
 if __name__ == "__main__":
     main()
