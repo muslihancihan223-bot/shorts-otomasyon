@@ -22,6 +22,7 @@ import datetime
 import subprocess
 import urllib.request
 import urllib.parse
+import urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(ROOT, "state.json")
@@ -31,7 +32,12 @@ os.makedirs(WORK, exist_ok=True)
 
 VOICE = "en-US-ChristopherNeural"
 MAX_PART_WORDS = 135   # ~55 saniye konusma
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODELS = [
+    "gemini-2.5-flash",
+    "gemini-2.0-flash",
+    "gemini-flash-latest",
+    "gemini-1.5-flash",
+]
 
 # ---------------------------------------------------------------- state
 def load_state():
@@ -48,17 +54,33 @@ def save_state(st):
 # ---------------------------------------------------------------- gemini
 def gemini(prompt):
     key = os.environ["GEMINI_API_KEY"]
-    url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-           + GEMINI_MODEL + ":generateContent?key=" + key)
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.9, "maxOutputTokens": 1200},
     }
-    req = urllib.request.Request(
-        url, data=json.dumps(body).encode("utf-8"),
-        headers={"Content-Type": "application/json"})
-    data = json.loads(urllib.request.urlopen(req, timeout=90).read())
-    return data["candidates"][0]["content"]["parts"][0]["text"]
+    last_err = None
+    for model in GEMINI_MODELS:
+        url = ("https://generativelanguage.googleapis.com/v1beta/models/"
+               + model + ":generateContent?key=" + key)
+        req = urllib.request.Request(
+            url, data=json.dumps(body).encode("utf-8"),
+            headers={"Content-Type": "application/json"})
+        try:
+            data = json.loads(urllib.request.urlopen(req, timeout=90).read())
+            print("[gemini] model calisti:", model)
+            return data["candidates"][0]["content"]["parts"][0]["text"]
+        except urllib.error.HTTPError as e:
+            detail = ""
+            try:
+                detail = e.read().decode("utf-8", "ignore")[:200]
+            except Exception:
+                pass
+            print("[gemini] %s hata: %s %s" % (model, e, detail))
+            last_err = e
+        except Exception as e:
+            print("[gemini] %s hata: %s" % (model, e))
+            last_err = e
+    raise last_err
 
 def parse_json_block(text):
     text = re.sub(r"```json|```", "", text).strip()
@@ -185,7 +207,9 @@ def pexels_bg(query, out_path):
         url = ("https://api.pexels.com/videos/search?query="
                + urllib.parse.quote(query)
                + "&orientation=portrait&size=medium&per_page=8")
-        req = urllib.request.Request(url, headers={"Authorization": key})
+        ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        req = urllib.request.Request(
+            url, headers={"Authorization": key.strip(), "User-Agent": ua})
         data = json.loads(urllib.request.urlopen(req, timeout=30).read())
         vids = data.get("videos", [])
         random.shuffle(vids)
@@ -194,8 +218,13 @@ def pexels_bg(query, out_path):
                            key=lambda f: f.get("height") or 0, reverse=True)
             for vf in files:
                 if (vf.get("height") or 0) >= 1080:
-                    urllib.request.urlretrieve(vf["link"], out_path)
+                    dreq = urllib.request.Request(
+                        vf["link"], headers={"User-Agent": ua})
+                    with urllib.request.urlopen(dreq, timeout=120) as r, \
+                            open(out_path, "wb") as f:
+                        f.write(r.read())
                     return out_path
+        print("[pexels] uygun dikey video bulunamadi:", query)
         return None
     except Exception as e:
         print("[pexels] hata:", e)
