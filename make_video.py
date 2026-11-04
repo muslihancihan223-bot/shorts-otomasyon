@@ -1,13 +1,15 @@
 # -*- coding: utf-8 -*-
 """
-Shorts Otomasyon v5 - Trend konulu, sahne sahne HD Shorts
+Shorts Otomasyon v6 - "The Hidden Story Behind" serisi: trend konulu, sahne sahne HD Shorts
 Akis:
   1) trending.py ile gundem konularini al, hassas konulari ele.
   2) Her konu icin Wikipedia'dan kaynak bilgi topla.
   3) Claude uygun konuyu secer, yalnizca kaynaga dayanarak senaryo yazar.
      Claude yanit vermezse Gemini denenir.
-  4) Her sahneye ayri Pexels HD videosu, kelime vurgulu altyazi, ffmpeg render.
-  5) Kalite kontrolu gecerse YouTube'a public yuklenir.
+  4) Ayri bir kontrol, senaryoyu kaynaga ve kopya benzerligine gore denetler.
+  5) Her sahneye ayri Pexels HD videosu; kareler konuya uygunluk icin kontrol edilir.
+  6) Kalite kontrolu gecerse YouTube'a public yuklenir.
+DRY_RUN=1 ise video uretilir ama yuklenmez.
 Senaryo uretilemezse veya kalite yetersizse VIDEO YUKLENMEZ (calisma kirmizi biter).
 """
 import os
@@ -17,6 +19,7 @@ import re
 import math
 import time
 import random
+import base64
 import asyncio
 import subprocess
 import urllib.request
@@ -33,12 +36,15 @@ GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
 RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
 RETRY_WAITS = [15, 45]
 
-VOICES = ["en-US-ChristopherNeural", "en-US-GuyNeural", "en-US-AriaNeural", "en-US-JennyNeural"]
+VOICE = "en-US-ChristopherNeural"   # kanal kimligi icin her videoda ayni ses
+SERIES_NAME = "The Hidden Story Behind"
 VOICE_RATE = "+8%"
 
 MIN_SECONDS = 20
 MAX_SECONDS = 58
 MIN_REAL_CLIP_RATIO = 0.6
+MAX_SOURCE_OVERLAP = 0.12   # senaryonun kaynaktan birebir alinabilecek en yuksek orani
+DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 
 # Hassas konular: yanlis bilgi riski yuksek oldugu icin en basta elenir
 BLOCKED_WORDS = [
@@ -46,7 +52,7 @@ BLOCKED_WORDS = [
     "crash", "attack", "war", "bomb", "suicide", "rape", "abuse", "arrest", "charged",
     "trial", "lawsuit", "election", "vote", "ballot", "president", "senate", "congress",
     "cancer", "injury", "injured", "hospital", "disease", "virus", "out for the season",
-    "alito", "trump", "biden", "harris",
+    "alito", "trump", "biden", "harris", "stock", "bitcoin", "crypto", "bill",
 ]
 UA = "shorts-otomasyon/5.0"
 
@@ -94,6 +100,7 @@ def _with_retry(label, call):
     raise last_err
 
 def ask_claude(prompt):
+    """prompt metin veya Claude icerik listesi (metin + gorsel) olabilir."""
     key = os.environ["ANTHROPIC_API_KEY"].strip()
     for model in CLAUDE_MODELS:
         def call():
@@ -202,7 +209,13 @@ def make_story(sources):
         "Below are topics trending right now, each with reference text.\n\n"
         + "\n\n".join(blocks) + "\n\n"
         "Pick the ONE topic that makes the most fascinating and visually rich Short. "
-        "Then write a narrated Short about it.\n\n"
+        "Then write a narrated Short about it for our series '" + SERIES_NAME + "'.\n\n"
+        "ORIGINALITY RULES:\n"
+        "- Do not summarize the article from start to finish. Find one surprising angle or "
+        "tension in the facts and build the whole Short around that single idea.\n"
+        "- Each scene must move that idea forward and connect to the previous one.\n"
+        "- Use your own wording and interpretation. Never copy a phrase from the source.\n"
+        "- Avoid generic openers and formulas; the structure should fit this particular story.\n\n"
         "ACCURACY RULES (most important):\n"
         "- State only facts supported by its SOURCE TEXT. Do not add outside facts, "
         "dates, numbers or quotes. Do not claim why it is trending or what happened today.\n"
@@ -214,20 +227,77 @@ def make_story(sources):
         "- Line one is a curiosity hook that stops the scroll, true to the source.\n"
         "- 90 to 125 words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
         "- Simple spoken English, no emojis, no 'did you know', no 'in this video'.\n"
-        "- End with a satisfying final fact, not a request to subscribe.\n"
+        "- End by paying off the hook with a satisfying final fact, not a request to subscribe.\n"
         "- For each scene write a stock video search phrase of 2 to 4 concrete English words "
         "describing something a camera can film, such as 'chef plating steak' or "
         "'snow falling street'. Never use names of people, brands or abstract ideas. "
-        "Use a different phrase for every scene.\n\n"
+        "Use a different phrase for every scene and match what that sentence actually says.\n\n"
         "Return ONLY valid JSON:\n"
         "{\n"
         '  "source_index": 0,\n'
-        '  "title": "honest curiosity title, max 70 characters, no hashtags",\n'
+        '  "title": "honest curiosity title naming the subject, max 70 characters, no hashtags",\n'
         '  "hashtags": ["#shorts", "#facts", "#relevanttag"],\n'
         '  "scenes": [{"text": "spoken sentence", "visual": "stock search phrase"}]\n'
         "}"
     )
-    story = parse_json_block(ask_ai(prompt))
+    story = _parse_story(ask_ai(prompt), sources)
+    if not story:
+        return None
+    problems = review_story(story)
+    if problems:
+        print("[kontrol] senaryo duzeltiliyor:", problems)
+        revised = _parse_story(ask_ai(
+            prompt + "\n\nYour previous draft was:\n"
+            + json.dumps({"source_index": story["source_index"], "title": story["title"],
+                          "hashtags": story.get("hashtags"), "scenes": story["scenes"]})
+            + "\n\nFix these problems and return the full JSON again:\n- "
+            + "\n- ".join(problems)), sources)
+        if not revised:
+            return None
+        story = revised
+        problems = review_story(story)
+        if problems:
+            raise RuntimeError("senaryo kontrolu gecemedi: %s" % problems)
+    print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"])
+    return story
+
+def source_overlap(script, source):
+    """Senaryodaki 6 kelimelik dizilerin kaynakta birebir gecme orani."""
+    def tokens(t):
+        return re.findall(r"[a-z0-9']+", t.lower())
+    a, b = tokens(script), tokens(source)
+    grams = [tuple(a[i:i + 6]) for i in range(len(a) - 5)]
+    if not grams:
+        return 0.0
+    known = {tuple(b[i:i + 6]) for i in range(len(b) - 5)}
+    return sum(1 for g in grams if g in known) / float(len(grams))
+
+def review_story(story):
+    """Yayin oncesi denetim. Donus: sorun listesi (bossa onayli)."""
+    script = " ".join(sc["text"] for sc in story["scenes"])
+    source = story["source"]["text"]
+    problems = []
+    overlap = source_overlap(script, source)
+    print("[kontrol] kaynakla birebir benzerlik: %%%d" % round(overlap * 100))
+    if overlap > MAX_SOURCE_OVERLAP:
+        problems.append("Too much wording is copied from the source. Rewrite in original words.")
+    verdict = parse_json_block(ask_ai(
+        "You are a strict fact checker and editor reviewing a YouTube Short before publication.\n\n"
+        "SOURCE TEXT:\n" + source + "\n\nTITLE: " + story["title"] + "\nSCRIPT:\n" + script + "\n\n"
+        "Check that: (1) every factual claim and the title are fully supported by the source; "
+        "(2) it has one clear original angle instead of reading like an article summary; "
+        "(3) the first sentence is a strong truthful hook and the ending pays it off; "
+        "(4) it gives no medical, legal, financial or political advice.\n"
+        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}'))
+    print("[kontrol] denetim:", verdict)
+    if not verdict.get("approved"):
+        problems.extend(str(x) for x in verdict.get("problems", [])) 
+        if not verdict.get("problems"):
+            problems.append("Editor rejected the script. Improve accuracy and the angle.")
+    return problems
+
+def _parse_story(text, sources):
+    story = parse_json_block(text)
     if story.get("skip"):
         return None
     idx = int(story["source_index"])
@@ -241,7 +311,7 @@ def make_story(sources):
     assert story.get("title") and len(scenes) >= 4, "senaryo eksik"
     story["scenes"] = scenes
     story["source"] = sources[idx]
-    print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"])
+    story["source_index"] = idx
     return story
 
 # ---------------------------------------------------------------- tts
@@ -377,33 +447,88 @@ def fallback_query(query):
     words = query.split()
     return " ".join(words[-2:]) if len(words) > 2 else "cinematic landscape"
 
+def clip_frame_b64(path):
+    """Klibin ortasindan kucuk bir JPEG kare alir."""
+    frame = path + ".jpg"
+    middle = media_duration(path) / 2
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", "%.2f" % middle, "-i", path,
+                           "-frames:v", "1", "-vf", "scale=-2:480", "-q:v", "5", frame])
+    with open(frame, "rb") as f:
+        return base64.b64encode(f.read()).decode("ascii")
+
+def rejected_clips(scenes, raws):
+    """Claude'a kareleri gosterir, sahneye uymayanlarin numaralarini dondurur."""
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return []
+    content, indexes = [], []
+    for i, (sc, raw) in enumerate(zip(scenes, raws)):
+        if not raw:
+            continue
+        try:
+            data = clip_frame_b64(raw)
+        except Exception as e:
+            print("[gorsel] kare alinamadi:", i + 1, e)
+            continue
+        indexes.append(i)
+        content.append({"type": "text", "text": "Scene %d narration: %s" % (i, sc["text"])})
+        content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                                    "data": data}})
+    if not content:
+        return []
+    content.append({"type": "text", "text":
+        "Each image is a frame of the background video for that scene. List scenes whose frame "
+        "clearly does not fit the narration, looks misleading, shows a visible brand logo or text, "
+        "or looks low quality. A loosely related, attractive image is acceptable. "
+        'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
+    try:
+        bad = parse_json_block(ask_claude(content)).get("bad_scenes", [])
+        return [i for i in indexes if i in [int(x) for x in bad]]
+    except Exception as e:
+        print("[gorsel] kare kontrolu atlandi:", e)
+        return []
+
+def normalize_clip(raw, last_raw, target, out_path):
+    vf = ("scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
+          "crop=1080:1920,setsar=1,fps=30,format=yuv420p")
+    if raw:
+        source = ["-stream_loop", "-1", "-i", raw]
+    elif last_raw:
+        source = ["-stream_loop", "-1", "-ss", "2", "-i", last_raw]
+    else:
+        source = ["-f", "lavfi", "-i", "color=c=0x0d0d1a:s=1080x1920:r=30"]
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + source + [
+        "-t", "%.3f" % target, "-vf", vf, "-an",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out_path])
+
 def build_visuals(scenes, durations):
     """Her sahneye ayri klip hazirlar. Donus: birlesik video, gercek klip sayisi."""
-    used_ids, normalized, real = set(), [], 0
-    last_raw = None
+    used_ids, raws = set(), []
     for i, (sc, dur) in enumerate(zip(scenes, durations)):
         raw = os.path.join(WORK, "raw_%02d.mp4" % i)
-        seg = os.path.join(WORK, "scene_%02d.mp4" % i)
         ok = pexels_clip(sc["visual"], raw, dur, used_ids)
         if not ok:
             ok = pexels_clip(fallback_query(sc["visual"]), raw, dur, used_ids)
-        target = dur + (0.6 if i == len(scenes) - 1 else 0)
-        vf = ("scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
-              "crop=1080:1920,setsar=1,fps=30,format=yuv420p")
-        if ok:
-            real += 1
-            last_raw = raw
-            print("[gorsel] sahne %d: %s" % (i + 1, sc["visual"]))
-            source = ["-stream_loop", "-1", "-i", raw]
-        elif last_raw:
-            print("[gorsel] sahne %d: klip yok, onceki tekrar kullanildi" % (i + 1))
-            source = ["-stream_loop", "-1", "-ss", "2", "-i", last_raw]
+        print("[gorsel] sahne %d: %s -> %s" % (i + 1, sc["visual"], "klip bulundu" if ok else "klip yok"))
+        raws.append(raw if ok else None)
+
+    # kare kontrolu: uymayan klipler bir kez yenisiyle degistirilir
+    bad_list = rejected_clips(scenes, raws)
+    print("[gorsel] uygunsuz bulunan sahneler:", [i + 1 for i in bad_list])
+    for i in bad_list:
+        new_raw = os.path.join(WORK, "alt_%02d.mp4" % i)
+        if pexels_clip(scenes[i]["visual"], new_raw, durations[i], used_ids):
+            raws[i] = new_raw
         else:
-            print("[gorsel] sahne %d: klip yok, duz arkaplan" % (i + 1))
-            source = ["-f", "lavfi", "-i", "color=c=0x0d0d1a:s=1080x1920:r=30"]
-        subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + source + [
-            "-t", "%.3f" % target, "-vf", vf, "-an",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", seg])
+            raws[i] = None
+
+    normalized, real, last_raw = [], 0, None
+    for i, dur in enumerate(durations):
+        seg = os.path.join(WORK, "scene_%02d.mp4" % i)
+        target = dur + (0.6 if i == len(scenes) - 1 else 0)
+        normalize_clip(raws[i], last_raw, target, seg)
+        if raws[i]:
+            real += 1
+            last_raw = raws[i]
         normalized.append(seg)
     lst = os.path.join(WORK, "scenes.txt")
     concat_list(normalized, lst)
@@ -453,8 +578,16 @@ def upload(video_path, title, description, tags):
     return resp["id"]
 
 # ---------------------------------------------------------------- ana akis
+def summary(text):
+    """GitHub'daki calisma ozetine okunur bir not yazar."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(text + "\n")
+
 def stop(reason):
     print("[main] VIDEO YUKLENMEDI:", reason)
+    summary("### Video yuklenmedi\n" + reason)
     sys.exit(1)
 
 def main():
@@ -479,7 +612,7 @@ def main():
         stop("yapay zeka uygun konu bulamadi")
 
     scenes = story["scenes"]
-    voice = random.choice(VOICES)
+    voice = VOICE
     mp3 = os.path.join(WORK, "voice.mp3")
     ass = os.path.join(WORK, "subs.ass")
     mp4 = os.path.join(WORK, "final.mp4")
@@ -502,10 +635,19 @@ def main():
     if len(title) <= 92:
         title += " #shorts"
     src = story["source"]
-    desc = "%s\n\nSource: %s (%s), licensed under CC BY-SA.\nFootage: Pexels.\n\n%s" % (
-        " ".join(s["text"] for s in scenes), src["article"], src["url"], " ".join(hashtags))
+    desc = "%s\n\n%s: %s\n\nSource: %s (%s), licensed under CC BY-SA.\nFootage: Pexels.\n\n%s" % (
+        " ".join(s["text"] for s in scenes), "Series", SERIES_NAME, src["article"], src["url"],
+        " ".join(hashtags))
 
-    upload(mp4, title, desc, hashtags)
+    if DRY_RUN:
+        print("[main] DENEME MODU, yuklenmedi. Baslik:", title)
+        print("[main] Metin:", " ".join(s["text"] for s in scenes))
+        summary("### Deneme videosu hazir\n**%s**\n\n%s" % (title, " ".join(s["text"] for s in scenes)))
+        return
+
+    video_id = upload(mp4, title, desc, hashtags)
+    summary("### Video yuklendi\n[%s](https://youtube.com/shorts/%s)\n\nKonu: %s | Kaynak: %s"
+            % (title, video_id, src["topic"], src["article"]))
 
     state["pending"] = None
     state["used_topics"] = (state.get("used_topics", []) + [src["topic"]])[-60:]
