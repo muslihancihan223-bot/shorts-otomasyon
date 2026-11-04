@@ -478,7 +478,7 @@ def fallback_query(query):
     words = query.split()
     return " ".join(words[-2:]) if len(words) > 2 else "cinematic landscape"
 
-SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|style|use)\b|href\s*=|url\(\s*['\"]?http", re.I)
+SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|iframe)\b|href\s*=\s*['\"](?!#)|url\(\s*['\"]?(?!#)", re.I)
 
 def make_illustration(scene, index, out_path):
     """Claude'a sahne icin SVG cizdirir ve PNG'ye cevirir. Basarisizsa False."""
@@ -489,13 +489,17 @@ def make_illustration(scene, index, out_path):
         "IMAGE: " + scene["illustration"] + "\nSTYLE: " + ILLUSTRATION_STYLE + "\n"
         "Rules: viewBox='0 0 1080 1920' with a full background; keep the main subject in the upper "
         "two thirds because captions cover the lower area; draw with shapes, paths and gradients. "
-        "Do not use text, images, external links, scripts, CSS or the use element. "
+        "Do not use text, raster images, external links or scripts. Keep the code under 20 KB. "
         "Make it detailed and polished, not a simple icon. Return ONLY the SVG code.")
     try:
-        text = ask_claude(prompt, max_tokens=6000)
+        text = ask_claude(prompt, max_tokens=12000)
         m = re.search(r"<svg\b.*?</svg>", text, re.S | re.I)
-        if not m or SVG_FORBIDDEN.search(m.group(0)):
-            print("[cizim] sahne %d: gecersiz SVG" % (index + 1))
+        if not m:
+            print("[cizim] sahne %d: SVG tamamlanmadi (%d karakter)" % (index + 1, len(text)))
+            return False
+        found = SVG_FORBIDDEN.search(m.group(0))
+        if found:
+            print("[cizim] sahne %d: izin verilmeyen oge: %s" % (index + 1, found.group(0)[:40]))
             return False
         svg = os.path.join(WORK, "art_%02d.svg" % index)
         with open(svg, "w", encoding="utf-8") as f:
