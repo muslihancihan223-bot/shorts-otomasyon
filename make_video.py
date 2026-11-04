@@ -5,8 +5,8 @@ Akis:
   1) Claude rastgele bir alandan genel kultur konulari onerir.
   2) Her konu icin Wikipedia kaynagi toplanir.
   3) Claude yalnizca kaynaga dayanarak senaryo yazar, ayri kontrol denetler.
-  4) Claude her sahne icin ozgun SVG illustrasyon cizer; kareler denetlenir.
-     Cizilemeyen sahnede en yakin illustrasyon kullanilir.
+  4) Her sahneye Pexels'ten gercek video bulunur; kareler konuya uygunluk icin denetlenir.
+     Uygun video bulunamayan sahneye Claude ozgun illustrasyon cizer.
   5) Kalite kontrolu gecerse YouTube'a public yuklenir.
 DRY_RUN=1 ise video uretilir ama yuklenmez.
 """
@@ -50,7 +50,7 @@ VOICE_RATE = "+8%"
 
 MIN_SECONDS = 20
 MAX_SECONDS = 58
-MIN_DRAWN_RATIO = 0.7
+MIN_REAL_CLIP_RATIO = 0.6
 MAX_REVISIONS = 3
 MAX_SOURCE_OVERLAP = 0.12   # senaryonun kaynaktan birebir alinabilecek en yuksek orani
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
@@ -255,13 +255,16 @@ def make_story(sources):
         "- End by paying off the hook with a satisfying final fact, not a request to subscribe.\n"
         "- For each scene write an 'illustration': one sentence describing a single simple, striking "
         "image that shows what that sentence says, with no text, no real person's likeness, no logos.\n"
+        "- For each scene also write 'visual': a stock video search phrase of 2 to 4 concrete English "
+        "words showing that scene's real subject or place, such as 'egyptian pyramids desert' or "
+        "'ancient stone carving'. No people's names or abstract ideas. "
         "Every scene must have different imagery.\n\n"
         "Return ONLY valid JSON:\n"
         "{\n"
         '  "source_index": 0,\n'
         '  "title": "honest curiosity title naming the subject, max 70 characters, no hashtags",\n'
         '  "hashtags": ["#shorts", "#facts", "#relevanttag"],\n'
-        '  "scenes": [{"text": "spoken sentence", "illustration": "image description"}]\n'
+        '  "scenes": [{"text": "spoken sentence", "illustration": "image description", "visual": "stock search phrase"}]\n'
         "}"
     )
     story = _parse_story(ask_ai(prompt), sources)
@@ -336,7 +339,8 @@ def _parse_story(text, sources):
         text = str(sc.get("text", "")).strip()
         if text:
             scenes.append({"text": text,
-                           "illustration": str(sc.get("illustration", "")).strip() or text})
+                           "illustration": str(sc.get("illustration", "")).strip() or text,
+                           "visual": str(sc.get("visual", "")).strip() or "cinematic landscape"})
     assert story.get("title") and len(scenes) >= 4, "senaryo eksik"
     story["scenes"] = scenes
     story["source"] = sources[idx]
@@ -436,6 +440,46 @@ def build_ass(words, path):
         f.write(header + "\n".join(events) + "\n")
 
 # ---------------------------------------------------------------- gorseller
+def pexels_clip(query, out_path, min_dur, used_ids):
+    key = (os.environ.get("PEXELS_API_KEY") or "").strip()
+    if not key:
+        return False
+    ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+    url = ("https://api.pexels.com/videos/search?query=" + urllib.parse.quote(query)
+           + "&orientation=portrait&size=large&per_page=15")
+    try:
+        req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": ua})
+        vids = json.loads(urllib.request.urlopen(req, timeout=30).read()).get("videos", [])
+    except Exception as e:
+        print("[pexels] arama hatasi:", query, e)
+        return False
+    vids = [v for v in vids if v.get("id") not in used_ids]
+    # sahneyi dolduracak kadar uzun klipler one gelsin, ilk sonuclar daha alakali
+    vids.sort(key=lambda v: 0 if (v.get("duration") or 0) >= min_dur else 1)
+    for v in vids[:6]:
+        files = [f for f in v.get("video_files", [])
+                 if (f.get("height") or 0) >= 1280 and (f.get("height") or 0) > (f.get("width") or 0)
+                 and "mp4" in (f.get("file_type") or "mp4")]
+        if not files:
+            continue
+        # 1920 ve ustunun en kucugu; yoksa eldeki en yuksek cozunurluk
+        hd = sorted([f for f in files if f["height"] >= 1920], key=lambda f: f["height"])
+        best = hd[0] if hd else max(files, key=lambda f: f["height"])
+        try:
+            dreq = urllib.request.Request(best["link"], headers={"User-Agent": ua})
+            with urllib.request.urlopen(dreq, timeout=120) as r, open(out_path, "wb") as f:
+                f.write(r.read())
+            media_duration(out_path)
+            used_ids.add(v.get("id"))
+            return True
+        except Exception as e:
+            print("[pexels] indirme hatasi:", e)
+    return False
+
+def fallback_query(query):
+    words = query.split()
+    return " ".join(words[-2:]) if len(words) > 2 else "cinematic landscape"
+
 SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|iframe)\b|href\s*=\s*['\"](?!#)|url\(\s*['\"]?(?!#)", re.I)
 
 def make_illustration(scene, index, out_path):
@@ -509,19 +553,29 @@ def rejected_visuals(scenes, items):
         print("[gorsel] kare kontrolu atlandi:", e)
         return []
 
-def animate_image(image, index, target, out_path):
-    """Illustrasyona yavas yakinlasma veya uzaklasma verir."""
-    frames = int(math.ceil(target * 30)) + 2
-    zoom = ("min(1+0.10*on/%d,1.10)" % frames) if index % 2 == 0 else ("max(1.10-0.10*on/%d,1)" % frames)
-    vf = ("zoompan=z='%s':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d=%d:s=1080x1920:fps=30,setsar=1"
-          % (zoom, frames))
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", image, "-vf", vf,
-                           "-t", "%.3f" % target, "-an", "-c:v", "libx264", "-preset", "veryfast",
-                           "-crf", "18", "-pix_fmt", "yuv420p", out_path])
-
-def nearest_image(items, index):
-    drawn = [i for i, x in enumerate(items) if x]
-    return items[min(drawn, key=lambda i: abs(i - index))] if drawn else None
+def normalize_visual(item, last_item, index, target, out_path):
+    """PNG'ye yavas hareket verir, videoyu dikey formata getirir."""
+    common = ["-t", "%.3f" % target, "-an", "-c:v", "libx264", "-preset", "veryfast",
+              "-crf", "18", "-pix_fmt", "yuv420p", out_path]
+    base = ["ffmpeg", "-y", "-loglevel", "error"]
+    if item and item.endswith(".png"):
+        frames = int(math.ceil(target * 30)) + 2
+        zoom = ("min(1+0.10*on/%d,1.10)" % frames) if index % 2 == 0 else ("max(1.10-0.10*on/%d,1)" % frames)
+        vf = ("zoompan=z='%s':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d=%d:s=1080x1920:fps=30,setsar=1"
+              % (zoom, frames))
+        subprocess.check_call(base + ["-i", item, "-vf", vf] + common)
+        return
+    vf = ("scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
+          "crop=1080:1920,setsar=1,fps=30")
+    if item:
+        source = ["-stream_loop", "-1", "-i", item]
+    elif last_item and not last_item.endswith(".png"):
+        source = ["-stream_loop", "-1", "-ss", "2", "-i", last_item]
+    elif last_item:
+        source = ["-loop", "1", "-i", last_item]
+    else:
+        source = ["-f", "lavfi", "-i", "color=c=0x0d0d1a:s=1080x1920:r=30"]
+    subprocess.check_call(base + source + ["-vf", vf] + common)
 
 def build_visuals(scenes, durations):
     """Oncelik gercek video; uymayan sahneye illustrasyon. Donus: video, gorsel sayisi."""
@@ -662,8 +716,8 @@ def main():
 
     build_ass(words, ass)
     video, real = build_visuals(scenes, durations)
-    if real < math.ceil(len(scenes) * MIN_DRAWN_RATIO):
-        stop("yeterli cizim uretilemedi: %d/%d" % (real, len(scenes)))
+    if real < math.ceil(len(scenes) * MIN_REAL_CLIP_RATIO):
+        stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(scenes)))
     render(video, mp3, ass, mp4, dur)
 
     hashtags = story.get("hashtags") or []

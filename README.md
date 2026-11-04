@@ -10,6 +10,7 @@ Tam otomatik YouTube Shorts uretim sistemi.
 - `CLIENT_ID` — Google OAuth istemci kimligi
 - `CLIENT_SECRET` — Google OAuth istemci sirri
 - `REFRESH_TOKEN` — `get_token.py` ile uretilir
+- `PEXELS_API_KEY` — pexels.com/api adresinden ucretsiz
 - `ANTHROPIC_API_KEY` — senaryo ve kalite kontrolu
 - `GEMINI_API_KEY` — Claude yanit vermezse yedek
 
