@@ -497,9 +497,10 @@ def rejected_visuals(scenes, items):
     if not content:
         return []
     content.append({"type": "text", "text":
-        "Each image is the background for that scene of a video. List scenes whose image is broken, "
-        "empty, unrecognizable, ugly, misleading, or clearly unrelated to the narration, or which "
-        "shows readable text or a logo. A simple but attractive illustration is acceptable. "
+        "Each image is the background for that scene of a general knowledge video. List scenes whose "
+        "image is broken, empty, ugly, misleading, or unrelated to the subject of the narration, or "
+        "which shows readable text, a book title or a logo. A modern city behind a story about the "
+        "ancient world is unrelated. Attractive imagery that clearly evokes the subject is acceptable. "
         'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
     try:
         bad = [int(x) - 1 for x in parse_json_block(ask_claude(content)).get("bad_scenes", [])]
@@ -523,37 +524,50 @@ def nearest_image(items, index):
     return items[min(drawn, key=lambda i: abs(i - index))] if drawn else None
 
 def build_visuals(scenes, durations):
-    """Her sahneye illustrasyon hazirlar. Donus: birlesik video, ozgun cizim sayisi."""
+    """Oncelik gercek video; uymayan sahneye illustrasyon. Donus: video, gorsel sayisi."""
+    used_ids, items = set(), []
+    for i, dur in enumerate(durations):
+        raw = os.path.join(WORK, "raw_%02d.mp4" % i)
+        ok = pexels_clip(scenes[i]["visual"], raw, dur, used_ids)
+        print("[gorsel] sahne %d: %s -> %s" % (i + 1, scenes[i]["visual"], "video bulundu" if ok else "yok"))
+        items.append(raw if ok else None)
+
+    # uymayan videolara bir kez baska video denenir
+    bad = rejected_visuals(scenes, items)
+    print("[gorsel] uygun bulunmayan sahneler:", [i + 1 for i in bad])
+    for i in bad:
+        alt = os.path.join(WORK, "alt_%02d.mp4" % i)
+        items[i] = alt if pexels_clip(scenes[i]["visual"], alt, durations[i], used_ids) else None
+    for i in rejected_visuals(scenes, items):
+        items[i] = None
+
+    # hala bos olan sahnelere illustrasyon cizilir
     def draw(i):
         path = os.path.join(WORK, "art_%02d.png" % i)
-        for attempt in range(3):
+        for attempt in range(2):
             if make_illustration(scenes[i], i, path):
                 return path
         return None
 
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        items = list(pool.map(draw, range(len(scenes))))
-    print("[cizim] cizilen sahne: %d/%d" % (sum(1 for x in items if x), len(scenes)))
-
-    # uymayanlar bir kez yeniden cizilir, yine olmazsa cikarilir
-    bad = rejected_visuals(scenes, items)
-    print("[cizim] yeniden cizilecek sahneler:", [i + 1 for i in bad])
-    if bad:
+    missing = [i for i, x in enumerate(items) if not x]
+    print("[cizim] cizilecek sahneler:", [i + 1 for i in missing])
+    if missing:
         with ThreadPoolExecutor(max_workers=3) as pool:
-            for i, new in zip(bad, pool.map(draw, bad)):
+            for i, new in zip(missing, pool.map(draw, missing)):
                 items[i] = new
         for i in rejected_visuals(scenes, items):
-            print("[cizim] sahne %d yetersiz, en yakin cizim kullanilacak" % (i + 1))
-            items[i] = None
+            if i in missing:
+                print("[cizim] sahne %d yetersiz" % (i + 1))
+                items[i] = None
 
-    real = sum(1 for x in items if x)
-    if not real:
-        return None, 0
-    normalized = []
+    normalized, real, last_item = [], 0, None
     for i, dur in enumerate(durations):
         seg = os.path.join(WORK, "scene_%02d.mp4" % i)
         target = dur + (0.6 if i == len(scenes) - 1 else 0)
-        animate_image(items[i] or nearest_image(items, i), i, target, seg)
+        normalize_visual(items[i], last_item, i, target, seg)
+        if items[i]:
+            real += 1
+            last_item = items[i]
         normalized.append(seg)
     lst = os.path.join(WORK, "scenes.txt")
     concat_list(normalized, lst)
@@ -660,7 +674,7 @@ def main():
         title += " #shorts"
     src = story["source"]
     desc = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
-    "Illustrations and narration are AI-generated.\n\n%s" % (
+    "Narration script and some illustrations are AI-generated. Footage: Pexels.\n\n%s" % (
         " ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
         " ".join(hashtags)))
 
