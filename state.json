@@ -1,3 +1,6 @@
 {
-  "pending": null
+  "pending": null,
+  "used_topics": [
+    "today show"
+  ]
 }
