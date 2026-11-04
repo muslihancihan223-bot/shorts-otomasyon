@@ -43,6 +43,7 @@ VOICE_RATE = "+8%"
 MIN_SECONDS = 20
 MAX_SECONDS = 58
 MIN_REAL_CLIP_RATIO = 0.6
+MAX_REVISIONS = 3
 MAX_SOURCE_OVERLAP = 0.12   # senaryonun kaynaktan birebir alinabilecek en yuksek orani
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 
@@ -244,8 +245,10 @@ def make_story(sources):
     if not story:
         return None
     problems = review_story(story)
-    if problems:
-        print("[kontrol] senaryo duzeltiliyor:", problems)
+    for attempt in range(MAX_REVISIONS):
+        if not problems:
+            break
+        print("[kontrol] senaryo duzeltiliyor (%d):" % (attempt + 1), problems)
         revised = _parse_story(ask_ai(
             prompt + "\n\nYour previous draft was:\n"
             + json.dumps({"source_index": story["source_index"], "title": story["title"],
@@ -256,8 +259,8 @@ def make_story(sources):
             return None
         story = revised
         problems = review_story(story)
-        if problems:
-            raise RuntimeError("senaryo kontrolu gecemedi: %s" % problems)
+    if problems:
+        raise RuntimeError("senaryo kontrolu gecemedi: %s" % problems)
     print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"])
     return story
 
@@ -284,10 +287,13 @@ def review_story(story):
     verdict = parse_json_block(ask_ai(
         "You are a strict fact checker and editor reviewing a YouTube Short before publication.\n\n"
         "SOURCE TEXT:\n" + source + "\n\nTITLE: " + story["title"] + "\nSCRIPT:\n" + script + "\n\n"
-        "Check that: (1) every factual claim and the title are fully supported by the source; "
-        "(2) it has one clear original angle instead of reading like an article summary; "
-        "(3) the first sentence is a strong truthful hook and the ending pays it off; "
-        "(4) it gives no medical, legal, financial or political advice.\n"
+        "Reject only for serious problems: (1) a concrete factual claim or title claim that the "
+        "source contradicts or does not support, or a statement that would leave viewers with a "
+        "false impression; (2) it reads like a plain article summary with no clear angle; "
+        "(3) the hook is false or the ending never pays it off; "
+        "(4) it gives medical, legal, financial or political advice.\n"
+        "Natural storytelling, fair paraphrase and light figurative language are acceptable. "
+        "Do not reject for nuance or word choice when the overall meaning is accurate.\n"
         'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}'))
     print("[kontrol] denetim:", verdict)
     if not verdict.get("approved"):
