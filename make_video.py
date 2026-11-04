@@ -1,16 +1,14 @@
 # -*- coding: utf-8 -*-
 """
-Shorts Otomasyon v6 - "The Hidden Story Behind" serisi: trend konulu, sahne sahne HD Shorts
+Bilge AI - Genel kultur Shorts otomasyonu v7
 Akis:
-  1) trending.py ile gundem konularini al, hassas konulari ele.
-  2) Her konu icin Wikipedia'dan kaynak bilgi topla.
-  3) Claude uygun konuyu secer, yalnizca kaynaga dayanarak senaryo yazar.
-     Claude yanit vermezse Gemini denenir.
-  4) Ayri bir kontrol, senaryoyu kaynaga ve kopya benzerligine gore denetler.
-  5) Her sahneye ayri Pexels HD videosu; kareler konuya uygunluk icin kontrol edilir.
-  6) Kalite kontrolu gecerse YouTube'a public yuklenir.
+  1) Claude rastgele bir alandan genel kultur konulari onerir.
+  2) Her konu icin Wikipedia kaynagi toplanir.
+  3) Claude yalnizca kaynaga dayanarak senaryo yazar, ayri kontrol denetler.
+  4) Claude her sahne icin ozgun SVG illustrasyon cizer; kareler denetlenir.
+     Cizilemeyen sahnede yedek olarak Pexels videosu kullanilir.
+  5) Kalite kontrolu gecerse YouTube'a public yuklenir.
 DRY_RUN=1 ise video uretilir ama yuklenmez.
-Senaryo uretilemezse veya kalite yetersizse VIDEO YUKLENMEZ (calisma kirmizi biter).
 """
 import os
 import sys
@@ -20,6 +18,7 @@ import math
 import time
 import random
 import base64
+from concurrent.futures import ThreadPoolExecutor
 import asyncio
 import subprocess
 import urllib.request
@@ -37,7 +36,16 @@ RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
 RETRY_WAITS = [15, 45]
 
 VOICE = "en-US-ChristopherNeural"   # kanal kimligi icin her videoda ayni ses
-SERIES_NAME = "The Hidden Story Behind"
+CHANNEL_NAME = "Bilge AI"
+CATEGORIES = [
+    "ancient civilizations", "world history curiosities", "famous inventions", "astronomy and space",
+    "the human body", "animals and nature", "world geography", "famous works of art",
+    "classic literature", "origins of everyday objects", "mathematics in daily life",
+    "physics in daily life", "architecture wonders", "origins of words and languages",
+    "history of food", "music history", "oceans and earth science", "explorers and discoveries",
+]
+ILLUSTRATION_STYLE = ("modern flat vector editorial illustration, rich saturated colors, deep navy "
+                      "background, warm gold accents, layered shapes, soft gradients, strong central subject")
 VOICE_RATE = "+8%"
 
 MIN_SECONDS = 20
@@ -100,7 +108,7 @@ def _with_retry(label, call):
             time.sleep(wait)
     raise last_err
 
-def ask_claude(prompt):
+def ask_claude(prompt, max_tokens=2500):
     """prompt metin veya Claude icerik listesi (metin + gorsel) olabilir."""
     key = os.environ["ANTHROPIC_API_KEY"].strip()
     for model in CLAUDE_MODELS:
@@ -108,7 +116,7 @@ def ask_claude(prompt):
             data = _post_json(
                 "https://api.anthropic.com/v1/messages",
                 {"x-api-key": key, "anthropic-version": "2023-06-01"},
-                {"model": model, "max_tokens": 2500,
+                {"model": model, "max_tokens": max_tokens,
                  "messages": [{"role": "user", "content": prompt}]})
             return "".join(b.get("text", "") for b in data["content"])
         try:
@@ -180,6 +188,21 @@ def wikipedia_context(topic):
     return {"topic": topic, "article": pages[0]["title"],
             "url": pages[0].get("fullurl", ""), "text": pages[0]["extract"]}
 
+def propose_topics(used):
+    """Rastgele alandan genel kultur konusu ister. Donus: konu, Wikipedia basliklari."""
+    category = random.choice(CATEGORIES)
+    print("[konu] alan:", category)
+    data = parse_json_block(ask_ai(
+        "Suggest 10 English Wikipedia article titles in the field of '" + category + "' that could "
+        "become fascinating general knowledge videos for a global audience. Favor concrete subjects "
+        "with a surprising story and strong visual possibilities. Avoid living people, politics, "
+        "graphic violence, medical topics, and overused trivia.\n"
+        "Do not suggest any of these: " + json.dumps(used[-60:]) + "\n"
+        'Return ONLY JSON: {"topics": ["Exact article title", "..."]}'))
+    topics = [str(t).strip() for t in data.get("topics", []) if str(t).strip()]
+    random.shuffle(topics)
+    return topics
+
 def collect_sources(topics, used):
     sources = []
     for topic in topics[:15]:
@@ -206,11 +229,12 @@ def make_story(sources):
         blocks.append("[%d] TRENDING: %s\nARTICLE: %s\nSOURCE TEXT:\n%s"
                       % (i, s["topic"], s["article"], s["text"]))
     prompt = (
-        "You write narration for high-retention YouTube Shorts for a global English audience.\n"
-        "Below are topics trending right now, each with reference text.\n\n"
+        "You write narration for '" + CHANNEL_NAME + "', a YouTube Shorts channel that teaches "
+        "fascinating general knowledge to a global English audience.\n"
+        "Below are candidate topics, each with reference text.\n\n"
         + "\n\n".join(blocks) + "\n\n"
         "Pick the ONE topic that makes the most fascinating and visually rich Short. "
-        "Then write a narrated Short about it for our series '" + SERIES_NAME + "'.\n\n"
+        "Then write a narrated Short that leaves the viewer feeling they learned something real.\n\n"
         "ORIGINALITY RULES:\n"
         "- Do not summarize the article from start to finish. Find one surprising angle or "
         "tension in the facts and build the whole Short around that single idea.\n"
@@ -219,26 +243,26 @@ def make_story(sources):
         "- Avoid generic openers and formulas; the structure should fit this particular story.\n\n"
         "ACCURACY RULES (most important):\n"
         "- State only facts supported by its SOURCE TEXT. Do not add outside facts, "
-        "dates, numbers or quotes. Do not claim why it is trending or what happened today.\n"
-        "- If the article is not clearly about the trending topic, do not choose it.\n"
-        "- Refuse topics about deaths, crime, accidents, war, health, elections, politics, "
-        "lawsuits, rumors, or the private life of a real person.\n"
+        "dates, numbers or quotes.\n"
+        "- If the article is not clearly about the topic, do not choose it.\n"
+        "- Refuse graphic violence, health advice, current politics, rumors, or the private life "
+        "of a living person.\n"
         "- If no topic qualifies, return exactly {\"skip\": true}.\n\n"
         "STYLE RULES:\n"
         "- Line one is a curiosity hook that stops the scroll, true to the source.\n"
         "- 90 to 125 words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
         "- Simple spoken English, no emojis, no 'did you know', no 'in this video'.\n"
         "- End by paying off the hook with a satisfying final fact, not a request to subscribe.\n"
-        "- For each scene write a stock video search phrase of 2 to 4 concrete English words "
-        "describing something a camera can film, such as 'chef plating steak' or "
-        "'snow falling street'. Never use names of people, brands or abstract ideas. "
-        "Use a different phrase for every scene and match what that sentence actually says.\n\n"
+        "- For each scene write an 'illustration': one sentence describing a single simple, striking "
+        "image that shows what that sentence says, with no text, no real person's likeness, no logos.\n"
+        "- For each scene also write 'visual': a backup stock video search phrase of 2 to 4 concrete "
+        "English words. Every scene must have different imagery.\n\n"
         "Return ONLY valid JSON:\n"
         "{\n"
         '  "source_index": 0,\n'
         '  "title": "honest curiosity title naming the subject, max 70 characters, no hashtags",\n'
         '  "hashtags": ["#shorts", "#facts", "#relevanttag"],\n'
-        '  "scenes": [{"text": "spoken sentence", "visual": "stock search phrase"}]\n'
+        '  "scenes": [{"text": "spoken sentence", "illustration": "image description", "visual": "stock search phrase"}]\n'
         "}"
     )
     story = _parse_story(ask_ai(prompt), sources)
@@ -313,7 +337,8 @@ def _parse_story(text, sources):
         text = str(sc.get("text", "")).strip()
         if text:
             scenes.append({"text": text,
-                           "visual": str(sc.get("visual", "")).strip() or "cinematic city night"})
+                           "illustration": str(sc.get("illustration", "")).strip() or text,
+                           "visual": str(sc.get("visual", "")).strip() or "cinematic landscape"})
     assert story.get("title") and len(scenes) >= 4, "senaryo eksik"
     story["scenes"] = scenes
     story["source"] = sources[idx]
@@ -453,88 +478,139 @@ def fallback_query(query):
     words = query.split()
     return " ".join(words[-2:]) if len(words) > 2 else "cinematic landscape"
 
-def clip_frame_b64(path):
-    """Klibin ortasindan kucuk bir JPEG kare alir."""
+SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|style|use)\b|href\s*=|url\(\s*['\"]?http", re.I)
+
+def make_illustration(scene, index, out_path):
+    """Claude'a sahne icin SVG cizdirir ve PNG'ye cevirir. Basarisizsa False."""
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return False
+    prompt = (
+        "Draw one illustration as a complete, standalone SVG for a vertical video.\n"
+        "IMAGE: " + scene["illustration"] + "\nSTYLE: " + ILLUSTRATION_STYLE + "\n"
+        "Rules: viewBox='0 0 1080 1920' with a full background; keep the main subject in the upper "
+        "two thirds because captions cover the lower area; draw with shapes, paths and gradients. "
+        "Do not use text, images, external links, scripts, CSS or the use element. "
+        "Make it detailed and polished, not a simple icon. Return ONLY the SVG code.")
+    try:
+        text = ask_claude(prompt, max_tokens=6000)
+        m = re.search(r"<svg\b.*?</svg>", text, re.S | re.I)
+        if not m or SVG_FORBIDDEN.search(m.group(0)):
+            print("[cizim] sahne %d: gecersiz SVG" % (index + 1))
+            return False
+        svg = os.path.join(WORK, "art_%02d.svg" % index)
+        with open(svg, "w", encoding="utf-8") as f:
+            f.write(m.group(0))
+        subprocess.check_call(["rsvg-convert", "-w", "1620", "-h", "2880", "-o", out_path, svg])
+        return True
+    except Exception as e:
+        print("[cizim] sahne %d hata: %s" % (index + 1, e))
+        return False
+
+def frame_b64(path):
+    """Gorsel veya klipten kucuk JPEG kare alir."""
     frame = path + ".jpg"
-    middle = media_duration(path) / 2
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-ss", "%.2f" % middle, "-i", path,
+    seek = [] if path.endswith(".png") else ["-ss", "%.2f" % (media_duration(path) / 2)]
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + seek + ["-i", path,
                            "-frames:v", "1", "-vf", "scale=-2:480", "-q:v", "5", frame])
     with open(frame, "rb") as f:
         return base64.b64encode(f.read()).decode("ascii")
 
-def rejected_clips(scenes, raws):
-    """Claude'a kareleri gosterir, sahneye uymayanlarin numaralarini dondurur."""
+def rejected_visuals(scenes, items):
+    """Claude'a kareleri gosterir, sahneye uymayanlarin sira numaralarini dondurur."""
     if not os.environ.get("ANTHROPIC_API_KEY"):
         return []
     content, indexes = [], []
-    for i, (sc, raw) in enumerate(zip(scenes, raws)):
-        if not raw:
+    for i, (sc, item) in enumerate(zip(scenes, items)):
+        if not item:
             continue
         try:
-            data = clip_frame_b64(raw)
+            data = frame_b64(item)
         except Exception as e:
             print("[gorsel] kare alinamadi:", i + 1, e)
             continue
         indexes.append(i)
-        content.append({"type": "text", "text": "Scene %d narration: %s" % (i, sc["text"])})
+        content.append({"type": "text", "text": "Scene %d narration: %s" % (i + 1, sc["text"])})
         content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                                     "data": data}})
     if not content:
         return []
     content.append({"type": "text", "text":
-        "Each image is a frame of the background video for that scene. List scenes whose frame "
-        "clearly does not fit the narration, looks misleading, shows a visible brand logo or text, "
-        "or looks low quality. A loosely related, attractive image is acceptable. "
+        "Each image is the background for that scene of a video. List scenes whose image is broken, "
+        "empty, unrecognizable, ugly, misleading, or clearly unrelated to the narration, or which "
+        "shows readable text or a logo. A simple but attractive illustration is acceptable. "
         'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
     try:
-        bad = parse_json_block(ask_claude(content)).get("bad_scenes", [])
-        return [i for i in indexes if i in [int(x) for x in bad]]
+        bad = [int(x) - 1 for x in parse_json_block(ask_claude(content)).get("bad_scenes", [])]
+        return [i for i in indexes if i in bad]
     except Exception as e:
         print("[gorsel] kare kontrolu atlandi:", e)
         return []
 
-def normalize_clip(raw, last_raw, target, out_path):
+def normalize_visual(item, last_item, index, target, out_path):
+    """PNG'ye yavas hareket verir, videoyu dikey formata getirir."""
+    common = ["-t", "%.3f" % target, "-an", "-c:v", "libx264", "-preset", "veryfast",
+              "-crf", "18", "-pix_fmt", "yuv420p", out_path]
+    base = ["ffmpeg", "-y", "-loglevel", "error"]
+    if item and item.endswith(".png"):
+        frames = int(math.ceil(target * 30)) + 2
+        zoom = ("min(1+0.10*on/%d,1.10)" % frames) if index % 2 == 0 else ("max(1.10-0.10*on/%d,1)" % frames)
+        vf = ("zoompan=z='%s':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d=%d:s=1080x1920:fps=30,setsar=1"
+              % (zoom, frames))
+        subprocess.check_call(base + ["-i", item, "-vf", vf] + common)
+        return
     vf = ("scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
-          "crop=1080:1920,setsar=1,fps=30,format=yuv420p")
-    if raw:
-        source = ["-stream_loop", "-1", "-i", raw]
-    elif last_raw:
-        source = ["-stream_loop", "-1", "-ss", "2", "-i", last_raw]
+          "crop=1080:1920,setsar=1,fps=30")
+    if item:
+        source = ["-stream_loop", "-1", "-i", item]
+    elif last_item and not last_item.endswith(".png"):
+        source = ["-stream_loop", "-1", "-ss", "2", "-i", last_item]
+    elif last_item:
+        source = ["-loop", "1", "-i", last_item]
     else:
         source = ["-f", "lavfi", "-i", "color=c=0x0d0d1a:s=1080x1920:r=30"]
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error"] + source + [
-        "-t", "%.3f" % target, "-vf", vf, "-an",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out_path])
+    subprocess.check_call(base + source + ["-vf", vf] + common)
 
 def build_visuals(scenes, durations):
-    """Her sahneye ayri klip hazirlar. Donus: birlesik video, gercek klip sayisi."""
-    used_ids, raws = set(), []
-    for i, (sc, dur) in enumerate(zip(scenes, durations)):
+    """Her sahneye illustrasyon hazirlar. Donus: birlesik video, gercek gorsel sayisi."""
+    def draw(i):
+        path = os.path.join(WORK, "art_%02d.png" % i)
+        return path if make_illustration(scenes[i], i, path) else None
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        items = list(pool.map(draw, range(len(scenes))))
+    print("[cizim] cizilen sahne: %d/%d" % (sum(1 for x in items if x), len(scenes)))
+
+    # uymayanlar bir kez yeniden cizilir
+    bad = rejected_visuals(scenes, items)
+    print("[cizim] yeniden cizilecek sahneler:", [i + 1 for i in bad])
+    if bad:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            for i, new in zip(bad, pool.map(draw, bad)):
+                items[i] = new
+        still_bad = rejected_visuals(scenes, items)
+        for i in still_bad:
+            print("[cizim] sahne %d yetersiz, yedege geciliyor" % (i + 1))
+            items[i] = None
+
+    # cizilemeyenlerde yedek Pexels
+    used_ids = set()
+    for i, dur in enumerate(durations):
+        if items[i]:
+            continue
         raw = os.path.join(WORK, "raw_%02d.mp4" % i)
-        ok = pexels_clip(sc["visual"], raw, dur, used_ids)
-        if not ok:
-            ok = pexels_clip(fallback_query(sc["visual"]), raw, dur, used_ids)
-        print("[gorsel] sahne %d: %s -> %s" % (i + 1, sc["visual"], "klip bulundu" if ok else "klip yok"))
-        raws.append(raw if ok else None)
+        if pexels_clip(scenes[i]["visual"], raw, dur, used_ids) or \
+                pexels_clip(fallback_query(scenes[i]["visual"]), raw, dur, used_ids):
+            print("[gorsel] sahne %d: yedek stok video" % (i + 1))
+            items[i] = raw
 
-    # kare kontrolu: uymayan klipler bir kez yenisiyle degistirilir
-    bad_list = rejected_clips(scenes, raws)
-    print("[gorsel] uygunsuz bulunan sahneler:", [i + 1 for i in bad_list])
-    for i in bad_list:
-        new_raw = os.path.join(WORK, "alt_%02d.mp4" % i)
-        if pexels_clip(scenes[i]["visual"], new_raw, durations[i], used_ids):
-            raws[i] = new_raw
-        else:
-            raws[i] = None
-
-    normalized, real, last_raw = [], 0, None
+    normalized, real, last_item = [], 0, None
     for i, dur in enumerate(durations):
         seg = os.path.join(WORK, "scene_%02d.mp4" % i)
         target = dur + (0.6 if i == len(scenes) - 1 else 0)
-        normalize_clip(raws[i], last_raw, target, seg)
-        if raws[i]:
+        normalize_visual(items[i], last_item, i, target, seg)
+        if items[i]:
             real += 1
-            last_raw = raws[i]
+            last_item = items[i]
         normalized.append(seg)
     lst = os.path.join(WORK, "scenes.txt")
     concat_list(normalized, lst)
@@ -600,13 +676,12 @@ def main():
     state = load_state()
     used = [t.lower() for t in state.get("used_topics", [])]
 
-    from trending import get_trending_topics
-    topics = get_trending_topics()
-    print("[main] gundem:", topics)
-    if not topics:
-        stop("gundem konusu bulunamadi")
-
-    sources = collect_sources(list(topics), used)
+    try:
+        topics = propose_topics(state.get("used_topics", []))
+    except Exception as e:
+        stop("konu uretilemedi: %s" % e)
+    print("[main] konu adaylari:", topics)
+    sources = collect_sources(topics, used)
     if not sources:
         stop("kaynagi olan uygun konu bulunamadi")
 
@@ -641,9 +716,10 @@ def main():
     if len(title) <= 92:
         title += " #shorts"
     src = story["source"]
-    desc = "%s\n\n%s: %s\n\nSource: %s (%s), licensed under CC BY-SA.\nFootage: Pexels.\n\n%s" % (
-        " ".join(s["text"] for s in scenes), "Series", SERIES_NAME, src["article"], src["url"],
-        " ".join(hashtags))
+    desc = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
+    "Illustrations and narration are AI-generated.\n\n%s" % (
+        " ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
+        " ".join(hashtags)))
 
     if DRY_RUN:
         print("[main] DENEME MODU, yuklenmedi. Baslik:", title)

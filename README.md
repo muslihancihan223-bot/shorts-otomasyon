@@ -1,8 +1,8 @@
-# Shorts Otomasyon
+# Bilge AI - Shorts Otomasyon
 
 Tam otomatik YouTube Shorts uretim sistemi.
 
-**Akis:** Gundem konusu -> Wikipedia kaynagi -> Claude senaryo ve kontrol -> edge-tts -> sahne bazli Pexels -> ffmpeg render -> YouTube upload
+**Akis:** Genel kultur konusu -> Wikipedia kaynagi -> Claude senaryo, SVG illustrasyon ve kontrol -> edge-tts -> ffmpeg render -> YouTube upload
 
 **Zamanlama:** Her gun 14:00 ve 20:00 (TR) — `.github/workflows/daily.yml`
 

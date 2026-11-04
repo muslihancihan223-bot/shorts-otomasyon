@@ -32,7 +32,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg librsvg2-bin
 
       - name: Install Python deps
         run: pip install -r requirements.txt
@@ -55,6 +55,17 @@ jobs:
           name: deneme-videosu
           path: out/final.mp4
           retention-days: 3
+
+      - name: Deneme kareleri
+        if: ${{ inputs.dry_run }}
+        run: |
+          ffmpeg -y -loglevel error -i out/final.mp4 -vf "fps=1/5,scale=360:-2,tile=5x2" -frames:v 1 onizleme.jpg
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git checkout -B onizleme
+          git add -f onizleme.jpg
+          git commit -m "deneme kareleri [skip ci]"
+          git push -f origin onizleme
 
       - name: Commit state.json
         if: ${{ !inputs.dry_run }}
