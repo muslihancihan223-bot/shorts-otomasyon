@@ -162,10 +162,10 @@ def ask_ai(prompt):
 
 def parse_json_block(text):
     text = re.sub(r"```json|```", "", text).strip()
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
+    start = text.find("{")
+    if start < 0:
         raise ValueError("JSON bulunamadi")
-    return json.loads(m.group(0))
+    return json.JSONDecoder().raw_decode(text[start:])[0]
 
 # ---------------------------------------------------------------- konu + kaynak
 def is_blocked(topic):
