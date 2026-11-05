@@ -19,6 +19,7 @@ import time
 import random
 import base64
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor
 import asyncio
 import subprocess
@@ -643,7 +644,9 @@ def render(video, mp3, ass, out_mp4, dur):
 
 # ---------------------------------------------------------------- yayin saati
 # GitHub cron'u saatlerce gecikebildigi icin yayin saatini YouTube belirler.
-PUBLISH_HOURS_UTC = (14, 20)        # 17:00 ve 23:00 TR
+# Saatler ABD Dogu saatine gore; yaz/kis saati gecisi otomatik izlenir.
+PUBLISH_TZ = ZoneInfo("America/New_York")
+PUBLISH_HOURS = (13, 20)            # kis: 21:00 ve 04:00 TR, yaz: 20:00 ve 03:00 TR
 MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
 
 def next_publish_slot(now, last_slot=None):
@@ -651,10 +654,11 @@ def next_publish_slot(now, last_slot=None):
     earliest = now + MIN_LEAD
     if last_slot and last_slot >= earliest:
         earliest = last_slot + timedelta(minutes=1)
-    day = earliest.replace(hour=0, minute=0, second=0, microsecond=0)
+    day = earliest.astimezone(PUBLISH_TZ).date()
     while True:
-        for hour in PUBLISH_HOURS_UTC:
-            slot = day.replace(hour=hour)
+        for hour in PUBLISH_HOURS:
+            slot = datetime(day.year, day.month, day.day, hour,
+                            tzinfo=PUBLISH_TZ).astimezone(timezone.utc)
             if slot >= earliest:
                 return slot
         day += timedelta(days=1)

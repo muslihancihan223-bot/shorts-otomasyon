@@ -2,7 +2,7 @@ name: Günlük Şort Üret ve Yükle
 
 on:
   schedule:
-    # Sadece uretim saati. Video 17:00 ve 23:00 TR'de yayinlanir (make_video.py).
+    # Sadece uretim saati. Video 13:00 ve 20:00 New York saatinde yayinlanir (make_video.py).
     # GitHub cron'u 9 saate kadar gecikebildigi icin erken baslatilir.
     - cron: "7 3 * * *"
     - cron: "7 9 * * *"
