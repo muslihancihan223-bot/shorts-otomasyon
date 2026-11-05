@@ -2,8 +2,10 @@ name: Günlük Şort Üret ve Yükle
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 14:00 TR - Part 1 / yeni konu
-    - cron: "0 17 * * *"   # 20:00 TR - Part 2 (varsa) / yeni konu
+    # Sadece uretim saati. Video 17:00 ve 23:00 TR'de yayinlanir (make_video.py).
+    # GitHub cron'u 9 saate kadar gecikebildigi icin erken baslatilir.
+    - cron: "7 3 * * *"
+    - cron: "7 9 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

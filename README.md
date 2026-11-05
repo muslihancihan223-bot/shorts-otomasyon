@@ -4,7 +4,7 @@ Tam otomatik YouTube Shorts uretim sistemi.
 
 **Akis:** Genel kultur konusu -> Wikipedia kaynagi -> Claude senaryo, SVG illustrasyon ve kontrol -> edge-tts -> ffmpeg render -> YouTube upload
 
-**Zamanlama:** Her gun 14:00 ve 20:00 (TR) — `.github/workflows/daily.yml`
+**Zamanlama:** Videolar saatler oncesinden uretilir ve YouTube'da her gun 17:00 ve 23:00 (TR) yayinlanacak sekilde zamanlanir — `PUBLISH_HOURS_UTC` (`make_video.py`), uretim saatleri `.github/workflows/daily.yml`
 
 **Gerekli Secrets (Settings -> Secrets and variables -> Actions):**
 - `CLIENT_ID` — Google OAuth istemci kimligi

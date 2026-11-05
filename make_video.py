@@ -7,7 +7,7 @@ Akis:
   3) Claude yalnizca kaynaga dayanarak senaryo yazar, ayri kontrol denetler.
   4) Her sahneye Pexels'ten gercek video bulunur; kareler konuya uygunluk icin denetlenir.
      Uygun video bulunamayan sahneye Claude ozgun illustrasyon cizer.
-  5) Kalite kontrolu gecerse YouTube'a public yuklenir.
+  5) Kalite kontrolu gecerse YouTube'a yuklenir ve sabit bir yayin saatine zamanlanir.
 DRY_RUN=1 ise video uretilir ama yuklenmez.
 """
 import os
@@ -18,6 +18,7 @@ import math
 import time
 import random
 import base64
+from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 import asyncio
 import subprocess
@@ -640,8 +641,34 @@ def render(video, mp3, ass, out_mp4, dur):
         "-pix_fmt", "yuv420p", "-r", "30",
         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out_mp4])
 
+# ---------------------------------------------------------------- yayin saati
+# GitHub cron'u saatlerce gecikebildigi icin yayin saatini YouTube belirler.
+PUBLISH_HOURS_UTC = (14, 20)        # 17:00 ve 23:00 TR
+MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
+
+def next_publish_slot(now, last_slot=None):
+    """Simdiden yeterince ileride olan, daha once alinmamis ilk yayin saatini verir."""
+    earliest = now + MIN_LEAD
+    if last_slot and last_slot >= earliest:
+        earliest = last_slot + timedelta(minutes=1)
+    day = earliest.replace(hour=0, minute=0, second=0, microsecond=0)
+    while True:
+        for hour in PUBLISH_HOURS_UTC:
+            slot = day.replace(hour=hour)
+            if slot >= earliest:
+                return slot
+        day += timedelta(days=1)
+
+def format_slot(slot):
+    return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def parse_slot(text):
+    if not text:
+        return None
+    return datetime.strptime(text, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
 # ---------------------------------------------------------------- youtube
-def upload(video_path, title, description, tags):
+def upload(video_path, title, description, tags, publish_at):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
@@ -660,7 +687,11 @@ def upload(video_path, title, description, tags):
             "tags": [t.lstrip("#") for t in tags],
             "categoryId": "27",
         },
-        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
+        "status": {
+            "privacyStatus": "private",   # publishAt yalnizca private videoda gecerli
+            "publishAt": format_slot(publish_at),
+            "selfDeclaredMadeForKids": False,
+        },
     }
     media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
@@ -738,7 +769,10 @@ def main():
         summary("### Deneme videosu hazir\n**%s**\n\n%s" % (title, " ".join(s["text"] for s in scenes)))
         return
 
-    video_id = upload(mp4, title, desc, hashtags)
+    slot = next_publish_slot(datetime.now(timezone.utc), parse_slot(state.get("last_publish_at")))
+    print("[main] yayin saati (UTC):", format_slot(slot))
+    video_id = upload(mp4, title, desc, hashtags, slot)
+    state["last_publish_at"] = format_slot(slot)
     summary("### Video yuklendi\n[%s](https://youtube.com/shorts/%s)\n\nKonu: %s | Kaynak: %s"
             % (title, video_id, src["topic"], src["article"]))
 
