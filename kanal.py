@@ -5,6 +5,7 @@ Komutlar:
   rapor                      -> tum videolar + son 28 gun istatistikleri, ulke ve trafik kaynaklari
   guncelle  VERI=[{"id": "...", "title": "...", "description": "...", "privacy": "public|private|unlisted"}]
   sil       VERI=["videoId", ...]
+  kanal_bilgi VERI={"description": "...", "keywords": "kelime \"iki kelime\"", "country": "US", "defaultLanguage": "en"}
 """
 import json, os, sys
 from datetime import date, timedelta
@@ -93,6 +94,16 @@ def guncelle(items):
         yt.videos().update(part=parts, body=body).execute()
         out("guncellendi: %s" % it["id"])
 
+def kanal_bilgi(info):
+    ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+    channel = ch.get("brandingSettings", {}).get("channel", {})
+    for k in ("description", "keywords", "country", "defaultLanguage"):
+        if k in info:
+            channel[k] = info[k]
+    yt.channels().update(part="brandingSettings",
+                         body={"id": ch["id"], "brandingSettings": {"channel": channel}}).execute()
+    out("kanal bilgisi guncellendi: %s" % ", ".join(k for k in info))
+
 def sil(ids):
     for i in ids:
         yt.videos().delete(id=i).execute()
@@ -101,4 +112,5 @@ def sil(ids):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "rapor"
     data = json.loads(os.environ.get("VERI") or "[]")
-    {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data)}[cmd]()
+    {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data),
+     "kanal_bilgi": lambda: kanal_bilgi(data)}[cmd]()
