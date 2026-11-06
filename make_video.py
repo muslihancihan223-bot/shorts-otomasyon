@@ -72,6 +72,13 @@ CHANNELS = {
         "name": "Cihan Muslihan", "lang": "tr", "language": "Turkish",
         "audience": "a Turkish audience that loves mythology, legends and ancient history",
         "voice": "tr-TR-AhmetNeural", "rate": "+5%", "words": "70 to 105",
+        # Fliki: Cihan'in en iyi giden eski mitoloji videolarinin (Okeanos, Kykloplar, Boğaç Han) ayarlari
+        "fliki": {"voiceId": "67b344ca0efba34e631ca4f2",          # Doga (Ultra, erkek)
+                  "artStyle": "goldenHour",                         # altin-turuncu sinematik AI gorseller
+                  "subtitlePresetId": "builtin-bold-outline",       # beyaz, konusulan kelime sari
+                  "bgMusicVolume": 15, "generateSfx": True, "addPauses": True,
+                  "monthly_cap": 40,                                # aylik en fazla Fliki videosu
+                  "words": "65 to 95", "scenes": "9 to 12"},
         "state": "state_tr.json", "tz": "Europe/Istanbul", "hours": (20,),
         # mitolojide savas/olum anlatinin parcasi; yalnizca modern hassas konular elenir
         "blocked": ["murder"] + _MODERN_SENSITIVE,
@@ -361,8 +368,8 @@ def make_story(sources):
         "first two seconds: a surprising claim, a strange contrast or a sharp question, never a slow intro.\n"
         "- 'hook_text' is the big on-screen text shown over the first seconds: a complete, punchy phrase "
         "of 3 to 7 words that makes people stop scrolling, true to the source, no hashtags or emojis.\n"
-        "- " + CFG["words"] + " words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
-        + (("- " + TR_NARRATION + "\n") if CFG["lang"] == "tr" else "") +
+        "- " + _words() + " words in total, " + _scenes() + " scenes, each scene one short spoken sentence.\n"
+        + (("- " + TR_NARRATION + "\n") if CFG["lang"] == "tr" else "") + _fliki_rules() +
         "- Natural, grammatically flawless spoken " + CFG["language"] + " as a native speaker would say it "
         "(check verb voice, suffixes and word order in the hook, title and every scene), no emojis, no clichés like 'did you know' or "
         "'in this video' (or their translations).\n"
@@ -779,6 +786,96 @@ def build_visuals(scenes, durations):
     return joined, real
 
 # ---------------------------------------------------------------- render
+
+# ---------------------------------------------------------------- fliki
+FLIKI_KEY = os.environ.get("FLIKI_API_KEY", "").strip()
+FLIKI_API = "https://api.fliki.ai/v1/"
+FLIKI_TIMEOUT = 15 * 60
+
+def fliki_profile(state):
+    """Bu calismada Fliki kullanilacaksa profili dondurur, yoksa None (ucretsiz yonteme donulur)."""
+    prof = CFG.get("fliki")
+    if not prof or not FLIKI_KEY or os.environ.get("NO_FLIKI"):
+        return None
+    usage = state.get("fliki_usage") or {}
+    month = datetime.now(timezone.utc).strftime("%Y-%m")
+    if usage.get("month") == month and usage.get("count", 0) >= prof.get("monthly_cap", 0):
+        print("[fliki] aylik sinir doldu (%d), ucretsiz yonteme geciliyor" % usage["count"])
+        return None
+    return prof
+
+def _words():
+    prof = CFG.get("fliki") if FLIKI_KEY else None
+    return (prof or {}).get("words") or CFG["words"]
+
+def _scenes():
+    prof = CFG.get("fliki") if FLIKI_KEY else None
+    return (prof or {}).get("scenes") or "6 to 9"
+
+def _fliki_rules():
+    """Fliki her sahne cumlesinden bir yapay zeka gorseli uretir; senaryo buna gore yazilir."""
+    if not (CFG.get("fliki") and FLIKI_KEY):
+        return ""
+    rules = ("- Each scene sentence becomes ONE AI-generated image, so every sentence must name a concrete, "
+             "visible subject (a figure, creature, place or object) and stay under 14 words. Avoid abstract "
+             "sentences with nothing to show.\n"
+             "- Structure: scene 1 is a mysterious hook that withholds the name; the name is revealed in scene "
+             "2 or 3 as its own short sentence (e.g. 'Adı Okeanos.'); the middle builds the story with one "
+             "surprising turn; the last scene pays off the hook and echoes the first line so the video loops.\n")
+    if CFG["lang"] == "tr":
+        rules += ("- Hashtags: 3 to 5 relevant Turkish tags such as #mitoloji #yunanmitolojisi #tarih plus "
+                  "#shorts; never unrelated trending tags like #motivation.\n")
+    return rules
+
+def _fliki(method, path, body=None):
+    req = urllib.request.Request(
+        FLIKI_API + path, method=method,
+        data=json.dumps(body).encode() if body is not None else None,
+        headers={"Authorization": "Bearer " + FLIKI_KEY, "Content-Type": "application/json",
+                 "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("Fliki %s %s: HTTP %s %s" % (method, path, e.code, e.read()[:300]))
+
+def fliki_render(scenes, prof, out_mp4, title):
+    """Onayli senaryoyu Fliki'de dikey videoya cevirir ve indirir. Hata olursa istisna firlatir."""
+    script = "\n".join(re.sub(r"\s+", " ", sc["text"]).strip() for sc in scenes)
+    job = {"workflowType": "script", "workflowFormat": "video", "content": script,
+           "voiceId": prof["voiceId"], "aspectRatio": "9:16", "resolution": "1080p",
+           "visuals": "ai", "artStyle": prof["artStyle"], "sceneBreakdown": "lineBreak",
+           "subtitlePresetId": prof["subtitlePresetId"], "highlightSubtitles": True,
+           "bgMusicVolume": prof["bgMusicVolume"], "generateSfx": prof["generateSfx"],
+           "addPauses": prof["addPauses"], "fileName": title[:80], "shouldExport": True}
+    res = _fliki("POST", "generate/video", {"file": "Otomasyon " + CHANNEL_NAME, "payload": [job]})
+    files = ((res.get("data") or {}).get("filesCreated") or [])
+    if not res.get("success", True) or not files:
+        raise RuntimeError("Fliki is olusturmadi: %s" % json.dumps(res)[:300])
+    file_id = files[0]
+    print("[fliki] is baslatildi:", file_id, "| editor: https://app.fliki.ai/editor/" + file_id)
+    t0, last = time.time(), None
+    while time.time() - t0 < FLIKI_TIMEOUT:
+        time.sleep(15)
+        try:
+            st = _fliki("GET", "generate/status?fileId=" + urllib.parse.quote(file_id))
+        except RuntimeError as e:
+            print("[fliki] durum okunamadi, tekrar denenecek:", e)
+            continue
+        d = st.get("data") or st
+        status = d.get("status")
+        if status != last or d.get("progress") is not None:
+            print("[fliki] durum: %s %s" % (status, d.get("progress") or ""))
+            last = status
+        if status == "success" and d.get("download"):
+            req = urllib.request.Request(d["download"], headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r, open(out_mp4, "wb") as f:
+                f.write(r.read())
+            return file_id
+        if status in ("error", "canceled"):
+            raise RuntimeError("Fliki uretimi basarisiz: %s" % json.dumps(d)[:300])
+    raise RuntimeError("Fliki zaman asimi (%d dk)" % (FLIKI_TIMEOUT // 60))
+
 def render(video, mp3, ass, out_mp4, dur):
     subprocess.check_call([
         "ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", mp3,
@@ -922,17 +1019,39 @@ def main():
     ass = os.path.join(WORK, "subs.ass")
     mp4 = os.path.join(WORK, "final.mp4")
 
-    words, durations, dur = tts_scenes(scenes, voice, mp3)
-    print("[main] ses: %s, %.1f sn, %d sahne" % (voice, dur, len(scenes)))
-    print("[main] kanca:", story.get("hook_text"), "| stil:", ILLUSTRATION_STYLE[:40])
-    if not MIN_SECONDS <= dur <= MAX_SECONDS:
-        stop("video suresi uygun degil: %.1f sn" % dur)
+    engine, fliki_id = "ucretsiz", None
+    prof = fliki_profile(state)
+    if prof:
+        try:
+            fliki_id = fliki_render(scenes, prof, mp4, story["title"])
+            dur = media_duration(mp4)
+            print("[main] Fliki videosu hazir: %.1f sn, %d sahne" % (dur, len(scenes)))
+            if not MIN_SECONDS <= dur <= MAX_SECONDS:
+                raise RuntimeError("Fliki video suresi uygun degil: %.1f sn" % dur)
+            engine = "fliki"
+        except Exception as e:
+            print("[fliki] HATA, ucretsiz yonteme geciliyor:", e)
+            summary("### Fliki kullanilamadi\n%s" % e)
+    if engine == "fliki":
+        usage = state.get("fliki_usage") or {}
+        month = datetime.now(timezone.utc).strftime("%Y-%m")
+        if usage.get("month") != month:
+            usage = {"month": month, "count": 0}
+        usage["count"] = usage.get("count", 0) + 1
+        state["fliki_usage"] = usage
+    else:
+        words, durations, dur = tts_scenes(scenes, voice, mp3)
+        print("[main] ses: %s, %.1f sn, %d sahne" % (voice, dur, len(scenes)))
+        print("[main] kanca:", story.get("hook_text"), "| stil:", ILLUSTRATION_STYLE[:40])
+        if not MIN_SECONDS <= dur <= MAX_SECONDS:
+            stop("video suresi uygun degil: %.1f sn" % dur)
 
-    build_ass(words, ass, story.get("hook_text", ""))
-    video, real = build_visuals(scenes, durations)
-    if real < math.ceil(len(scenes) * MIN_REAL_CLIP_RATIO):
-        stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(scenes)))
-    render(video, mp3, ass, mp4, dur)
+        build_ass(words, ass, story.get("hook_text", ""))
+        video, real = build_visuals(scenes, durations)
+        if real < math.ceil(len(scenes) * MIN_REAL_CLIP_RATIO):
+            stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(scenes)))
+        render(video, mp3, ass, mp4, dur)
+    print("[main] uretim yontemi:", engine)
 
     hashtags = story.get("hashtags") or []
     if "#shorts" not in [h.lower() for h in hashtags]:
@@ -947,6 +1066,11 @@ def main():
     else:
         desc_tpl = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
                     "Narration script and some illustrations are AI-generated. Footage: Pexels.\n\n%s")
+    if engine == "fliki":
+        desc_tpl = desc_tpl.replace("Anlatım metni ve bazı görseller yapay zekâ ile hazırlanmıştır. Görüntüler: Pexels.",
+                                    "Anlatım metni, seslendirme ve görseller yapay zekâ ile hazırlanmıştır.")
+        desc_tpl = desc_tpl.replace("Narration script and some illustrations are AI-generated. Footage: Pexels.",
+                                    "Narration script, voice and visuals are AI-generated.")
     desc = (desc_tpl % (
         " ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
         " ".join(hashtags)))
@@ -954,7 +1078,7 @@ def main():
     if DRY_RUN:
         print("[main] DENEME MODU, yuklenmedi. Baslik:", title)
         print("[main] Metin:", " ".join(s["text"] for s in scenes))
-        summary("### Deneme videosu hazir\n**%s**\n\n%s" % (title, " ".join(s["text"] for s in scenes)))
+        summary("### Deneme videosu hazir (%s)\n**%s**\n\n%s" % (engine, title, " ".join(s["text"] for s in scenes)))
         return
 
     print("[main] Metin:", " ".join(s["text"] for s in scenes))
@@ -972,7 +1096,7 @@ def main():
     # uzun video secimi icin: hangi Short hangi konu/kaynak
     state["uploads"] = (state.get("uploads", []) + [{
         "id": video_id, "topic": src["topic"], "article": src["article"],
-        "url": src["url"], "publish_at": format_slot(slot)}])[-60:]
+        "url": src["url"], "publish_at": format_slot(slot), "engine": engine}])[-60:]
     save_state(state)
     print("[main] tamamlandi.")
 
