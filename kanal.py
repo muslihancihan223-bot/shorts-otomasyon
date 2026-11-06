@@ -54,6 +54,12 @@ def rapor():
             "var" if (b.get("image") or {}).get("bannerExternalUrl") else "yok"))
     except Exception as e:
         out("marka bilgisi okunamadi: %s" % e)
+    try:
+        st = yt.channels().list(part="status", mine=True).execute()["items"][0]["status"]
+        out("uzun video izni: %s | para kazanma uygunlugu: %s" % (
+            st.get("longUploadsStatus"), st.get("madeForKids") is False and "yetiskin kitle" or st.get("madeForKids")))
+    except Exception as e:
+        out("kanal durumu okunamadi: %s" % e)
     out("\n### Videolar (yeniden eskiye)")
     out("| tarih | durum | izl | beğeni | yorum | süre | başlık | id |\n|---|---|---|---|---|---|---|---|")
     for v in sorted(vids, key=lambda v: v["snippet"]["publishedAt"], reverse=True):
