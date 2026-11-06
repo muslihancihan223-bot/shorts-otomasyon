@@ -576,8 +576,10 @@ def pexels_clip(query, out_path, min_dur, used_ids):
             print("[pexels] indirme hatasi:", e)
     return False
 
+_STOP = {"a", "an", "the", "and", "or", "of", "in", "on", "up", "at", "to", "with", "from", "for", "by"}
+
 def fallback_query(query):
-    words = query.split()
+    words = [w for w in query.split() if w.lower() not in _STOP]
     return " ".join(words[-2:]) if len(words) > 2 else "cinematic landscape"
 
 SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|iframe)\b|href\s*=\s*['\"](?!#)|url\(\s*['\"]?(?!#)", re.I)
@@ -644,7 +646,9 @@ def rejected_visuals(scenes, items):
         "Each image is the background for that scene of a general knowledge video. List scenes whose "
         "image is broken, empty, ugly, misleading, or unrelated to the subject of the narration, or "
         "which shows readable text, a book title or a logo. A modern city behind a story about the "
-        "ancient world is unrelated. Attractive imagery that clearly evokes the subject is acceptable. "
+        "ancient world is unrelated. An image that shows a different animal, species, object or place "
+        "than the one named in the narration (for example an anteater in a story about pangolins) is "
+        "misleading and must be listed. Attractive imagery that clearly evokes the subject is acceptable. "
         'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
     try:
         bad = [int(x) - 1 for x in parse_json_block(ask_ai(content)).get("bad_scenes", [])]
