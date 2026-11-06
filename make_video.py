@@ -130,8 +130,9 @@ def _post_json(url, headers, body, timeout=300):
         headers=dict({"Content-Type": "application/json"}, **headers))
     return json.loads(urllib.request.urlopen(req, timeout=timeout).read())
 
-def _with_retry(label, call):
-    """Gecici hatalarda bekleyip yeniden dener, kalici hatada hemen birakir."""
+def _with_retry(label, call, quick429=False):
+    """Gecici hatalarda bekleyip yeniden dener, kalici hatada hemen birakir.
+    quick429: kota dolunca beklemeden siradaki modele gec."""
     last_err = None
     for wait in RETRY_WAITS + [None]:
         try:
@@ -144,7 +145,7 @@ def _with_retry(label, call):
                 pass
             print("[%s] hata: %s %s" % (label, e, detail))
             last_err = e
-            if e.code not in RETRY_CODES:
+            if e.code not in RETRY_CODES or (quick429 and e.code == 429):
                 break
         except Exception as e:
             print("[%s] hata: %s" % (label, e))
@@ -215,7 +216,7 @@ def ask_gemini(prompt, max_tokens=8192):
                 raise RuntimeError("bos yanit (%s)" % data["candidates"][0].get("finishReason"))
             return text
         try:
-            text = _with_retry("gemini " + model, call)
+            text = _with_retry("gemini " + model, call, quick429=(model != GEMINI_MODELS[-1]))
             print("[ai] model calisti:", model)
             return text
         except Exception:
@@ -332,7 +333,8 @@ def make_story(sources):
         "- 'hook_text' is the big on-screen text shown over the first seconds: a complete, punchy phrase "
         "of 3 to 7 words that makes people stop scrolling, true to the source, no hashtags or emojis.\n"
         "- " + CFG["words"] + " words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
-        "- Simple spoken " + CFG["language"] + ", no emojis, no clichés like 'did you know' or "
+        "- Natural, grammatically flawless spoken " + CFG["language"] + " as a native speaker would say it "
+        "(check verb voice, suffixes and word order in the hook, title and every scene), no emojis, no clichés like 'did you know' or "
         "'in this video' (or their translations).\n"
         "- End by paying off the hook with a satisfying final fact, not a request to subscribe.\n"
         "- For each scene write an 'illustration' in English: one sentence describing a single simple, striking "
@@ -402,7 +404,9 @@ def review_story(story):
         "source contradicts or does not support, or a statement that would leave viewers with a "
         "false impression; (2) it reads like a plain article summary with no clear angle; "
         "(3) the hook or on-screen hook is false or the ending never pays it off; "
-        "(4) it gives medical, legal, financial or political advice.\n"
+        "(4) it gives medical, legal, financial or political advice; "
+        "(5) the title, on-screen hook or script has grammar mistakes or unnatural phrasing for a native "
+        + CFG["language"] + " speaker (give the corrected wording).\n"
         "Natural storytelling, fair paraphrase and light figurative language are acceptable. "
         "Do not reject for nuance or word choice when the overall meaning is accurate.\n"
         'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}'))
@@ -702,7 +706,7 @@ def build_visuals(scenes, durations):
     missing = [i for i, x in enumerate(items) if not x]
     print("[cizim] cizilecek sahneler:", [i + 1 for i in missing])
     if missing:
-        with ThreadPoolExecutor(max_workers=3) as pool:
+        with ThreadPoolExecutor(max_workers=1 if CLAUDE_OFF else 3) as pool:
             for i, new in zip(missing, pool.map(draw, missing)):
                 items[i] = new
         for i in rejected_visuals(scenes, items):

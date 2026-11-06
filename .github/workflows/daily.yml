@@ -29,6 +29,7 @@ jobs:
   build-and-upload:
     strategy:
       fail-fast: false
+      max-parallel: 1   # ucretsiz yapay zeka kotasini iki kanal ayni anda tuketmesin
       matrix:
         channel: [en, tr]
     runs-on: ubuntu-latest
