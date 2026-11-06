@@ -23,5 +23,81 @@
     "Kola Superdeep Borehole",
     "Greek fire",
     "Today (American TV program)"
-  ]
+  ],
+  "fliki_usage": {
+    "month": "2026-11",
+    "count": 1
+  },
+  "fliki_pending": {
+    "file_id": "6aee5d7006bc93001c188a14",
+    "story": {
+      "source_index": 0,
+      "hook_text": "We've never drilled to the bottom.",
+      "title": "The Deepest Hole Humanity Ever Dug",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#science"
+      ],
+      "scenes": [
+        {
+          "text": "Humans built a metal drill to claw through the planet.",
+          "illustration": "A massive industrial drilling rig standing in a vast snowy wilderness.",
+          "visual": "industrial drilling rig"
+        },
+        {
+          "text": "This massive steel effort is known as the Kola Superdeep Borehole.",
+          "illustration": "A metallic cylindrical borehole opening set into the grey concrete ground.",
+          "visual": "deep metal borehole"
+        },
+        {
+          "text": "Engineers pushed the heavy machinery down through the rocky layers.",
+          "illustration": "A heavy metal drill bit spinning through deep subterranean dark rock.",
+          "visual": "underground rock drill"
+        },
+        {
+          "text": "Several narrower shafts branched outward from the main vertical shaft.",
+          "illustration": "A technical schematic showing multiple branching tunnels underground.",
+          "visual": "underground tunnel branches"
+        },
+        {
+          "text": "Riggers relied on powerful Uralmash machines to drive the project deeper.",
+          "illustration": "A colossal red industrial tower hoisting heavy steel pipes.",
+          "visual": "large industrial tower"
+        },
+        {
+          "text": "Other shorter exploratory shafts across different regions preceded this massive attempt.",
+          "illustration": "A metal drilling tower surrounded by flat arid plains.",
+          "visual": "desert drilling rig"
+        },
+        {
+          "text": "The project eventually pushed miles into the hard outer shell of the Earth.",
+          "illustration": "A deep dark vertical shaft disappearing into infinite darkness.",
+          "visual": "deep dark shaft"
+        },
+        {
+          "text": "This extraordinary plunge became the deepest human-made hole on the planet.",
+          "illustration": "An extremely deep subterranean pit glowing with faint underground heat.",
+          "visual": "deep subterranean pit"
+        },
+        {
+          "text": "Yet this record-breaking descent stopped far short of the planetary center.",
+          "illustration": "A glowing cross-section view of the thick planetary crust.",
+          "visual": "earth crust layers"
+        },
+        {
+          "text": "We have never actually drilled to the bottom.",
+          "illustration": "A tiny metallic drill bit resting against an immense solid rock wall.",
+          "visual": "drill and rock"
+        }
+      ],
+      "source": {
+        "topic": "Kola Superdeep Borehole",
+        "article": "Kola Superdeep Borehole",
+        "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+      }
+    },
+    "priority": "Kola Superdeep Borehole",
+    "created": 1794007114.1066082
+  }
 }
