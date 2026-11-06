@@ -55,7 +55,7 @@ LONG = {
     },
     "en": {
         "state": "state_long_en.json", "tz": "America/New_York", "weekday": 6, "hour": 20,  # Pazar 20:00 NY
-        "voices": ["en-US-AndrewNeural", "en-US-ChristopherNeural"], "rate": "-10%", "lang": "en",
+        "voices": ["en-US-ChristopherNeural", "en-US-GuyNeural"], "rate": "-10%", "lang": "en",
         "language": "English",
         "channel_desc": ("'Odd Origins', which tells the surprising true stories behind everyday things, "
                          "ancient wonders and lost civilizations in English"),
@@ -317,18 +317,41 @@ def write_chapter(src, outline, i):
 
 
 # ---------------------------------------------------------------- ses
-async def _tts(text, path):
+async def _tts_once(text, path, voice):
     import edge_tts
-    last = None
+    await edge_tts.Communicate(text, voice, rate=VOICE_RATE).save(path)
+    if not os.path.exists(path) or os.path.getsize(path) == 0:
+        raise RuntimeError("bos ses")
+
+
+def pick_voice():
+    """Videonun tamami tek sesle okunur: calisan ilk sesi kisa bir denemeyle sec."""
+    import time
+    test = os.path.join(WORK, "voice_test.mp3")
     for voice in LONG["voices"]:
+        for attempt in range(3):
+            try:
+                asyncio.run(_tts_once("Hello." if LONG["lang"] == "en" else "Merhaba.", test, voice))
+                log("ses:", voice)
+                return voice
+            except Exception as e:
+                log("ses denemesi basarisiz:", voice, e)
+                time.sleep(5 * (attempt + 1))
+    raise RuntimeError("hicbir ses calismadi")
+
+
+async def _tts(text, path):
+    """Secilen sesle okur; gecici hatalarda bekleyip ayni sesle tekrar dener (ses asla karismaz)."""
+    last = None
+    for attempt in range(6):
         try:
-            await edge_tts.Communicate(text, voice, rate=VOICE_RATE).save(path)
-            if os.path.getsize(path) > 0:
-                return
+            await _tts_once(text, path, VOICE)
+            return
         except Exception as e:
             last = e
-            log("ses bulunamadi/hata, siradaki deneniyor:", voice, e)
-    raise last or RuntimeError("tts basarisiz")
+            log("tts tekrar (%d): %s" % (attempt + 1, e))
+            await asyncio.sleep(5 * (attempt + 1))
+    raise RuntimeError("tts basarisiz: %s" % last)
 
 
 def silence(path, seconds):
@@ -342,12 +365,7 @@ def build_audio(segments, out_path):
     for k, seg in enumerate(segments):
         mp3 = os.path.join(WORK, "v_%03d.mp3" % k)
         wav = os.path.join(WORK, "v_%03d.wav" % k)
-        for attempt in range(3):
-            try:
-                asyncio.run(_tts(seg["text"], mp3))
-                break
-            except Exception as e:
-                log("tts hata, tekrar:", e)
+        asyncio.run(_tts(seg["text"], mp3))
         subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af",
                                "apad=pad_dur=%.3f" % seg["pause"], "-ar", "24000", "-ac", "1",
                                "-c:a", "pcm_s16le", wav])
@@ -619,6 +637,8 @@ def main():
     words = sum(len(s["text"].split()) for s in segments)
     log("toplam %d paragraf, %d kelime" % (len(segments), words))
 
+    global VOICE
+    VOICE = pick_voice()
     audio = os.path.join(WORK, "audio.m4a")
     durs = build_audio(segments, audio)
     total = sum(durs)
