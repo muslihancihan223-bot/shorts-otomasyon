@@ -916,6 +916,10 @@ def main():
 
     state["pending"] = None
     state["used_topics"] = (state.get("used_topics", []) + [src["topic"]])[-60:]
+    # uzun video secimi icin: hangi Short hangi konu/kaynak
+    state["uploads"] = (state.get("uploads", []) + [{
+        "id": video_id, "topic": src["topic"], "article": src["article"],
+        "url": src["url"], "publish_at": format_slot(slot)}])[-60:]
     save_state(state)
     print("[main] tamamlandi.")
 
