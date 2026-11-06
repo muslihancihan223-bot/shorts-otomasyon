@@ -648,6 +648,10 @@ def render(video, mp3, ass, out_mp4, dur):
 PUBLISH_TZ = ZoneInfo("America/New_York")
 PUBLISH_HOURS = (13, 20)            # kis: 21:00 ve 04:00 TR, yaz: 20:00 ve 03:00 TR
 MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
+# Kuyruk: siradaki bos yayin saati bundan daha uzaktaysa bu calisma video uretmez.
+# Workflow 3 saatte bir calisir; GitHub cron'u gecikse/atlasa da yaklasik 1 gunluk
+# planli video hazirda bekledigi icin yayin saatleri bos kalmaz.
+QUEUE_AHEAD = timedelta(hours=26)
 
 def next_publish_slot(now, last_slot=None):
     """Simdiden yeterince ileride olan, daha once alinmamis ilk yayin saatini verir."""
@@ -720,6 +724,14 @@ def stop(reason):
 
 def main():
     state = load_state()
+
+    if not DRY_RUN:
+        now = datetime.now(timezone.utc)
+        nxt = next_publish_slot(now, parse_slot(state.get("last_publish_at")))
+        if nxt - now > QUEUE_AHEAD:
+            print("[main] kuyruk dolu, siradaki bos yayin saati:", format_slot(nxt))
+            summary("### Kuyruk dolu\nSiradaki bos yayin saati (UTC): %s" % format_slot(nxt))
+            return
     used = [t.lower() for t in state.get("used_topics", [])]
 
     try:

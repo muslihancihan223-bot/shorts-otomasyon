@@ -2,10 +2,10 @@ name: Günlük Şort Üret ve Yükle
 
 on:
   schedule:
-    # Sadece uretim saati. Video 13:00 ve 20:00 New York saatinde yayinlanir (make_video.py).
-    # GitHub cron'u 9 saate kadar gecikebildigi icin erken baslatilir.
-    - cron: "7 3 * * *"
-    - cron: "7 9 * * *"
+    # Video 13:00 ve 20:00 New York saatinde yayinlanir (make_video.py).
+    # 3 saatte bir calisir; kuyruk doluysa hemen cikar. Boylece GitHub'in
+    # geciktirdigi/atladigi calismalar yayin saatlerini bos birakmaz.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
