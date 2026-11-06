@@ -57,6 +57,13 @@ CHANNELS = {
         "name": "Odd Origins", "lang": "en", "language": "English",
         "audience": "a global English-speaking audience",
         "voice": "en-US-ChristopherNeural", "rate": "+8%", "words": "90 to 125",
+        # Fliki: Odd Origins kimligi; krediler biterse sistem kendiliginden ucretsiz yonteme doner
+        "fliki": {"voiceId": "64c3dc6bb09657c53fe4789d",          # Gregory (Ultra, ABD erkek anlatici)
+                  "artStyle": "cinematic",                          # her konuya uyan sinematik AI gorseller
+                  "subtitlePresetId": "builtin-bold-outline",
+                  "bgMusicVolume": 15, "generateSfx": True, "addPauses": True,
+                  "monthly_cap": 62,
+                  "words": "80 to 115", "scenes": "9 to 12"},
         "state": "state.json", "tz": "America/New_York", "hours": (13, 20),
         "blocked": ["dead", "death", "dies", "died", "killed", "kill", "murder", "war"] + _MODERN_SENSITIVE,
         "styles": _STYLES_COMMON,
