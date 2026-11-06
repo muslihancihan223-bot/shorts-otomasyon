@@ -47,6 +47,12 @@ def rapor():
     s = ch["statistics"]
     out("## Kanal: %s | abone: %s | video: %s | toplam izlenme: %s" % (
         ch["snippet"]["title"], s.get("subscriberCount"), s.get("videoCount"), s.get("viewCount")))
+    try:
+        b = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]["brandingSettings"]
+        out("adres: %s | banner: %s" % (ch["snippet"].get("customUrl"),
+            "var" if (b.get("image") or {}).get("bannerExternalUrl") else "yok"))
+    except Exception as e:
+        out("marka bilgisi okunamadi: %s" % e)
     out("\n### Videolar (yeniden eskiye)")
     out("| tarih | durum | izl | beğeni | yorum | süre | başlık | id |\n|---|---|---|---|---|---|---|---|")
     for v in sorted(vids, key=lambda v: v["snippet"]["publishedAt"], reverse=True):
