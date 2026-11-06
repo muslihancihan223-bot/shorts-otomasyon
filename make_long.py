@@ -598,7 +598,11 @@ def main():
                     if out:
                         with open(out, "a") as f:
                             f.write("need=false\n")
-                    mv.stop(msg)
+                    # Her 6 saatte bir hata e-postasi gondermesin: uyari olarak kaydet ve sessizce cik.
+                    # Gunluk teknik kontrol bu uyariyi gorup Cihan'a hatirlatir.
+                    print("::warning::" + msg)
+                    mv.summary("### Uzun video atlandi\n" + msg)
+                    sys.exit(0)
                 log("UYARI (deneme modu, devam ediliyor):", msg)
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
