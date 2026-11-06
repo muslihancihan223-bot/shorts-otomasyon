@@ -1,16 +1,6 @@
 {
-  "done": [
-    "Silk Road"
-  ],
-  "uploads": [
-    {
-      "id": "xHoqkDfUptU",
-      "week": "2026-W45",
-      "article": "Silk Road",
-      "title": "The Winding Paths of the Ancient Silk Road | Calm History for Sleep",
-      "publish_at": "2026-11-09T01:00:00Z"
-    }
-  ],
+  "done": [],
+  "uploads": [],
   "retired": [
     {
       "id": "QPIMMH2IVtY",
@@ -18,6 +8,14 @@
       "article": "Silk Road",
       "title": "The Winding Paths of the Silk Road | Calm History for Sleep",
       "publish_at": "2026-11-09T01:00:00Z"
+    },
+    {
+      "id": "xHoqkDfUptU",
+      "week": "2026-W45",
+      "article": "Silk Road",
+      "title": "The Winding Paths of the Ancient Silk Road | Calm History for Sleep",
+      "publish_at": "2026-11-09T01:00:00Z",
+      "note": "YouTube'da bulunamadi: kanal dogrulanmamis (>15 dk)"
     }
   ]
 }
