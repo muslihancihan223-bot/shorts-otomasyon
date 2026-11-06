@@ -32,9 +32,9 @@ WORK = os.path.join(ROOT, "out")
 os.makedirs(WORK, exist_ok=True)
 
 CLAUDE_MODELS = ["claude-sonnet-5-5", "claude-haiku-5-5"]
-GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"]
 RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
-RETRY_WAITS = [15, 45]
+RETRY_WAITS = [20, 60]
 
 # ---------------------------------------------------------------- kanallar
 # CHANNEL=en -> Odd Origins (Ingilizce genel kultur), CHANNEL=tr -> Cihan Muslihan (Turkce mitoloji/tarih)
@@ -154,9 +154,14 @@ def _with_retry(label, call):
             time.sleep(wait)
     raise last_err
 
+CLAUDE_OFF = False   # bakiye/anahtar sorunu gorulurse bu calismada Claude bir daha denenmez
+
 def ask_claude(prompt, max_tokens=5000):
     """prompt metin veya Claude icerik listesi (metin + gorsel) olabilir."""
-    key = os.environ["ANTHROPIC_API_KEY"].strip()
+    global CLAUDE_OFF
+    key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+    if CLAUDE_OFF or not key:
+        raise RuntimeError("Claude kullanilamiyor")
     for model in CLAUDE_MODELS:
         def call():
             data = _post_json(
@@ -169,21 +174,46 @@ def ask_claude(prompt, max_tokens=5000):
             text = _with_retry("claude " + model, call)
             print("[ai] model calisti:", model)
             return text
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401, 402, 403):
+                # kredi bitti / anahtar gecersiz: diger Claude modelleri de calismaz
+                CLAUDE_OFF = True
+                print("[ai] Claude devre disi, ucretsiz Gemini kullanilacak")
+                break
         except Exception:
             continue
     raise RuntimeError("Claude modelleri yanit vermedi")
 
-def ask_gemini(prompt):
-    key = os.environ["GEMINI_API_KEY"].strip()
+def _gemini_parts(prompt):
+    """Claude bicimindeki icerigi (metin veya metin+gorsel listesi) Gemini parcalarina cevirir."""
+    if isinstance(prompt, str):
+        return [{"text": prompt}]
+    parts = []
+    for c in prompt:
+        if c.get("type") == "image":
+            parts.append({"inline_data": {"mime_type": c["source"]["media_type"],
+                                          "data": c["source"]["data"]}})
+        else:
+            parts.append({"text": c.get("text", "")})
+    return parts
+
+def ask_gemini(prompt, max_tokens=8192):
+    key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY yok")
     for model in GEMINI_MODELS:
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
                + model + ":generateContent?key=" + key)
         def call():
             data = _post_json(url, {}, {
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.7, "maxOutputTokens": 4000},
+                "contents": [{"parts": _gemini_parts(prompt)}],
+                "generationConfig": {"temperature": 0.7, "maxOutputTokens": max_tokens},
             })
-            return data["candidates"][0]["content"]["parts"][0]["text"]
+            parts = data["candidates"][0]["content"]["parts"]
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+            if not text.strip():
+                raise RuntimeError("bos yanit (%s)" % data["candidates"][0].get("finishReason"))
+            return text
         try:
             text = _with_retry("gemini " + model, call)
             print("[ai] model calisti:", model)
@@ -192,16 +222,17 @@ def ask_gemini(prompt):
             continue
     raise RuntimeError("Gemini modelleri yanit vermedi")
 
-def ask_ai(prompt):
+def ask_ai(prompt, max_tokens=5000):
+    """Once Claude (varsa ve bakiyesi yetiyorsa), olmazsa ucretsiz Gemini."""
     errors = []
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    if os.environ.get("ANTHROPIC_API_KEY") and not CLAUDE_OFF:
         try:
-            return ask_claude(prompt)
+            return ask_claude(prompt, max_tokens)
         except Exception as e:
             errors.append(str(e))
     if os.environ.get("GEMINI_API_KEY"):
         try:
-            return ask_gemini(prompt)
+            return ask_gemini(prompt, max(max_tokens, 8192))
         except Exception as e:
             errors.append(str(e))
     raise RuntimeError("Yapay zeka yanit vermedi: " + "; ".join(errors))
@@ -549,8 +580,6 @@ SVG_FORBIDDEN = re.compile(r"<\s*(script|text|image|foreignObject|iframe)\b|href
 
 def make_illustration(scene, index, out_path):
     """Claude'a sahne icin SVG cizdirir ve PNG'ye cevirir. Basarisizsa False."""
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        return False
     prompt = (
         "Draw one illustration as a complete, standalone SVG for a vertical video.\n"
         "IMAGE: " + scene["illustration"] + "\nSTYLE: " + ILLUSTRATION_STYLE + "\n"
@@ -559,7 +588,7 @@ def make_illustration(scene, index, out_path):
         "Do not use text, raster images, external links or scripts. Keep the code under 15 KB. "
         "Make it detailed and polished, not a simple icon. Return ONLY the SVG code.")
     try:
-        text = ask_claude(prompt, max_tokens=16000)
+        text = ask_ai(prompt, max_tokens=16000)
         m = re.search(r"<svg\b.*?</svg>", text, re.S | re.I)
         if not m:
             print("[cizim] sahne %d: SVG tamamlanmadi (%d karakter)" % (index + 1, len(text)))
@@ -592,8 +621,6 @@ def frame_b64(path):
 
 def rejected_visuals(scenes, items):
     """Claude'a kareleri gosterir, sahneye uymayanlarin sira numaralarini dondurur."""
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        return []
     content, indexes = [], []
     for i, (sc, item) in enumerate(zip(scenes, items)):
         if not item:
@@ -616,7 +643,7 @@ def rejected_visuals(scenes, items):
         "ancient world is unrelated. Attractive imagery that clearly evokes the subject is acceptable. "
         'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
     try:
-        bad = [int(x) - 1 for x in parse_json_block(ask_claude(content)).get("bad_scenes", [])]
+        bad = [int(x) - 1 for x in parse_json_block(ask_ai(content)).get("bad_scenes", [])]
         return [i for i in indexes if i in bad]
     except Exception as e:
         print("[gorsel] kare kontrolu atlandi:", e)
