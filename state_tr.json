@@ -29,7 +29,17 @@
     "Alexander the Great",
     "Cleopatra",
     "Lucifer",
-    "Egyptian pyramids"
+    "Egyptian pyramids",
+    "Hattusa"
   ],
-  "last_publish_at": null
+  "last_publish_at": "2026-11-06T17:00:00Z",
+  "uploads": [
+    {
+      "id": "bm5H3fNjREE",
+      "topic": "Hattusa",
+      "article": "Hattusa",
+      "url": "https://en.wikipedia.org/wiki/Hattusa",
+      "publish_at": "2026-11-06T17:00:00Z"
+    }
+  ]
 }
