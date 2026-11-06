@@ -9,7 +9,7 @@ on:
         type: choice
         options: [en, tr]
       komut:
-        description: "rapor | guncelle | sil | kanal_bilgi"
+        description: "rapor | guncelle | sil | kanal_bilgi | banner"
         default: rapor
         type: string
       veri:

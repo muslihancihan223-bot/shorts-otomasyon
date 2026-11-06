@@ -104,6 +104,17 @@ def kanal_bilgi(info):
                          body={"id": ch["id"], "brandingSettings": {"channel": channel}}).execute()
     out("kanal bilgisi guncellendi: %s" % ", ".join(k for k in info))
 
+def banner(info):
+    from googleapiclient.http import MediaFileUpload
+    media = MediaFileUpload(info["path"], mimetype="image/png", resumable=False)
+    url = yt.channelBanners().insert(media_body=media).execute()["url"]
+    ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+    branding = ch.get("brandingSettings", {})
+    branding.setdefault("image", {})["bannerExternalUrl"] = url
+    yt.channels().update(part="brandingSettings",
+                         body={"id": ch["id"], "brandingSettings": branding}).execute()
+    out("banner yuklendi")
+
 def sil(ids):
     for i in ids:
         yt.videos().delete(id=i).execute()
@@ -113,4 +124,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "rapor"
     data = json.loads(os.environ.get("VERI") or "[]")
     {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data),
-     "kanal_bilgi": lambda: kanal_bilgi(data)}[cmd]()
+     "kanal_bilgi": lambda: kanal_bilgi(data), "banner": lambda: banner(data)}[cmd]()
