@@ -169,7 +169,7 @@ def make_outline(src):
         "SOURCE TEXT (" + src["article"] + "):\n" + src["text"] + "\n\n"
         "Plan %d to %d chapters that retell the story chronologically, using ONLY facts from the source. "
         "Skip scholarly debates and modern reception unless they are part of the story.\n"
-        "Write in natural, flawless Turkish. " + TR_STYLE + "\n"
+        "Write in natural, flawless Turkish. %s\n"
         "- 'title': a calm, inviting YouTube title naming the story, max 70 characters, no emojis, "
         "no clickbait, in the style 'Odysseus'un Eve Dönüş Yolculuğu'\n"
         "- 'intro': 2 or 3 soft sentences welcoming the listener and saying what tonight's story is\n"
@@ -179,7 +179,7 @@ def make_outline(src):
         "- for each chapter: 'heading' (2 to 5 words) and 'plan' (which source events it covers, detailed "
         "enough for about 330 words of narration)\n"
         'Return ONLY JSON: {"title": "...", "story_tr": "...", "intro": "...", "outro": "...", '
-        '"chapters": [{"heading": "...", "plan": "..."}]}' % CHAPTERS)
+        '"chapters": [{"heading": "...", "plan": "..."}]}' % (CHAPTERS[0], CHAPTERS[1], TR_STYLE))
     data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
     chapters = [c for c in data.get("chapters", []) if c.get("heading") and c.get("plan")]
     assert len(chapters) >= 4 and data.get("title"), "bolum plani eksik"
@@ -195,8 +195,7 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "Write ONLY chapter %d: '%s' covering: %s\n\n"
          "RULES:\n"
          "- %s words of narration in natural, grammatically flawless Turkish, as a warm native storyteller "
-         "would speak it aloud. Calm, flowing sentences; gentle pacing; no exclamation marks. "
-         + TR_STYLE + "\n"
+         "would speak it aloud. Calm, flowing sentences; gentle pacing; no exclamation marks. %s\n"
          "- Reach the word count by retelling the source events of this chapter in rich, unhurried detail "
          "(settings, what characters do and feel as the source describes), never by padding or repetition.\n"
          "- State only facts supported by the SOURCE TEXT. No invented names, dates, numbers or quotes. "
@@ -209,7 +208,7 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "'misty mountains forest'. Only nature, sky, sea, landscapes, ancient ruins, fire or candles: "
          "no people, no animals in close-up, no modern objects, sports equipment or buildings. Vary them.\n"
          'Return ONLY JSON: {"paragraphs": [{"text": "...", "visual": "..."}]}'
-         % (i + 1, src["article"], src["text"], others, i + 1, ch["heading"], ch["plan"], CHAPTER_WORDS))
+         % (i + 1, src["article"], src["text"], others, i + 1, ch["heading"], ch["plan"], CHAPTER_WORDS, TR_STYLE))
     if previous:
         p += ("\n\nYour previous draft was:\n" + json.dumps(previous, ensure_ascii=False)
               + "\n\nFix these problems and return the full JSON again:\n- " + "\n- ".join(problems))
