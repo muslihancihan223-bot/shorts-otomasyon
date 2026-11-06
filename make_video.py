@@ -102,7 +102,7 @@ HOOK_SECONDS = 3.0
 
 MIN_SECONDS = 20
 MAX_SECONDS = 58
-MIN_REAL_CLIP_RATIO = 0.6
+MIN_REAL_CLIP_RATIO = 0.55
 MAX_REVISIONS = 3
 MAX_SOURCE_OVERLAP = 0.12   # senaryonun kaynaktan birebir alinabilecek en yuksek orani
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
@@ -694,6 +694,18 @@ def build_visuals(scenes, durations):
         items[i] = alt if pexels_clip(scenes[i]["visual"], alt, durations[i], used_ids) else None
     for i in rejected_visuals(scenes, items):
         items[i] = None
+
+    # hala bos olan sahnelere once daha genis bir video aramasi
+    for i, x in enumerate(items):
+        if not x:
+            q = fallback_query(scenes[i]["visual"])
+            wide = os.path.join(WORK, "wide_%02d.mp4" % i)
+            if pexels_clip(q, wide, durations[i], used_ids):
+                print("[gorsel] sahne %d genis arama: %s -> video bulundu" % (i + 1, q))
+                items[i] = wide
+    for i in rejected_visuals(scenes, items):
+        if items[i] and "wide_" in items[i]:
+            items[i] = None
 
     # hala bos olan sahnelere illustrasyon cizilir
     def draw(i):
