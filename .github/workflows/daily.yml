@@ -63,17 +63,25 @@ jobs:
 
       - name: Install ffmpeg
         if: steps.q.outputs.need == 'true'
-        timeout-minutes: 12
+        timeout-minutes: 15
         run: |
-          # apt aynasi bazen donuyor; zaman asimi + yeniden deneme
-          for i in 1 2 3; do
-            sudo timeout 150 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 update -qq \
-            && sudo timeout 240 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 install -y -qq ffmpeg librsvg2-bin \
-            && break
-            echo "apt denemesi $i basarisiz, tekrar deneniyor"; sleep 10
+          # apt aynasi bazen donuyor: kisa zaman asimiyla 2 deneme, olmazsa statik ffmpeg
+          ok=0
+          for i in 1 2; do
+            if sudo timeout 90 apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq \
+               && sudo timeout 180 apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y -qq ffmpeg librsvg2-bin; then
+              ok=1; break
+            fi
+            echo "apt denemesi $i basarisiz"; sleep 5
           done
+          if [ "$ok" = 0 ]; then
+            echo "apt kullanilamadi, statik ffmpeg indiriliyor"
+            curl -fsSL --retry 3 --max-time 240 -o /tmp/ff.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+            mkdir -p /tmp/ff && tar -xJf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+            sudo cp /tmp/ff/ffmpeg /tmp/ff/ffprobe /usr/local/bin/
+          fi
           ffmpeg -version | head -1
-          rsvg-convert --version
+          command -v rsvg-convert || echo "rsvg-convert yok, cairosvg kullanilacak"
 
       - name: Install Python deps
         if: steps.q.outputs.need == 'true'

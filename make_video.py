@@ -571,7 +571,11 @@ def make_illustration(scene, index, out_path):
         svg = os.path.join(WORK, "art_%02d.svg" % index)
         with open(svg, "w", encoding="utf-8") as f:
             f.write(m.group(0))
-        subprocess.check_call(["rsvg-convert", "-w", "1620", "-h", "2880", "-o", out_path, svg])
+        try:
+            subprocess.check_call(["rsvg-convert", "-w", "1620", "-h", "2880", "-o", out_path, svg])
+        except (OSError, subprocess.CalledProcessError):
+            import cairosvg   # apt kurulumu basarisiz olursa yedek donusturucu
+            cairosvg.svg2png(url=svg, write_to=out_path, output_width=1620, output_height=2880)
         return True
     except Exception as e:
         print("[cizim] sahne %d hata: %s" % (index + 1, e))
