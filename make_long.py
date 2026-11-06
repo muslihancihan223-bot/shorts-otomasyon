@@ -41,9 +41,10 @@ VOICE = mv.CFG["voice"]
 VOICE_RATE = "-12%"
 FPS = 24
 W, H = 1920, 1080
-CHAPTERS = (6, 8)
-CHAPTER_WORDS = "300 to 380"
-MIN_MINUTES = 12
+CHAPTERS = (8, 10)
+CHAPTER_WORDS = "300 to 360"
+MIN_CHAPTER_WORDS = 250
+MIN_MINUTES = 18
 PARA_PAUSE = 0.9
 CHAPTER_PAUSE = 2.6
 DRY_RUN = mv.DRY_RUN
@@ -51,6 +52,12 @@ FONT_CANDIDATES = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
 ]
+
+
+TR_STYLE = ("Address the listener politely and consistently as 'siz' (never 'sen'). Write mythological and "
+            "historical names the way they are commonly written in Turkish mythology books (for example "
+            "Kalypso, Polyphemos, Telemakhos, Penelope, Kikonlar, Lotosyiyenler, Phaiaklar, Athena, Poseidon), "
+            "never in English spelling.")
 
 
 def log(*a):
@@ -162,13 +169,16 @@ def make_outline(src):
         "SOURCE TEXT (" + src["article"] + "):\n" + src["text"] + "\n\n"
         "Plan %d to %d chapters that retell the story chronologically, using ONLY facts from the source. "
         "Skip scholarly debates and modern reception unless they are part of the story.\n"
-        "Write in natural, flawless Turkish:\n"
+        "Write in natural, flawless Turkish. " + TR_STYLE + "\n"
         "- 'title': a calm, inviting YouTube title naming the story, max 70 characters, no emojis, "
         "no clickbait, in the style 'Odysseus'un Eve Dönüş Yolculuğu'\n"
         "- 'intro': 2 or 3 soft sentences welcoming the listener and saying what tonight's story is\n"
         "- 'outro': 2 or 3 soft sentences closing the story and wishing a peaceful night\n"
-        "- for each chapter: 'heading' (2 to 5 words) and 'plan' (which source events it covers)\n"
-        'Return ONLY JSON: {"title": "...", "intro": "...", "outro": "...", '
+        "- 'story_tr': the Turkish name of the story or subject, as it would appear in a sentence "
+        "such as 'Bu gece ... hikâyesini dinliyoruz' (for example 'Odysseia' or 'Gılgamış Destanı')\n"
+        "- for each chapter: 'heading' (2 to 5 words) and 'plan' (which source events it covers, detailed "
+        "enough for about 330 words of narration)\n"
+        'Return ONLY JSON: {"title": "...", "story_tr": "...", "intro": "...", "outro": "...", '
         '"chapters": [{"heading": "...", "plan": "..."}]}' % CHAPTERS)
     data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
     chapters = [c for c in data.get("chapters", []) if c.get("heading") and c.get("plan")]
@@ -185,7 +195,10 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "Write ONLY chapter %d: '%s' covering: %s\n\n"
          "RULES:\n"
          "- %s words of narration in natural, grammatically flawless Turkish, as a warm native storyteller "
-         "would speak it aloud. Calm, flowing sentences; gentle pacing; no exclamation marks.\n"
+         "would speak it aloud. Calm, flowing sentences; gentle pacing; no exclamation marks. "
+         + TR_STYLE + "\n"
+         "- Reach the word count by retelling the source events of this chapter in rich, unhurried detail "
+         "(settings, what characters do and feel as the source describes), never by padding or repetition.\n"
          "- State only facts supported by the SOURCE TEXT. No invented names, dates, numbers or quotes. "
          "Where the source mentions different versions of a myth, you may say so softly.\n"
          "- Do not describe violence graphically; keep it soft and storybook-like.\n"
@@ -193,7 +206,8 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "- Split into 4 to 6 paragraphs. For each paragraph also give 'visual': a calm landscape stock "
          "video search phrase of 2 to 4 concrete English words that fits its mood and setting, such as "
          "'ancient ruins sunset', 'calm sea night', 'starry sky timelapse', 'candle flame dark', "
-         "'misty mountains forest'. No people's names. Vary them.\n"
+         "'misty mountains forest'. Only nature, sky, sea, landscapes, ancient ruins, fire or candles: "
+         "no people, no animals in close-up, no modern objects, sports equipment or buildings. Vary them.\n"
          'Return ONLY JSON: {"paragraphs": [{"text": "...", "visual": "..."}]}'
          % (i + 1, src["article"], src["text"], others, i + 1, ch["heading"], ch["plan"], CHAPTER_WORDS))
     if previous:
@@ -207,8 +221,10 @@ def review_chapter(src, heading, text):
         "You are a strict fact checker and Turkish editor for a calm mythology retelling.\n\n"
         "SOURCE TEXT:\n" + src["text"] + "\n\nCHAPTER '" + heading + "':\n" + text + "\n\n"
         "Reject only for serious problems: (1) a concrete claim the source contradicts or does not "
-        "support (names, events, relationships, numbers); (2) grammar mistakes or unnatural Turkish "
-        "that a native listener would notice; (3) graphic violence.\n"
+        "support (names, events, relationships, numbers); (2) grammar mistakes, misspelled or non-existent "
+        "Turkish words, or unnatural Turkish that a native listener would notice; (3) graphic violence; "
+        "(4) names written in English spelling instead of their common Turkish form, or addressing the "
+        "listener as 'sen' instead of 'siz'.\n"
         "Fair paraphrase and gentle storytelling language are acceptable.\n"
         'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}'))
     if verdict.get("approved"):
@@ -226,6 +242,12 @@ def write_chapter(src, outline, i):
                  for p in data.get("paragraphs", []) if str(p.get("text", "")).strip()]
         if len(paras) < 2:
             problems, draft = ["Return 4 to 6 non-empty paragraphs."], data
+            continue
+        n_words = sum(len(p["text"].split()) for p in paras)
+        if n_words < MIN_CHAPTER_WORDS:
+            log("bolum %d cok kisa (%d kelime), genisletiliyor" % (i + 1, n_words))
+            problems, draft = ["Too short: %d words. Expand to %s words by retelling this chapter's source "
+                               "events in fuller, calmer detail." % (n_words, CHAPTER_WORDS)], {"paragraphs": paras}
             continue
         problems = review_chapter(src, heading, "\n\n".join(p["text"] for p in paras))
         log("bolum %d '%s': %d paragraf, %d kelime, sorun: %s" % (
@@ -499,6 +521,18 @@ def main():
     log("konu:", src["article"], "| kaynak uzunlugu:", len(src["text"]))
 
     outline = make_outline(src)
+    for part in ("intro", "outro"):
+        for attempt in range(3):
+            probs = review_chapter(src, part, outline[part])
+            if not probs:
+                break
+            log("%s duzeltiliyor: %s" % (part, probs))
+            outline[part] = mv.parse_json_block(mv.ask_ai(
+                "Rewrite this short Turkish " + part + " for a calm bedtime retelling of " + src["article"]
+                + ", fixing these problems:\n- " + "\n- ".join(probs) + "\n\nText:\n" + outline[part]
+                + "\n\n" + TR_STYLE + '\nReturn ONLY JSON: {"text": "..."}')).get("text", outline[part]).strip()
+        else:
+            raise RuntimeError(part + " denetimi gecemedi")
     log("baslik:", outline["title"], "| bolumler:", [c["heading"] for c in outline["chapters"]])
     segments = [{"text": outline["intro"].strip(), "visual": "starry sky timelapse",
                  "pause": CHAPTER_PAUSE, "chapter_title": "Giriş"}]
@@ -513,6 +547,9 @@ def main():
             segments.append(seg)
     segments.append({"text": outline["outro"].strip(), "visual": "calm sea night", "pause": 4.0,
                      "chapter_title": "Kapanış"})
+    with open(os.path.join(WORK, "script.txt"), "w", encoding="utf-8") as f:
+        f.write(outline["title"] + "\n\n" + "\n\n".join(
+            ("## " + s["chapter_title"] + "\n" if s.get("chapter_title") else "") + s["text"] for s in segments))
     words = sum(len(s["text"].split()) for s in segments)
     log("toplam %d paragraf, %d kelime" % (len(segments), words))
 
@@ -535,11 +572,12 @@ def main():
 
     title = outline["title"].strip()
     full_title = (title + " | Uyumadan Önce Dinle")[:100]
+    story_tr = (outline.get("story_tr") or title).strip()
     desc = ("%s\n\nBu gece %s hikâyesini sakin bir anlatımla dinliyoruz. Gözlerinizi kapatın, rahatça "
             "uzanın ve hikâyenin sizi alıp götürmesine izin verin.\n\nBölümler:\n%s\n\n"
             "Kaynak: %s (%s), CC BY-SA lisanslı.\nAnlatım metni yapay zekâ ile hazırlanmış ve kaynağa göre "
             "denetlenmiştir. Görüntüler: Pexels.\n\n#mitoloji #uykuhikayesi #tarih #uyumadanöncedinle"
-            % (outline["intro"].strip(), src["article"], chapters_text(segments, durs), src["article"], src["url"]))
+            % (outline["intro"].strip(), story_tr, chapters_text(segments, durs), src["article"], src["url"]))
     tags = ["mitoloji", "uyku hikayesi", "uyumadan önce dinle", "sesli hikaye", "tarih", "efsane",
             src["article"], "yunan mitolojisi", "masal", "uyku"]
 
