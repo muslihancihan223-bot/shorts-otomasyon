@@ -6,7 +6,17 @@
     "Antikythera mechanism",
     "Greek fire",
     "Zipper",
-    "Voynich manuscript"
+    "Voynich manuscript",
+    "Socotra"
   ],
-  "last_publish_at": "2026-11-06T18:00:00Z"
+  "last_publish_at": "2026-11-07T01:00:00Z",
+  "uploads": [
+    {
+      "id": "RgMB3UufYSg",
+      "topic": "Socotra",
+      "article": "Socotra",
+      "url": "https://en.wikipedia.org/wiki/Socotra",
+      "publish_at": "2026-11-07T01:00:00Z"
+    }
+  ]
 }
