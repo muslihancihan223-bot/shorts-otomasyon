@@ -1,0 +1,29 @@
+# Kanal hedefleri (başlangıç: 6 Kasım 2026)
+
+Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Haftalık analiz bu dosyayı okur ve "İlerleme" bölümüne bir satır ekler.
+
+## Başlangıç
+| Kanal | Abone | Toplam izlenme | Video |
+|---|---|---|---|
+| Cihan Muslihan (tr) | 35 | 37.479 | 77 (29'u liste dışı) |
+| Odd Origins (en) | 0 | 0 | 0 |
+
+## 30 gün (6 Aralık 2026)
+- Hiç kaçmayan yayın: tr 30, en 60 video (en az %90'ı zamanında)
+- Ortalama izleme yüzdesi her iki kanalda %70+
+- Odd Origins: 100 abone, en az 1 video 10.000+ izlenme
+- Cihan Muslihan: 100 abone, son 30 günün video başı ortalaması 500+ izlenme
+
+## 90 gün (6 Şubat 2027)
+- Odd Origins: 1.000 abone
+- Cihan Muslihan: 500 abone, video başı ortalama 1.000+ izlenme
+- Her kanalda en iyi giden 2-3 konu alanı veriyle belirlenmiş ve üretim onlara kaydırılmış olsun
+
+## Kurallar
+- Hız için doğruluktan ödün yok: kaynak kontrolü ve dil denetimi gevşetilmez, tıklama tuzağı yok.
+- Her hafta en fazla bir büyük değişiklik denenir ki etkisi ölçülebilsin.
+
+## İlerleme
+| Tarih | tr abone | tr ort. izlenme | en abone | en ort. izlenme | Not |
+|---|---|---|---|---|---|
+| 2026-11-06 | 35 | - | 0 | - | Başlangıç, iki kanal otomasyonu kuruldu |
