@@ -58,7 +58,12 @@ jobs:
         env:
           CHANNEL: ${{ matrix.channel }}
           DRY_RUN: ${{ inputs.dry_run }}
-        run: python make_long.py --check
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ matrix.channel == 'tr' && secrets.REFRESH_TOKEN || secrets.REFRESH_TOKEN_EN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python make_long.py --check
       - name: Install ffmpeg
         if: steps.q.outputs.need == 'true'
         timeout-minutes: 15

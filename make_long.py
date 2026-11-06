@@ -542,6 +542,11 @@ def chapters_text(segments, durs):
     return "\n".join(lines)
 
 
+def long_uploads_status():
+    ch = youtube().channels().list(part="status", mine=True).execute()["items"][0]
+    return ch.get("status", {}).get("longUploadsStatus")
+
+
 def upload_long(path, thumb, title, desc, tags, slot):
     from googleapiclient.http import MediaFileUpload
     yt = youtube()
@@ -558,6 +563,11 @@ def upload_long(path, thumb, title, desc, tags, slot):
         if status:
             log("yukleniyor: %%%d" % int(status.progress() * 100))
     vid = resp["id"]
+    items = yt.videos().list(part="status", id=vid).execute().get("items", [])
+    st = items[0]["status"] if items else {}
+    if not items or st.get("uploadStatus") in ("rejected", "failed", "deleted"):
+        mv.stop("YouTube yuklenen uzun videoyu kabul etmedi (%s): durum=%s red=%s hata=%s" % (
+            vid, st.get("uploadStatus"), st.get("rejectionReason"), st.get("failureReason")))
     try:
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb, mimetype="image/jpeg")).execute()
         log("kapak gorseli yuklendi")
@@ -575,6 +585,21 @@ def main():
     if "--check" in sys.argv:
         need = DRY_RUN or key not in [u.get("week") for u in state.get("uploads", [])]
         log("hafta %s, yayin %s, uretim gerekli: %s" % (key, mv.format_slot(slot), need))
+        if need and os.environ.get("REFRESH_TOKEN"):
+            # 15 dakikadan uzun videolar yalnizca dogrulanmis kanallarda kalir; dogrulanmamis kanalda
+            # yukleme "basarili" gorunur ama YouTube videoyu sonradan kaldirir.
+            izin = long_uploads_status()
+            log("kanal uzun video izni:", izin)
+            if izin != "allowed":
+                msg = ("Kanal 15 dakikadan uzun video yukleyemiyor (longUploadsStatus=%s). "
+                       "Kanal sahibi youtube.com/verify adresinden telefonla dogrulama yapmali." % izin)
+                if not DRY_RUN:
+                    out = os.environ.get("GITHUB_OUTPUT")
+                    if out:
+                        with open(out, "a") as f:
+                            f.write("need=false\n")
+                    mv.stop(msg)
+                log("UYARI (deneme modu, devam ediliyor):", msg)
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
             with open(out, "a") as f:
