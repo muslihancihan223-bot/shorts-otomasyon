@@ -111,6 +111,35 @@ DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 BLOCKED_WORDS = CFG["blocked"]
 UA = "shorts-otomasyon/5.0"
 
+# ---------------------------------------------------------------- turkce anlatim uslubu
+TR_NARRATION = (
+    "TURKISH NARRATION STYLE (very important): tell it like a gifted native oral storyteller (a 'masalci' "
+    "or 'meddah'), never like an encyclopedia or a school textbook. Use the simple past (-di/-dı) for "
+    "events, the past continuous (-iyordu) to paint scenes, and occasionally the present tense for vivid "
+    "moments. Use the legend form (-miş) only now and then, e.g. 'Derler ki...'. NEVER end sentences with "
+    "the formal copula endings -dır/-dir/-tır/-tir, -mıştır/-miştir or -maktadır/-mektedir (wrong: "
+    "'dönmemiştir', 'bilinmektedir', 'kabul edilir ki ... olmuştur'). Mix short and long sentences, use "
+    "natural spoken connectors (Ama, İşte o an, Sonra, Derken). Example of the desired voice (style only, "
+    "do not reuse its content): \"Gece çökmüştü ve dağın tepesinde rüzgâr usulca esiyordu. Prometheus "
+    "ateşin başında uzun süre bekledi. Elindeki rezene sapını yavaşça kora yaklaştırdı; kıvılcım titredi, "
+    "sonra sessizce tutuştu. Kimse görmeden dağdan indi. Aşağıda, karanlıkta üşüyen insanlar vardı. Onlara "
+    "ilk kez ışığı getirdi. Derler ki o geceden sonra hiçbir ocak eskisi gibi sönmedi.\"")
+
+_TR_FORMAL_END = re.compile(r"(d[ıiuü]r|t[ıiuü]r)$")
+
+def tr_style_problems(text, allowed=1):
+    """Ansiklopedik '-dir/-mistir/-mektedir' cumle sonlarini sayar; fazlaysa duzeltme istegi dondurur."""
+    bad = []
+    for sent in re.split(r"(?<=[.!?…])\s+", text.strip()):
+        words = re.findall(r"[a-zçğıöşüâîû']+", sent.lower())
+        if words and (_TR_FORMAL_END.search(words[-1]) or re.search(r"(makta|mekte)d[ıi]r", sent.lower())):
+            bad.append(sent.strip())
+    if len(bad) > allowed:
+        return ["Rewrite in natural oral storytelling Turkish (simple past -di, past continuous -iyordu, "
+                "vivid present). These sentences use the encyclopedic -dır/-mıştır/-mektedir ending, which "
+                "is forbidden: " + " | ".join(bad[:8])]
+    return []
+
 # ---------------------------------------------------------------- state
 def load_state():
     try:
@@ -333,6 +362,7 @@ def make_story(sources):
         "- 'hook_text' is the big on-screen text shown over the first seconds: a complete, punchy phrase "
         "of 3 to 7 words that makes people stop scrolling, true to the source, no hashtags or emojis.\n"
         "- " + CFG["words"] + " words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
+        + (("- " + TR_NARRATION + "\n") if CFG["lang"] == "tr" else "") +
         "- Natural, grammatically flawless spoken " + CFG["language"] + " as a native speaker would say it "
         "(check verb voice, suffixes and word order in the hook, title and every scene), no emojis, no clichés like 'did you know' or "
         "'in this video' (or their translations).\n"
@@ -392,6 +422,8 @@ def review_story(story):
     script = " ".join(sc["text"] for sc in story["scenes"])
     source = story["source"]["text"]
     problems = []
+    if CFG["lang"] == "tr":
+        problems += tr_style_problems(script + " " + story.get("hook_text", ""), allowed=0)
     overlap = source_overlap(script, source)
     print("[kontrol] kaynakla birebir benzerlik: %%%d" % round(overlap * 100))
     if overlap > MAX_SOURCE_OVERLAP:

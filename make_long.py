@@ -57,7 +57,7 @@ FONT_CANDIDATES = [
 TR_STYLE = ("Address the listener politely and consistently as 'siz' (never 'sen'). Write mythological and "
             "historical names the way they are commonly written in Turkish mythology books (for example "
             "Kalypso, Polyphemos, Telemakhos, Penelope, Kikonlar, Lotosyiyenler, Phaiaklar, Athena, Poseidon), "
-            "never in English spelling.")
+            "never in English spelling. " + mv.TR_NARRATION)
 
 
 def log(*a):
@@ -224,6 +224,7 @@ def review_chapter(src, heading, text):
         "Turkish words, or unnatural Turkish that a native listener would notice; (3) graphic violence; "
         "(4) names written in English spelling instead of their common Turkish form, or addressing the "
         "listener as 'sen' instead of 'siz'.\n"
+        "(5) encyclopedic or textbook tone instead of a warm oral storyteller's voice.\n"
         "Fair paraphrase and gentle storytelling language are acceptable.\n"
         'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}'))
     if verdict.get("approved"):
@@ -249,7 +250,8 @@ def write_chapter(src, outline, i):
             problems, draft = ["Too short: %d words. Expand to %s words by retelling this chapter's source "
                                "events in fuller, calmer detail." % (n_words, CHAPTER_WORDS)], {"paragraphs": paras}
             continue
-        problems = review_chapter(src, heading, "\n\n".join(p["text"] for p in paras))
+        body = "\n\n".join(p["text"] for p in paras)
+        problems = mv.tr_style_problems(body) or review_chapter(src, heading, body)
         log("bolum %d '%s': %d paragraf, %d kelime, sorun: %s" % (
             i + 1, heading, len(paras), sum(len(p["text"].split()) for p in paras), problems or "yok"))
         if not problems:
@@ -523,7 +525,7 @@ def main():
     outline = make_outline(src)
     for part in ("intro", "outro"):
         for attempt in range(3):
-            probs = review_chapter(src, part, outline[part])
+            probs = mv.tr_style_problems(outline[part], allowed=0) or review_chapter(src, part, outline[part])
             if not probs:
                 break
             log("%s duzeltiliyor: %s" % (part, probs))
