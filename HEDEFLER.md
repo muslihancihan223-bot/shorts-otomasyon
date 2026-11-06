@@ -25,6 +25,14 @@ Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Ha
 - Başlangıç verisi: eski 7-9 dk'lık uzun videolarda ortalama izlenme 1,5-2,5 dk (%18-35). Ölçüt: ortalama izlenme süresi ve toplam izlenme saati.
 - 30 gün hedefi: 4 uzun video, video başı ortalama izlenme süresi 4 dk+.
 
+## Yönetim rutini (Claude)
+- **Her gün:** yayınlar zamanında çıktı mı, hata var mı (21:17 teknik kontrol). Kaçan yayın aynı gün telafi edilir.
+- **Her pazar:** haftalık rapor. İlk 48 saatte ortalamanın 2 katını geçen konular "kazanan" sayılır; sonraki haftanın üretimi o alanlara kaydırılır.
+- **Kazanan konular kanallar arasında taşınır:** bir kanalda tutan konu diğer kanalın diline uyarlanıp yeniden üretilir (state dosyalarındaki `oncelikli` listesi).
+- **Başlık testi:** 48 saatte izleme oranı %50'nin altında kalan videonun başlığı bir kez değiştirilir, sonuç not edilir.
+- **Temizlik:** kanal kimliğine uymayan (dil/konu) videolar silinmez, liste dışına alınır.
+- **Cihan'dan istenenler (API yapamıyor):** uzun videoyu Short'lara "İlgili video" olarak bağlamak, profil resmi.
+
 ## Kurallar
 - Hız için doğruluktan ödün yok: kaynak kontrolü ve dil denetimi gevşetilmez, tıklama tuzağı yok.
 - Her hafta en fazla bir büyük değişiklik denenir ki etkisi ölçülebilsin.
@@ -33,3 +41,4 @@ Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Ha
 | Tarih | tr abone | tr ort. izlenme | en abone | en ort. izlenme | Not |
 |---|---|---|---|---|---|
 | 2026-11-06 | 35 | - | 0 | - | Başlangıç, iki kanal otomasyonu kuruldu |
+| 2026-11-07 | 34 | - | 0 | - | Bulgu: tr kanalda son 28 günün ~%80 izlenmesi İngilizce Kola Short'undan (857 izl., %66,5 izleme oranı, çoğu ABD). Haftanın değişikliği: Kola, Greek fire, Today show Odd Origins için öncelikli yeniden üretim |
