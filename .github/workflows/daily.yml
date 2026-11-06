@@ -2,12 +2,17 @@ name: Günlük Şort Üret ve Yükle
 
 on:
   schedule:
-    # Video 13:00 ve 20:00 New York saatinde yayinlanir (make_video.py).
+    # en (Odd Origins): 13:00 ve 20:00 New York saatinde yayin; tr (Cihan Muslihan): 20:00 Istanbul.
     # 3 saatte bir calisir; kuyruk doluysa hemen cikar. Boylece GitHub'in
     # geciktirdigi/atladigi calismalar yayin saatlerini bos birakmaz.
     - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
+      kanal:
+        description: "Hangi kanal"
+        type: choice
+        options: [both, en, tr]
+        default: both
       dry_run:
         description: "Deneme: video uret ama yukleme"
         type: boolean
@@ -22,18 +27,42 @@ permissions:
 
 jobs:
   build-and-upload:
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [en, tr]
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
+      - name: Kanal secimi
+        id: sec
+        run: |
+          if [ -z "${{ inputs.kanal }}" ] || [ "${{ inputs.kanal }}" = "both" ] || [ "${{ inputs.kanal }}" = "${{ matrix.channel }}" ]; then
+            echo "run=true" >> $GITHUB_OUTPUT
+          else
+            echo "run=false" >> $GITHUB_OUTPUT
+          fi
+
       - name: Checkout
+        if: steps.sec.outputs.run == 'true'
         uses: actions/checkout@v4
 
       - name: Setup Python
+        if: steps.sec.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
+      - name: Kuyruk kontrolu
+        id: q
+        if: steps.sec.outputs.run == 'true'
+        env:
+          CHANNEL: ${{ matrix.channel }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python make_video.py --check
+
       - name: Install ffmpeg
+        if: steps.q.outputs.need == 'true'
         timeout-minutes: 12
         run: |
           # apt aynasi bazen donuyor; zaman asimi + yeniden deneme
@@ -47,14 +76,17 @@ jobs:
           rsvg-convert --version
 
       - name: Install Python deps
+        if: steps.q.outputs.need == 'true'
         run: pip install -r requirements.txt
 
       - name: Make and upload video
+        if: steps.q.outputs.need == 'true'
         env:
+          CHANNEL: ${{ matrix.channel }}
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
           CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
-          # Ingilizce Shorts 'Odd Origins' kanalina yuklenir
-          REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN_EN }}
+          # en -> Odd Origins (REFRESH_TOKEN_EN), tr -> Cihan Muslihan (REFRESH_TOKEN)
+          REFRESH_TOKEN: ${{ matrix.channel == 'tr' && secrets.REFRESH_TOKEN || secrets.REFRESH_TOKEN_EN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -62,30 +94,33 @@ jobs:
         run: python make_video.py
 
       - name: Deneme videosunu sakla
-        if: ${{ inputs.dry_run }}
+        if: ${{ inputs.dry_run && steps.q.outputs.need == 'true' }}
         uses: actions/upload-artifact@v4
         with:
-          name: deneme-videosu
+          name: deneme-videosu-${{ matrix.channel }}
           path: out/final.mp4
           retention-days: 3
 
       - name: Deneme kareleri
-        if: ${{ inputs.dry_run }}
+        if: ${{ inputs.dry_run && steps.q.outputs.need == 'true' }}
         run: |
           ffmpeg -y -loglevel error -i out/final.mp4 -vf "fps=1/5,scale=360:-2,tile=5x2" -frames:v 1 onizleme.jpg
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git checkout -B onizleme
+          git checkout -B onizleme-${{ matrix.channel }}
           git add -f onizleme.jpg
           git commit -m "deneme kareleri [skip ci]"
-          git push -f origin onizleme
+          git push -f origin onizleme-${{ matrix.channel }}
 
-      - name: Commit state.json
-        if: ${{ !inputs.dry_run }}
+      - name: Commit state
+        if: ${{ !inputs.dry_run && steps.q.outputs.need == 'true' }}
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add state.json
-          git diff --cached --quiet || git commit -m "state guncelle [skip ci]"
-          git pull --rebase origin main
-          git push
+          git add state*.json
+          git diff --cached --quiet || git commit -m "state guncelle (${{ matrix.channel }}) [skip ci]"
+          # iki kanal ayni anda yazabilir; cakisirsa yeniden dene
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            sleep $((RANDOM % 10 + 5))
+          done

@@ -28,7 +28,6 @@ import urllib.parse
 import urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-STATE_FILE = os.path.join(ROOT, "state.json")
 WORK = os.path.join(ROOT, "out")
 os.makedirs(WORK, exist_ok=True)
 
@@ -37,18 +36,69 @@ GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
 RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
 RETRY_WAITS = [15, 45]
 
-VOICE = "en-US-ChristopherNeural"   # kanal kimligi icin her videoda ayni ses
-CHANNEL_NAME = "Odd Origins"
-CATEGORIES = [
-    "ancient civilizations", "world history curiosities", "famous inventions", "astronomy and space",
-    "the human body", "animals and nature", "world geography", "famous works of art",
-    "classic literature", "origins of everyday objects", "mathematics in daily life",
-    "physics in daily life", "architecture wonders", "origins of words and languages",
-    "history of food", "music history", "oceans and earth science", "explorers and discoveries",
+# ---------------------------------------------------------------- kanallar
+# CHANNEL=en -> Odd Origins (Ingilizce genel kultur), CHANNEL=tr -> Cihan Muslihan (Turkce mitoloji/tarih)
+_MODERN_SENSITIVE = [
+    "shooting", "shot", "crash", "attack", "bomb", "suicide", "rape", "abuse", "arrest", "charged",
+    "trial", "lawsuit", "election", "vote", "ballot", "president", "senate", "congress",
+    "cancer", "injury", "injured", "hospital", "disease", "virus", "out for the season",
+    "alito", "trump", "biden", "harris", "stock", "bitcoin", "crypto", "bill",
 ]
-ILLUSTRATION_STYLE = ("modern flat vector editorial illustration, rich saturated colors, deep navy "
-                      "background, warm gold accents, layered shapes, soft gradients, strong central subject")
-VOICE_RATE = "+8%"
+_STYLES_COMMON = [
+    "cinematic painterly digital art, dramatic side lighting, muted earthy palette, atmospheric depth",
+    "bold flat vector illustration, bright teal and coral palette, clean geometric shapes, strong central subject",
+    "vintage engraving-inspired illustration, sepia and cream tones, fine line shading, aged paper texture",
+    "low-poly 3D look, cool blue and violet palette, soft rim light, crisp facets",
+    "warm watercolor-style illustration, soft washes of ochre, rust and sky blue, gentle gradients",
+    "modern flat vector editorial illustration, deep navy background, warm gold accents, layered shapes",
+]
+CHANNELS = {
+    "en": {
+        "name": "Odd Origins", "lang": "en", "language": "English",
+        "audience": "a global English-speaking audience",
+        "voice": "en-US-ChristopherNeural", "rate": "+8%", "words": "90 to 125",
+        "state": "state.json", "tz": "America/New_York", "hours": (13, 20),
+        "blocked": ["dead", "death", "dies", "died", "killed", "kill", "murder", "war"] + _MODERN_SENSITIVE,
+        "styles": _STYLES_COMMON,
+        "categories": [
+            "ancient civilizations", "world history curiosities", "famous inventions", "astronomy and space",
+            "the human body", "animals and nature", "world geography", "famous works of art",
+            "classic literature", "origins of everyday objects", "mathematics in daily life",
+            "physics in daily life", "architecture wonders", "origins of words and languages",
+            "history of food", "music history", "oceans and earth science", "explorers and discoveries",
+        ],
+    },
+    "tr": {
+        "name": "Cihan Muslihan", "lang": "tr", "language": "Turkish",
+        "audience": "a Turkish audience that loves mythology, legends and ancient history",
+        "voice": "tr-TR-AhmetNeural", "rate": "+5%", "words": "70 to 105",
+        "state": "state_tr.json", "tz": "Europe/Istanbul", "hours": (20,),
+        # mitolojide savas/olum anlatinin parcasi; yalnizca modern hassas konular elenir
+        "blocked": ["murder"] + _MODERN_SENSITIVE,
+        "styles": _STYLES_COMMON[:3] + [
+            "ancient Greek red-figure pottery style, terracotta and black, elegant silhouettes, ornamental borders",
+            "epic fantasy concept art, stormy sky, glowing highlights, deep shadows, heroic scale",
+            "byzantine mosaic-inspired illustration, gold tesserae, deep blue and crimson, stylized figures",
+        ],
+        "categories": [
+            "Greek mythology gods and titans", "Greek mythology heroes", "Greek mythology monsters and creatures",
+            "Norse mythology", "Turkic and Central Asian mythology", "Egyptian mythology",
+            "Mesopotamian mythology and epics", "Roman history curiosities", "ancient Greek history",
+            "Trojan War and Homeric epics", "Hittites and ancient Anatolia", "lost cities and ancient wonders",
+            "legendary kings and queens of antiquity", "Book of Dede Korkut and Turkic epics",
+            "mythical creatures around the world", "ancient battles and famous last stands",
+        ],
+    },
+}
+CHANNEL = (os.environ.get("CHANNEL") or "en").strip().lower()
+CFG = CHANNELS[CHANNEL]
+STATE_FILE = os.path.join(ROOT, CFG["state"])
+VOICE = CFG["voice"]                 # kanal kimligi icin her videoda ayni ses
+CHANNEL_NAME = CFG["name"]
+CATEGORIES = CFG["categories"]
+ILLUSTRATION_STYLE = random.choice(CFG["styles"])   # bir videoda tek stil, videolar arasi cesitlilik
+VOICE_RATE = CFG["rate"]
+HOOK_SECONDS = 3.0
 
 MIN_SECONDS = 20
 MAX_SECONDS = 58
@@ -58,13 +108,7 @@ MAX_SOURCE_OVERLAP = 0.12   # senaryonun kaynaktan birebir alinabilecek en yukse
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 
 # Hassas konular: yanlis bilgi riski yuksek oldugu icin en basta elenir
-BLOCKED_WORDS = [
-    "dead", "death", "dies", "died", "killed", "kill", "murder", "shooting", "shot",
-    "crash", "attack", "war", "bomb", "suicide", "rape", "abuse", "arrest", "charged",
-    "trial", "lawsuit", "election", "vote", "ballot", "president", "senate", "congress",
-    "cancer", "injury", "injured", "hospital", "disease", "virus", "out for the season",
-    "alito", "trump", "biden", "harris", "stock", "bitcoin", "crypto", "bill",
-]
+BLOCKED_WORDS = CFG["blocked"]
 UA = "shorts-otomasyon/5.0"
 
 # ---------------------------------------------------------------- state
@@ -196,7 +240,7 @@ def propose_topics(used):
     print("[konu] alan:", category)
     data = parse_json_block(ask_ai(
         "Suggest 10 English Wikipedia article titles in the field of '" + category + "' that could "
-        "become fascinating general knowledge videos for a global audience. Favor concrete subjects "
+        "become fascinating short videos for " + CFG["audience"] + ". Favor concrete subjects "
         "with a surprising story and strong visual possibilities. Avoid living people, politics, "
         "graphic violence, medical topics, and overused trivia.\n"
         "Do not suggest any of these: " + json.dumps(used[-60:]) + "\n"
@@ -232,7 +276,8 @@ def make_story(sources):
                       % (i, s["topic"], s["article"], s["text"]))
     prompt = (
         "You write narration for '" + CHANNEL_NAME + "', a YouTube Shorts channel that teaches "
-        "fascinating general knowledge to a global English audience.\n"
+        "fascinating stories and general knowledge to " + CFG["audience"] + ". "
+        "Write all viewer-facing text (scenes, hook_text, title, hashtags) in " + CFG["language"] + ".\n"
         "Below are candidate topics, each with reference text.\n\n"
         + "\n\n".join(blocks) + "\n\n"
         "Pick the ONE topic that makes the most fascinating and visually rich Short. "
@@ -251,11 +296,15 @@ def make_story(sources):
         "of a living person.\n"
         "- If no topic qualifies, return exactly {\"skip\": true}.\n\n"
         "STYLE RULES:\n"
-        "- Line one is a curiosity hook that stops the scroll, true to the source.\n"
-        "- 90 to 125 words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
-        "- Simple spoken English, no emojis, no 'did you know', no 'in this video'.\n"
+        "- Line one is a curiosity hook that stops the scroll, true to the source. It must work in the "
+        "first two seconds: a surprising claim, a strange contrast or a sharp question, never a slow intro.\n"
+        "- 'hook_text' is the big on-screen text shown over the first seconds: a complete, punchy phrase "
+        "of 3 to 7 words that makes people stop scrolling, true to the source, no hashtags or emojis.\n"
+        "- " + CFG["words"] + " words in total, 6 to 9 scenes, each scene one short spoken sentence.\n"
+        "- Simple spoken " + CFG["language"] + ", no emojis, no clichés like 'did you know' or "
+        "'in this video' (or their translations).\n"
         "- End by paying off the hook with a satisfying final fact, not a request to subscribe.\n"
-        "- For each scene write an 'illustration': one sentence describing a single simple, striking "
+        "- For each scene write an 'illustration' in English: one sentence describing a single simple, striking "
         "image that shows what that sentence says, with no text, no real person's likeness, no logos.\n"
         "- For each scene also write 'visual': a stock video search phrase of 2 to 4 concrete English "
         "words showing that scene's real subject or place, such as 'egyptian pyramids desert' or "
@@ -264,6 +313,7 @@ def make_story(sources):
         "Return ONLY valid JSON:\n"
         "{\n"
         '  "source_index": 0,\n'
+        '  "hook_text": "short on-screen hook",\n'
         '  "title": "honest curiosity title naming the subject, max 70 characters, no hashtags",\n'
         '  "hashtags": ["#shorts", "#facts", "#relevanttag"],\n'
         '  "scenes": [{"text": "spoken sentence", "illustration": "image description", "visual": "stock search phrase"}]\n'
@@ -279,7 +329,8 @@ def make_story(sources):
         print("[kontrol] senaryo duzeltiliyor (%d):" % (attempt + 1), problems)
         revised = _parse_story(ask_ai(
             prompt + "\n\nYour previous draft was:\n"
-            + json.dumps({"source_index": story["source_index"], "title": story["title"],
+            + json.dumps({"source_index": story["source_index"], "hook_text": story.get("hook_text"),
+                          "title": story["title"],
                           "hashtags": story.get("hashtags"), "scenes": story["scenes"]})
             + "\n\nFix these problems and return the full JSON again:\n- "
             + "\n- ".join(problems)), sources)
@@ -314,11 +365,12 @@ def review_story(story):
         problems.append("Too much wording is copied from the source. Rewrite in original words.")
     verdict = parse_json_block(ask_ai(
         "You are a strict fact checker and editor reviewing a YouTube Short before publication.\n\n"
-        "SOURCE TEXT:\n" + source + "\n\nTITLE: " + story["title"] + "\nSCRIPT:\n" + script + "\n\n"
+        "SOURCE TEXT:\n" + source + "\n\nTITLE: " + story["title"] + "\nON-SCREEN HOOK: "
+        + story.get("hook_text", "") + "\nSCRIPT:\n" + script + "\n\n"
         "Reject only for serious problems: (1) a concrete factual claim or title claim that the "
         "source contradicts or does not support, or a statement that would leave viewers with a "
         "false impression; (2) it reads like a plain article summary with no clear angle; "
-        "(3) the hook is false or the ending never pays it off; "
+        "(3) the hook or on-screen hook is false or the ending never pays it off; "
         "(4) it gives medical, legal, financial or political advice.\n"
         "Natural storytelling, fair paraphrase and light figurative language are acceptable. "
         "Do not reject for nuance or word choice when the overall meaning is accurate.\n"
@@ -345,6 +397,7 @@ def _parse_story(text, sources):
                            "visual": str(sc.get("visual", "")).strip() or "cinematic landscape"})
     assert story.get("title") and len(scenes) >= 4, "senaryo eksik"
     story["scenes"] = scenes
+    story["hook_text"] = re.sub(r"\s+", " ", str(story.get("hook_text") or "")).strip()[:60]
     story["source"] = sources[idx]
     story["source_index"] = idx
     return story
@@ -402,14 +455,20 @@ def tts_scenes(scenes, voice, final_mp3):
     return all_words, durations, media_duration(final_mp3)
 
 # ---------------------------------------------------------------- altyazi
-def build_ass(words, path):
-    """3'erli kelime gruplari; konusulan kelime sari vurgulanir."""
+def upper_text(w):
+    if CFG["lang"] == "tr":
+        w = w.replace("i", "İ").replace("ı", "I")
+    return w.upper()
+
+def build_ass(words, path, hook=""):
+    """3'erli kelime gruplari; konusulan kelime sari vurgulanir. Basta buyuk kanca yazisi."""
     header = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n"
               "WrapStyle: 0\nScaledBorderAndShadow: yes\n\n"
               "[V4+ Styles]\n"
               "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, "
-              "BackColour, Bold, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-              "Style: Main,DejaVu Sans,80,&H00FFFFFF,&H00000000,&H96000000,-1,7,2,2,70,70,560\n\n"
+              "BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
+              "Style: Main,DejaVu Sans,80,&H00FFFFFF,&H00000000,&H96000000,-1,1,7,2,2,70,70,560\n"
+              "Style: Hook,DejaVu Sans,94,&H00FFFFFF,&H28000000,&H00000000,-1,3,22,0,8,90,90,300\n\n"
               "[Events]\n"
               "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
 
@@ -418,7 +477,7 @@ def build_ass(words, path):
         return "%d:%02d:%02d.%02d" % (cs // 360000, cs % 360000 // 6000, cs % 6000 // 100, cs % 100)
 
     def clean(w):
-        return re.sub(r"[{}\\]", "", w).upper()
+        return upper_text(re.sub(r"[{}\\]", "", w))
 
     events = []
     for g in range(0, len(words), 3):
@@ -438,6 +497,10 @@ def build_ass(words, path):
                 parts.append(("{\\c&H0000E5FF&}%s{\\c&H00FFFFFF&}" % clean(x["word"]))
                              if m == k else clean(x["word"]))
             events.append("Dialogue: 0,%s,%s,Main,,0,0,0,,%s" % (ts(start), ts(end), " ".join(parts)))
+    hook = re.sub(r"[{}\\]", "", hook or "").strip()
+    if hook:
+        events.insert(0, "Dialogue: 1,%s,%s,Hook,,0,0,0,,{\\fad(0,350)}%s"
+                      % (ts(0), ts(HOOK_SECONDS), upper_text(hook)))
     with open(path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(events) + "\n")
 
@@ -645,8 +708,8 @@ def render(video, mp3, ass, out_mp4, dur):
 # ---------------------------------------------------------------- yayin saati
 # GitHub cron'u saatlerce gecikebildigi icin yayin saatini YouTube belirler.
 # Saatler ABD Dogu saatine gore; yaz/kis saati gecisi otomatik izlenir.
-PUBLISH_TZ = ZoneInfo("America/New_York")
-PUBLISH_HOURS = (13, 20)            # kis: 21:00 ve 04:00 TR, yaz: 20:00 ve 03:00 TR
+PUBLISH_TZ = ZoneInfo(CFG["tz"])
+PUBLISH_HOURS = CFG["hours"]        # en: NY 13:00/20:00 (kis TR 21:00/04:00), tr: Istanbul 20:00
 MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
 # Kuyruk: siradaki bos yayin saati bundan daha uzaktaysa bu calisma video uretmez.
 # Workflow 3 saatte bir calisir; GitHub cron'u gecikse/atlasa da yaklasik 1 gunluk
@@ -694,6 +757,8 @@ def upload(video_path, title, description, tags, publish_at):
             "description": description,
             "tags": [t.lstrip("#") for t in tags],
             "categoryId": "27",
+            "defaultLanguage": CFG["lang"],
+            "defaultAudioLanguage": CFG["lang"],
         },
         "status": {
             "privacyStatus": "private",   # publishAt yalnizca private videoda gecerli
@@ -758,10 +823,11 @@ def main():
 
     words, durations, dur = tts_scenes(scenes, voice, mp3)
     print("[main] ses: %s, %.1f sn, %d sahne" % (voice, dur, len(scenes)))
+    print("[main] kanca:", story.get("hook_text"), "| stil:", ILLUSTRATION_STYLE[:40])
     if not MIN_SECONDS <= dur <= MAX_SECONDS:
         stop("video suresi uygun degil: %.1f sn" % dur)
 
-    build_ass(words, ass)
+    build_ass(words, ass, story.get("hook_text", ""))
     video, real = build_visuals(scenes, durations)
     if real < math.ceil(len(scenes) * MIN_REAL_CLIP_RATIO):
         stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(scenes)))
@@ -774,8 +840,13 @@ def main():
     if len(title) <= 92:
         title += " #shorts"
     src = story["source"]
-    desc = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
-    "Narration script and some illustrations are AI-generated. Footage: Pexels.\n\n%s" % (
+    if CFG["lang"] == "tr":
+        desc_tpl = ("%s\n\n%s - mitoloji, efsaneler ve antik tarih.\n\nKaynak: %s (%s), CC BY-SA lisanslı.\n"
+                    "Anlatım metni ve bazı görseller yapay zekâ ile hazırlanmıştır. Görüntüler: Pexels.\n\n%s")
+    else:
+        desc_tpl = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
+                    "Narration script and some illustrations are AI-generated. Footage: Pexels.\n\n%s")
+    desc = (desc_tpl % (
         " ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
         " ".join(hashtags)))
 
@@ -797,5 +868,21 @@ def main():
     save_state(state)
     print("[main] tamamlandi.")
 
+def queue_needs_video():
+    state = load_state()
+    now = datetime.now(timezone.utc)
+    nxt = next_publish_slot(now, parse_slot(state.get("last_publish_at")))
+    return nxt - now <= QUEUE_AHEAD, nxt
+
 if __name__ == "__main__":
+    if "--check" in sys.argv:
+        # Workflow on kontrolu: kuyruk doluysa agir kurulumlar hic yapilmaz
+        need, nxt = queue_needs_video()
+        print("[kontrol] %s | siradaki bos yayin saati: %s | uretim gerekli: %s"
+              % (CHANNEL, format_slot(nxt), need))
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a") as f:
+                f.write("need=%s\n" % ("true" if need or DRY_RUN else "false"))
+        sys.exit(0)
     main()
