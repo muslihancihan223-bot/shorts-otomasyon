@@ -30,9 +30,10 @@
     "Cleopatra",
     "Lucifer",
     "Egyptian pyramids",
-    "Hattusa"
+    "Hattusa",
+    "Diogenes"
   ],
-  "last_publish_at": "2026-11-06T17:00:00Z",
+  "last_publish_at": "2026-11-07T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -40,6 +41,13 @@
       "article": "Hattusa",
       "url": "https://en.wikipedia.org/wiki/Hattusa",
       "publish_at": "2026-11-06T17:00:00Z"
+    },
+    {
+      "id": "A0e6CJYJ7nQ",
+      "topic": "Diogenes",
+      "article": "Diogenes",
+      "url": "https://en.wikipedia.org/wiki/Diogenes",
+      "publish_at": "2026-11-07T17:00:00Z"
     }
   ]
 }
