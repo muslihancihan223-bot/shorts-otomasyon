@@ -134,6 +134,8 @@ def kapak(info):
 
 def durum(ids):
     """Salt okuma: videonun yukleme/isleme/red durumu (uploads listesinde gorunmeyenler icin)."""
+    ch = yt.channels().list(part="snippet,status", mine=True).execute()["items"][0]
+    out("kanal: %s | uzun video (>15 dk) izni: %s" % (ch["snippet"]["title"], ch["status"].get("longUploadsStatus")))
     r = yt.videos().list(part="snippet,status,processingDetails,contentDetails", id=",".join(ids)).execute()
     found = {v["id"]: v for v in r.get("items", [])}
     for i in ids:
