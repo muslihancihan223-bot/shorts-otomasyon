@@ -154,7 +154,7 @@ def _with_retry(label, call):
             time.sleep(wait)
     raise last_err
 
-def ask_claude(prompt, max_tokens=2500):
+def ask_claude(prompt, max_tokens=5000):
     """prompt metin veya Claude icerik listesi (metin + gorsel) olabilir."""
     key = os.environ["ANTHROPIC_API_KEY"].strip()
     for model in CLAUDE_MODELS:
