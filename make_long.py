@@ -41,9 +41,9 @@ VOICE = mv.CFG["voice"]
 VOICE_RATE = "-12%"
 FPS = 24
 W, H = 1920, 1080
-CHAPTERS = (8, 10)
-CHAPTER_WORDS = "300 to 360"
-MIN_CHAPTER_WORDS = 250
+CHAPTERS = (10, 12)
+CHAPTER_WORDS = "260 to 330"
+MIN_CHAPTER_WORDS = 210
 MIN_MINUTES = 18
 PARA_PAUSE = 0.9
 CHAPTER_PAUSE = 2.6
@@ -177,7 +177,7 @@ def make_outline(src):
         "- 'story_tr': the Turkish name of the story or subject, as it would appear in a sentence "
         "such as 'Bu gece ... hikâyesini dinliyoruz' (for example 'Odysseia' or 'Gılgamış Destanı')\n"
         "- for each chapter: 'heading' (2 to 5 words) and 'plan' (which source events it covers, detailed "
-        "enough for about 330 words of narration)\n"
+        "enough for about 300 words of narration; give every chapter a substantial share of the source events)\n"
         'Return ONLY JSON: {"title": "...", "story_tr": "...", "intro": "...", "outro": "...", '
         '"chapters": [{"heading": "...", "plan": "..."}]}' % (CHAPTERS[0], CHAPTERS[1], TR_STYLE))
     data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
@@ -233,8 +233,8 @@ def review_chapter(src, heading, text):
 
 def write_chapter(src, outline, i):
     heading = outline["chapters"][i]["heading"]
-    draft, problems = None, None
-    for attempt in range(mv.MAX_REVISIONS + 1):
+    draft, problems, expansions = None, None, 0
+    for attempt in range(mv.MAX_REVISIONS + 3):
         data = mv.parse_json_block(mv.ask_ai(chapter_prompt(src, outline, i, problems, draft), max_tokens=6000))
         paras = [{"text": re.sub(r"\s+", " ", str(p.get("text", ""))).strip(),
                   "visual": str(p.get("visual", "")).strip() or "ancient ruins sunset"}
@@ -243,7 +243,8 @@ def write_chapter(src, outline, i):
             problems, draft = ["Return 4 to 6 non-empty paragraphs."], data
             continue
         n_words = sum(len(p["text"].split()) for p in paras)
-        if n_words < MIN_CHAPTER_WORDS:
+        if n_words < MIN_CHAPTER_WORDS and expansions < 2:
+            expansions += 1
             log("bolum %d cok kisa (%d kelime), genisletiliyor" % (i + 1, n_words))
             problems, draft = ["Too short: %d words. Expand to %s words by retelling this chapter's source "
                                "events in fuller, calmer detail." % (n_words, CHAPTER_WORDS)], {"paragraphs": paras}
