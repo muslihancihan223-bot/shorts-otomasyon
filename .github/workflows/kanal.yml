@@ -28,4 +28,5 @@ jobs:
           CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
           REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
           VERI: ${{ inputs.veri }}
-        run: python kanal.py "${{ inputs.komut }}"
+          KOMUT: ${{ inputs.komut }}
+        run: python kanal.py "$KOMUT"
