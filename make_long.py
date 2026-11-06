@@ -31,14 +31,51 @@ import make_video as mv   # ortak yardimcilar (yapay zeka, Pexels, ffprobe, duru
 ROOT = mv.ROOT
 WORK = os.path.join(ROOT, "out_long")
 os.makedirs(WORK, exist_ok=True)
-STATE_FILE = os.path.join(ROOT, "state_long.json")
 SHORT_STATE = os.path.join(ROOT, mv.CFG["state"])
 
-TZ = ZoneInfo("Europe/Istanbul")
-PUBLISH_WEEKDAY = 5          # Cumartesi
-PUBLISH_HOUR = 21
-VOICE = mv.CFG["voice"]
-VOICE_RATE = "-12%"
+EN_STYLE = ("Write like a warm, gifted native English storyteller reading aloud at bedtime: simple past tense "
+            "for events, the past continuous to paint scenes, gentle sensory detail drawn from the source, a mix "
+            "of short and long sentences, natural spoken connectors (And so, Meanwhile, Years later). Never sound "
+            "like an encyclopedia, a lecture or a list of dates. Address the listener as 'you' only in the intro "
+            "and outro.")
+
+LONG = {
+    "tr": {
+        "state": "state_long.json", "tz": "Europe/Istanbul", "weekday": 5, "hour": 21,   # Cumartesi 21:00
+        "voices": [mv.CFG["voice"]], "rate": "-12%", "lang": "tr", "language": "Turkish",
+        "channel_desc": "'Cihan Muslihan', which tells mythology, legends and ancient history in Turkish",
+        "topic_brief": ("rich, story-driven myths, epics or legends from ancient history, suitable for a calm "
+                        "20-minute bedtime retelling for a Turkish audience (Greek, Norse, Egyptian, Mesopotamian, "
+                        "Turkic, Anatolian or Roman). Prefer long articles with a clear narrative arc (journeys, "
+                        "quests, origins of gods, legendary kings)"),
+        "title_example": "Odysseus'un Eve Dönüş Yolculuğu",
+        "story_example": "'Bu gece ... hikâyesini dinliyoruz' (for example 'Odysseia' or 'Gılgamış Destanı')",
+        "intro_label": "Giriş", "outro_label": "Kapanış",
+        "title_suffix": " | Uyumadan Önce Dinle", "badge": "UYUMADAN ÖNCE DİNLE",
+    },
+    "en": {
+        "state": "state_long_en.json", "tz": "America/New_York", "weekday": 6, "hour": 20,  # Pazar 20:00 NY
+        "voices": ["en-US-AndrewNeural", "en-US-ChristopherNeural"], "rate": "-10%", "lang": "en",
+        "language": "English",
+        "channel_desc": ("'Odd Origins', which tells the surprising true stories behind everyday things, "
+                         "ancient wonders and lost civilizations in English"),
+        "topic_brief": ("rich, story-driven histories of origins: how an everyday thing, food, custom, invention, "
+                        "city, wonder or lost civilization came to be (for example History of tea, Silk Road, "
+                        "Library of Alexandria, History of paper, Bronze Age collapse, Voynich manuscript), "
+                        "suitable for a calm 20-minute bedtime telling for a global English audience. Prefer long "
+                        "articles with a clear narrative arc across time"),
+        "title_example": "The Long Journey of Tea Across the World",
+        "story_example": "'Tonight we follow the story of ...' (for example 'tea' or 'the Silk Road')",
+        "intro_label": "Introduction", "outro_label": "Goodnight",
+        "title_suffix": " | Calm History for Sleep", "badge": "HISTORY FOR SLEEP",
+    },
+}[mv.CHANNEL]
+STATE_FILE = os.path.join(ROOT, LONG["state"])
+TZ = ZoneInfo(LONG["tz"])
+PUBLISH_WEEKDAY = LONG["weekday"]
+PUBLISH_HOUR = LONG["hour"]
+VOICE = LONG["voices"][0]
+VOICE_RATE = LONG["rate"]
 FPS = 24
 W, H = 1920, 1080
 CHAPTERS = (10, 12)
@@ -58,6 +95,7 @@ TR_STYLE = ("Address the listener politely and consistently as 'siz' (never 'sen
             "historical names the way they are commonly written in Turkish mythology books (for example "
             "Kalypso, Polyphemos, Telemakhos, Penelope, Kikonlar, Lotosyiyenler, Phaiaklar, Athena, Poseidon), "
             "never in English spelling. " + mv.TR_NARRATION)
+STYLE = TR_STYLE if LONG["lang"] == "tr" else EN_STYLE
 
 
 def log(*a):
@@ -132,10 +170,7 @@ def best_recent_short(done_articles):
 
 def propose_topic(done_articles):
     data = mv.parse_json_block(mv.ask_ai(
-        "Suggest 8 English Wikipedia article titles that are rich, story-driven myths, epics or legends "
-        "from ancient history, suitable for a calm 20-minute bedtime retelling for a Turkish audience "
-        "(Greek, Norse, Egyptian, Mesopotamian, Turkic, Anatolian or Roman). Prefer long articles with a "
-        "clear narrative arc (journeys, quests, origins of gods, legendary kings).\n"
+        "Suggest 8 English Wikipedia article titles that are " + LONG["topic_brief"] + ".\n"
         "Do not suggest any of these: " + json.dumps(done_articles[-40:]) + "\n"
         'Return ONLY JSON: {"topics": ["Exact article title", "..."]}'))
     return [str(t).strip() for t in data.get("topics", []) if str(t).strip()]
@@ -163,23 +198,23 @@ def wikipedia_full(title):
 # ---------------------------------------------------------------- senaryo
 def make_outline(src):
     prompt = (
-        "You are planning a calm, long-form bedtime retelling for the Turkish YouTube channel "
-        "'Cihan Muslihan', which tells mythology, legends and ancient history in Turkish. "
+        "You are planning a calm, long-form bedtime retelling for the YouTube channel "
+        + LONG["channel_desc"] + ". "
         "Listeners often fall asleep to these videos, so the story must flow gently in order.\n\n"
         "SOURCE TEXT (" + src["article"] + "):\n" + src["text"] + "\n\n"
         "Plan %d to %d chapters that retell the story chronologically, using ONLY facts from the source. "
         "Skip scholarly debates and modern reception unless they are part of the story.\n"
-        "Write in natural, flawless Turkish. %s\n"
+        "Write all text in natural, flawless %s. %s\n"
         "- 'title': a calm, inviting YouTube title naming the story, max 70 characters, no emojis, "
-        "no clickbait, in the style 'Odysseus'un Eve Dönüş Yolculuğu'\n"
+        "no clickbait, in the style '%s'\n"
         "- 'intro': 2 or 3 soft sentences welcoming the listener and saying what tonight's story is\n"
         "- 'outro': 2 or 3 soft sentences closing the story and wishing a peaceful night\n"
-        "- 'story_tr': the Turkish name of the story or subject, as it would appear in a sentence "
-        "such as 'Bu gece ... hikâyesini dinliyoruz' (for example 'Odysseia' or 'Gılgamış Destanı')\n"
+        "- 'story_tr': the name of the story or subject, as it would appear in a sentence "
+        "such as %s\n"
         "- for each chapter: 'heading' (2 to 5 words) and 'plan' (which source events it covers, detailed "
         "enough for about 300 words of narration; give every chapter a substantial share of the source events)\n"
         'Return ONLY JSON: {"title": "...", "story_tr": "...", "intro": "...", "outro": "...", '
-        '"chapters": [{"heading": "...", "plan": "..."}]}' % (CHAPTERS[0], CHAPTERS[1], TR_STYLE))
+        '"chapters": [{"heading": "...", "plan": "..."}]}' % (CHAPTERS[0], CHAPTERS[1], LONG["language"], STYLE, LONG["title_example"], LONG["story_example"]))
     data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
     chapters = [c for c in data.get("chapters", []) if c.get("heading") and c.get("plan")]
     assert len(chapters) >= 4 and data.get("title"), "bolum plani eksik"
@@ -190,11 +225,11 @@ def make_outline(src):
 def chapter_prompt(src, outline, i, problems=None, previous=None):
     ch = outline["chapters"][i]
     others = "\n".join("%d. %s: %s" % (k + 1, c["heading"], c["plan"]) for k, c in enumerate(outline["chapters"]))
-    p = ("You write chapter %d of a calm Turkish bedtime retelling of '%s' for the YouTube channel "
-         "'Cihan Muslihan'.\n\nSOURCE TEXT:\n%s\n\nFULL PLAN:\n%s\n\n"
+    p = ("You write chapter %d of a calm %s bedtime retelling of '%s' for the YouTube channel "
+         "%s.\n\nSOURCE TEXT:\n%s\n\nFULL PLAN:\n%s\n\n"
          "Write ONLY chapter %d: '%s' covering: %s\n\n"
          "RULES:\n"
-         "- %s words of narration in natural, grammatically flawless Turkish, as a warm native storyteller "
+         "- %s words of narration in natural, grammatically flawless %s, as a warm native storyteller "
          "would speak it aloud. Calm, flowing sentences; gentle pacing; no exclamation marks. %s\n"
          "- Reach the word count by retelling the source events of this chapter in rich, unhurried detail "
          "(settings, what characters do and feel as the source describes), never by padding or repetition.\n"
@@ -208,7 +243,8 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "'misty mountains forest'. Only nature, sky, sea, landscapes, ancient ruins, fire or candles: "
          "no people, no animals in close-up, no modern objects, sports equipment or buildings. Vary them.\n"
          'Return ONLY JSON: {"paragraphs": [{"text": "...", "visual": "..."}]}'
-         % (i + 1, src["article"], src["text"], others, i + 1, ch["heading"], ch["plan"], CHAPTER_WORDS, TR_STYLE))
+         % (i + 1, LONG["language"], src["article"], LONG["channel_desc"], src["text"], others, i + 1,
+            ch["heading"], ch["plan"], CHAPTER_WORDS, LONG["language"], STYLE))
     if previous:
         p += ("\n\nYour previous draft was:\n" + json.dumps(previous, ensure_ascii=False)
               + "\n\nFix these problems and return the full JSON again:\n- " + "\n- ".join(problems))
@@ -216,6 +252,8 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
 
 
 def review_chapter(src, heading, text):
+    if LONG["lang"] != "tr":
+        return review_chapter_en(src, heading, text)
     verdict = mv.parse_json_block(mv.ask_ai(
         "You are a strict fact checker and Turkish editor for a calm mythology retelling.\n\n"
         "SOURCE TEXT:\n" + src["text"] + "\n\nCHAPTER '" + heading + "':\n" + text + "\n\n"
@@ -230,6 +268,24 @@ def review_chapter(src, heading, text):
     if verdict.get("approved"):
         return []
     return [str(x) for x in verdict.get("problems", [])] or ["Improve accuracy and Turkish phrasing."]
+
+
+def review_chapter_en(src, heading, text):
+    verdict = mv.parse_json_block(mv.ask_ai(
+        "You are a strict fact checker and English editor for a calm bedtime history retelling.\n\n"
+        "SOURCE TEXT:\n" + src["text"] + "\n\nCHAPTER '" + heading + "':\n" + text + "\n\n"
+        "Reject only for serious problems: (1) a concrete claim the source contradicts or does not support "
+        "(names, events, dates, numbers); (2) grammar mistakes or awkward English a native listener would "
+        "notice; (3) graphic violence; (4) a dry encyclopedic or lecture tone instead of a warm storyteller's voice.\n"
+        "Fair paraphrase and gentle storytelling language are acceptable.\n"
+        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}'))
+    if verdict.get("approved"):
+        return []
+    return [str(x) for x in verdict.get("problems", [])] or ["Improve accuracy and phrasing."]
+
+
+def style_problems(text, allowed=1):
+    return mv.tr_style_problems(text, allowed) if LONG["lang"] == "tr" else []
 
 
 def write_chapter(src, outline, i):
@@ -251,7 +307,7 @@ def write_chapter(src, outline, i):
                                "events in fuller, calmer detail." % (n_words, CHAPTER_WORDS)], {"paragraphs": paras}
             continue
         body = "\n\n".join(p["text"] for p in paras)
-        problems = mv.tr_style_problems(body) or review_chapter(src, heading, body)
+        problems = style_problems(body) or review_chapter(src, heading, body)
         log("bolum %d '%s': %d paragraf, %d kelime, sorun: %s" % (
             i + 1, heading, len(paras), sum(len(p["text"].split()) for p in paras), problems or "yok"))
         if not problems:
@@ -263,8 +319,16 @@ def write_chapter(src, outline, i):
 # ---------------------------------------------------------------- ses
 async def _tts(text, path):
     import edge_tts
-    com = edge_tts.Communicate(text, VOICE, rate=VOICE_RATE)
-    await com.save(path)
+    last = None
+    for voice in LONG["voices"]:
+        try:
+            await edge_tts.Communicate(text, voice, rate=VOICE_RATE).save(path)
+            if os.path.getsize(path) > 0:
+                return
+        except Exception as e:
+            last = e
+            log("ses bulunamadi/hata, siradaki deneniyor:", voice, e)
+    raise last or RuntimeError("tts basarisiz")
 
 
 def silence(path, seconds):
@@ -443,9 +507,9 @@ def make_thumbnail(clip, title, out_path):
         d.text((80, y), ln, font=f, fill=(251, 243, 226), stroke_width=3, stroke_fill=(0, 0, 0))
         y += 92
     tag = font(38)
-    d.rounded_rectangle([80, 60, 80 + d.textlength("UYUMADAN ÖNCE DİNLE", font=tag) + 48, 124],
+    d.rounded_rectangle([80, 60, 80 + d.textlength(LONG["badge"], font=tag) + 48, 124],
                         radius=14, fill=(242, 181, 68))
-    d.text((104, 70), "UYUMADAN ÖNCE DİNLE", font=tag, fill=(20, 20, 28))
+    d.text((104, 70), LONG["badge"], font=tag, fill=(20, 20, 28))
     img.save(out_path, quality=92)
 
 
@@ -464,7 +528,7 @@ def upload_long(path, thumb, title, desc, tags, slot):
     from googleapiclient.http import MediaFileUpload
     yt = youtube()
     body = {"snippet": {"title": title[:100], "description": desc[:4900], "tags": tags,
-                        "categoryId": "27", "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
+                        "categoryId": "27", "defaultLanguage": LONG["lang"], "defaultAudioLanguage": LONG["lang"]},
             "status": {"privacyStatus": "private", "publishAt": mv.format_slot(slot),
                        "selfDeclaredMadeForKids": False}}
     req = yt.videos().insert(part="snippet,status", body=body,
@@ -525,19 +589,19 @@ def main():
     outline = make_outline(src)
     for part in ("intro", "outro"):
         for attempt in range(3):
-            probs = mv.tr_style_problems(outline[part], allowed=0) or review_chapter(src, part, outline[part])
+            probs = style_problems(outline[part], allowed=0) or review_chapter(src, part, outline[part])
             if not probs:
                 break
             log("%s duzeltiliyor: %s" % (part, probs))
             outline[part] = mv.parse_json_block(mv.ask_ai(
-                "Rewrite this short Turkish " + part + " for a calm bedtime retelling of " + src["article"]
+                "Rewrite this short " + LONG["language"] + " " + part + " for a calm bedtime retelling of " + src["article"]
                 + ", fixing these problems:\n- " + "\n- ".join(probs) + "\n\nText:\n" + outline[part]
-                + "\n\n" + TR_STYLE + '\nReturn ONLY JSON: {"text": "..."}')).get("text", outline[part]).strip()
+                + "\n\n" + STYLE + '\nReturn ONLY JSON: {"text": "..."}')).get("text", outline[part]).strip()
         else:
             raise RuntimeError(part + " denetimi gecemedi")
     log("baslik:", outline["title"], "| bolumler:", [c["heading"] for c in outline["chapters"]])
     segments = [{"text": outline["intro"].strip(), "visual": "starry sky timelapse",
-                 "pause": CHAPTER_PAUSE, "chapter_title": "Giriş"}]
+                 "pause": CHAPTER_PAUSE, "chapter_title": LONG["intro_label"]}]
     for i, ch in enumerate(outline["chapters"]):
         paras = write_chapter(src, outline, i)
         for j, p in enumerate(paras):
@@ -548,7 +612,7 @@ def main():
                 seg["chapter_title"] = ch["heading"]
             segments.append(seg)
     segments.append({"text": outline["outro"].strip(), "visual": "calm sea night", "pause": 4.0,
-                     "chapter_title": "Kapanış"})
+                     "chapter_title": LONG["outro_label"]})
     with open(os.path.join(WORK, "script.txt"), "w", encoding="utf-8") as f:
         f.write(outline["title"] + "\n\n" + "\n\n".join(
             ("## " + s["chapter_title"] + "\n" if s.get("chapter_title") else "") + s["text"] for s in segments))
@@ -573,14 +637,23 @@ def main():
     make_thumbnail(next((c for c in clips[len(clips) // 3:] if c), clips[0]), outline["title"], thumb)
 
     title = outline["title"].strip()
-    full_title = (title + " | Uyumadan Önce Dinle")[:100]
+    full_title = (title + LONG["title_suffix"])[:100]
     story_tr = (outline.get("story_tr") or title).strip()
-    desc = ("%s\n\nBu gece %s hikâyesini sakin bir anlatımla dinliyoruz. Gözlerinizi kapatın, rahatça "
+    if LONG["lang"] == "en":
+        desc = ("%s\n\nTonight we follow the story of %s, told slowly and calmly. Close your eyes, get comfortable "
+                "and let the story carry you.\n\nChapters:\n%s\n\n"
+                "Source: %s (%s), licensed under CC BY-SA.\nNarration script written with AI and checked "
+                "against the source. Footage: Pexels.\n\n#historyforsleep #sleepstory #history #oddorigins"
+                % (outline["intro"].strip(), story_tr, chapters_text(segments, durs), src["article"], src["url"]))
+        tags = ["history for sleep", "sleep story", "bedtime story", "calm history", "history documentary",
+                src["article"], "origins", "odd origins", "fall asleep", "relaxing"]
+    else:
+        desc = ("%s\n\nBu gece %s hikâyesini sakin bir anlatımla dinliyoruz. Gözlerinizi kapatın, rahatça "
             "uzanın ve hikâyenin sizi alıp götürmesine izin verin.\n\nBölümler:\n%s\n\n"
             "Kaynak: %s (%s), CC BY-SA lisanslı.\nAnlatım metni yapay zekâ ile hazırlanmış ve kaynağa göre "
             "denetlenmiştir. Görüntüler: Pexels.\n\n#mitoloji #uykuhikayesi #tarih #uyumadanöncedinle"
             % (outline["intro"].strip(), story_tr, chapters_text(segments, durs), src["article"], src["url"]))
-    tags = ["mitoloji", "uyku hikayesi", "uyumadan önce dinle", "sesli hikaye", "tarih", "efsane",
+        tags = ["mitoloji", "uyku hikayesi", "uyumadan önce dinle", "sesli hikaye", "tarih", "efsane",
             src["article"], "yunan mitolojisi", "masal", "uyku"]
 
     if DRY_RUN:
