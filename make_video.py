@@ -882,12 +882,26 @@ def main():
             return
     used = [t.lower() for t in state.get("used_topics", [])]
 
-    try:
-        topics = propose_topics(state.get("used_topics", []))
-    except Exception as e:
-        stop("konu uretilemedi: %s" % e)
-    print("[main] konu adaylari:", topics)
-    sources = collect_sources(topics, used)
+    # Oncelikli konular: veriyle kanitlanmis konular (or. baska kanalda iyi gidenler) siradan once
+    # ve "kullanildi" kontrolu olmadan yeniden uretilir. Basariyla yuklenince listeden duser.
+    sources, priority = [], None
+    for p in list(state.get("oncelikli", [])):
+        try:
+            src = wikipedia_context(p)
+        except Exception as e:
+            print("[oncelik] kaynak hatasi:", p, e)
+            src = None
+        if src:
+            priority, sources = p, [src]
+            print("[oncelik] kanitlanmis konu yeniden uretiliyor:", p)
+            break
+    if not sources:
+        try:
+            topics = propose_topics(state.get("used_topics", []))
+        except Exception as e:
+            stop("konu uretilemedi: %s" % e)
+        print("[main] konu adaylari:", topics)
+        sources = collect_sources(topics, used)
     if not sources:
         stop("kaynagi olan uygun konu bulunamadi")
 
@@ -896,6 +910,10 @@ def main():
     except Exception as e:
         stop("senaryo uretilemedi: %s" % e)
     if not story:
+        if priority:
+            # kanitlanmis konu bu sefer tutmadiysa kanali kilitlemesin: listeden cikar
+            state["oncelikli"] = [t for t in state.get("oncelikli", []) if t != priority]
+            save_state(state)
         stop("yapay zeka uygun konu bulamadi")
 
     scenes = story["scenes"]
@@ -948,6 +966,8 @@ def main():
             % (title, video_id, src["topic"], src["article"]))
 
     state["pending"] = None
+    if priority:
+        state["oncelikli"] = [t for t in state.get("oncelikli", []) if t != priority]
     state["used_topics"] = (state.get("used_topics", []) + [src["topic"]])[-60:]
     # uzun video secimi icin: hangi Short hangi konu/kaynak
     state["uploads"] = (state.get("uploads", []) + [{
