@@ -266,19 +266,57 @@ def ask_gemini(prompt, max_tokens=8192):
             continue
     raise RuntimeError("Gemini modelleri yanit vermedi")
 
-def ask_ai(prompt, max_tokens=5000):
-    """Once Claude (varsa ve bakiyesi yetiyorsa), olmazsa ucretsiz Gemini."""
+GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+GROQ_OFF = False
+
+def ask_groq(prompt, max_tokens=6000):
+    """Groq ucretsiz katman: OpenAI'in acik modeli gpt-oss (yalnizca metin)."""
+    global GROQ_OFF
+    key = (os.environ.get("GROQ_API_KEY") or "").strip()
+    if GROQ_OFF or not key or not isinstance(prompt, str):
+        raise RuntimeError("Groq kullanilamiyor")
+    for model in GROQ_MODELS:
+        def call():
+            data = _post_json(
+                "https://api.groq.com/openai/v1/chat/completions",
+                {"Authorization": "Bearer " + key},
+                {"model": model, "max_completion_tokens": min(max_tokens, 4000), "temperature": 0.7,
+                 "reasoning_effort": "medium",
+                 "messages": [{"role": "user", "content": prompt}]})
+            text = data["choices"][0]["message"].get("content") or ""
+            if not text.strip():
+                raise RuntimeError("bos yanit")
+            return text
+        try:
+            text = _with_retry("groq " + model, call, quick429=(model != GROQ_MODELS[-1]))
+            print("[ai] model calisti:", model)
+            return text
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                GROQ_OFF = True
+                print("[ai] Groq anahtari gecersiz, devre disi")
+                break
+        except Exception:
+            continue
+    raise RuntimeError("Groq modelleri yanit vermedi")
+
+def ask_ai(prompt, max_tokens=5000, prefer=None):
+    """Sira: Claude (bakiye varsa) -> Groq gpt-oss -> Gemini. prefer="gemini" ile denetim gibi
+    ikinci goz isteyen adimlarda once Gemini denenir; boylece yazan ve denetleyen farkli modeller olur."""
     errors = []
     if os.environ.get("ANTHROPIC_API_KEY") and not CLAUDE_OFF:
         try:
             return ask_claude(prompt, max_tokens)
         except Exception as e:
             errors.append(str(e))
-    if os.environ.get("GEMINI_API_KEY"):
+    order = [("groq", ask_groq, max_tokens), ("gemini", ask_gemini, max(max_tokens, 8192))]
+    if prefer == "gemini":
+        order.reverse()
+    for name, fn, mt in order:
         try:
-            return ask_gemini(prompt, max(max_tokens, 8192))
+            return fn(prompt, mt)
         except Exception as e:
-            errors.append(str(e))
+            errors.append("%s: %s" % (name, e))
     raise RuntimeError("Yapay zeka yanit vermedi: " + "; ".join(errors))
 
 def parse_json_block(text):
@@ -455,7 +493,8 @@ def review_story(story):
         + CFG["language"] + " speaker (give the corrected wording).\n"
         "Natural storytelling, fair paraphrase and light figurative language are acceptable. "
         "Do not reject for nuance or word choice when the overall meaning is accurate.\n"
-        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}'))
+        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}',
+        prefer="gemini"))
     print("[kontrol] denetim:", verdict)
     if not verdict.get("approved"):
         problems.extend(str(x) for x in verdict.get("problems", [])) 
