@@ -64,7 +64,8 @@ def rapor():
 
     try:
         ya = build("youtubeAnalytics", "v2", credentials=creds)
-        end = date.today(); start = end - timedelta(days=28)
+        days = int(os.environ.get("GUN") or 28)
+        end = date.today(); start = end - timedelta(days=days)
         q = dict(ids="channel==MINE", startDate=str(start), endDate=str(end))
         def table(title, **kw):
             r = ya.reports().query(**q, **kw).execute()
@@ -73,13 +74,13 @@ def rapor():
             out("| " + " | ".join(cols) + " |\n|" + "---|" * len(cols))
             for row in r.get("rows", []):
                 out("| " + " | ".join(str(x) for x in row) + " |")
-        table("Video bazli (28 gun)", dimensions="video",
-              metrics="views,engagedViews,averageViewPercentage,averageViewDuration,likes,subscribersGained",
+        table("Video bazli (%d gun)" % days, dimensions="video",
+              metrics="views,engagedViews,estimatedMinutesWatched,averageViewPercentage,averageViewDuration,likes,subscribersGained",
               sort="-views", maxResults=50)
-        table("Ulkeler (28 gun)", dimensions="country", metrics="views,engagedViews", sort="-views", maxResults=15)
-        table("Trafik kaynaklari (28 gun)", dimensions="insightTrafficSourceType",
+        table("Ulkeler (%d gun)" % days, dimensions="country", metrics="views,engagedViews", sort="-views", maxResults=15)
+        table("Trafik kaynaklari (%d gun)" % days, dimensions="insightTrafficSourceType",
               metrics="views", sort="-views")
-        table("Yas/cinsiyet (28 gun)", dimensions="ageGroup,gender", metrics="viewerPercentage")
+        table("Yas/cinsiyet (%d gun)" % days, dimensions="ageGroup,gender", metrics="viewerPercentage")
     except Exception as e:
         out("\n**Analytics okunamadi:** %s" % e)
 

@@ -12,6 +12,10 @@ on:
         description: "rapor | guncelle | sil | kanal_bilgi | banner"
         default: rapor
         type: string
+      gun:
+        description: "rapor icin gun sayisi"
+        default: "28"
+        type: string
       veri:
         description: "guncelle/sil icin JSON"
         default: "[]"
@@ -34,4 +38,5 @@ jobs:
           REFRESH_TOKEN: ${{ inputs.kanal == 'tr' && secrets.REFRESH_TOKEN || secrets.REFRESH_TOKEN_EN }}
           VERI: ${{ inputs.veri }}
           KOMUT: ${{ inputs.komut }}
+          GUN: ${{ inputs.gun }}
         run: python kanal.py "$KOMUT"
