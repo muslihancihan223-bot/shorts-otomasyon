@@ -1,0 +1,23 @@
+name: Fliki Yardimci
+
+on:
+  workflow_dispatch:
+    inputs:
+      komut:
+        description: "sesler"
+        default: sesler
+        type: string
+
+jobs:
+  fliki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Calistir
+        env:
+          FLIKI_API_KEY: ${{ secrets.FLIKI_API_KEY }}
+        run: python fliki.py "${{ inputs.komut }}"
