@@ -126,6 +126,11 @@ def aciklama(ids):
     for v in yt.videos().list(part="snippet", id=",".join(ids)).execute().get("items", []):
         out("### %s\n%s\n" % (v["snippet"]["title"], v["snippet"]["description"]))
 
+def kapak(info):
+    from googleapiclient.http import MediaFileUpload
+    yt.thumbnails().set(videoId=info["id"], media_body=MediaFileUpload(info["path"], mimetype="image/jpeg")).execute()
+    out("kapak yuklendi: %s" % info["id"])
+
 def sil(ids):
     for i in ids:
         yt.videos().delete(id=i).execute()
@@ -136,4 +141,5 @@ if __name__ == "__main__":
     data = json.loads(os.environ.get("VERI") or "[]")
     {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data),
      "kanal_bilgi": lambda: kanal_bilgi(data), "banner": lambda: banner(data),
-     "aciklama": lambda: aciklama(data)}[cmd]()
+     "aciklama": lambda: aciklama(data),
+     "kapak": lambda: kapak(data)}[cmd]()
