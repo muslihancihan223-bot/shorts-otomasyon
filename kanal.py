@@ -122,6 +122,10 @@ def banner(info):
                          body={"id": ch["id"], "brandingSettings": branding}).execute()
     out("banner yuklendi")
 
+def aciklama(ids):
+    for v in yt.videos().list(part="snippet", id=",".join(ids)).execute().get("items", []):
+        out("### %s\n%s\n" % (v["snippet"]["title"], v["snippet"]["description"]))
+
 def sil(ids):
     for i in ids:
         yt.videos().delete(id=i).execute()
@@ -131,4 +135,5 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "rapor"
     data = json.loads(os.environ.get("VERI") or "[]")
     {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data),
-     "kanal_bilgi": lambda: kanal_bilgi(data), "banner": lambda: banner(data)}[cmd]()
+     "kanal_bilgi": lambda: kanal_bilgi(data), "banner": lambda: banner(data),
+     "aciklama": lambda: aciklama(data)}[cmd]()

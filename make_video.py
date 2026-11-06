@@ -939,6 +939,7 @@ def main():
         summary("### Deneme videosu hazir\n**%s**\n\n%s" % (title, " ".join(s["text"] for s in scenes)))
         return
 
+    print("[main] Metin:", " ".join(s["text"] for s in scenes))
     slot = next_publish_slot(datetime.now(timezone.utc), parse_slot(state.get("last_publish_at")))
     print("[main] yayin saati (UTC):", format_slot(slot))
     video_id = upload(mp4, title, desc, hashtags, slot)
