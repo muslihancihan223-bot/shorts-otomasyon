@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Bilge AI - Genel kultur Shorts otomasyonu v7
+Odd Origins - Genel kultur Shorts otomasyonu v7
 Akis:
   1) Claude rastgele bir alandan genel kultur konulari onerir.
   2) Her konu icin Wikipedia kaynagi toplanir.
@@ -38,7 +38,7 @@ RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
 RETRY_WAITS = [15, 45]
 
 VOICE = "en-US-ChristopherNeural"   # kanal kimligi icin her videoda ayni ses
-CHANNEL_NAME = "Bilge AI"
+CHANNEL_NAME = "Odd Origins"
 CATEGORIES = [
     "ancient civilizations", "world history curiosities", "famous inventions", "astronomy and space",
     "the human body", "animals and nature", "world geography", "famous works of art",
