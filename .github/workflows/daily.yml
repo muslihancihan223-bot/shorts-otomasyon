@@ -17,6 +17,10 @@ on:
         description: "Deneme: video uret ama yukleme"
         type: boolean
         default: false
+      fliki_file_id:
+        description: "Deneme: var olan Fliki dosyasini indir (kredi harcamaz)"
+        type: string
+        default: ""
 
 concurrency:
   group: shorts-upload
@@ -100,6 +104,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FLIKI_API_KEY: ${{ secrets.FLIKI_API_KEY }}
+          FLIKI_FILE_ID: ${{ inputs.fliki_file_id }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: python make_video.py
 

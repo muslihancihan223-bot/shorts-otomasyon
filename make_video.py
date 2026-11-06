@@ -790,7 +790,8 @@ def build_visuals(scenes, durations):
 # ---------------------------------------------------------------- fliki
 FLIKI_KEY = os.environ.get("FLIKI_API_KEY", "").strip()
 FLIKI_API = "https://api.fliki.ai/v1/"
-FLIKI_TIMEOUT = 15 * 60
+FLIKI_INLINE_WAIT = 12 * 60          # ayni calismada bekleme
+FLIKI_MAX_AGE = 6 * 3600             # bekleyen siparis bundan eskiyse vazgecilir
 
 def fliki_profile(state):
     """Bu calismada Fliki kullanilacaksa profili dondurur, yoksa None (ucretsiz yonteme donulur)."""
@@ -839,8 +840,8 @@ def _fliki(method, path, body=None):
     except urllib.error.HTTPError as e:
         raise RuntimeError("Fliki %s %s: HTTP %s %s" % (method, path, e.code, e.read()[:300]))
 
-def fliki_render(scenes, prof, out_mp4, title):
-    """Onayli senaryoyu Fliki'de dikey videoya cevirir ve indirir. Hata olursa istisna firlatir."""
+def fliki_submit(scenes, prof, title):
+    """Onayli senaryoyu Fliki'ye gonderir; dosya kimligini dondurur."""
     script = "\n".join(re.sub(r"\s+", " ", sc["text"]).strip() for sc in scenes)
     job = {"workflowType": "script", "workflowFormat": "video", "content": script,
            "voiceId": prof["voiceId"], "aspectRatio": "9:16", "resolution": "1080p",
@@ -852,29 +853,43 @@ def fliki_render(scenes, prof, out_mp4, title):
     files = ((res.get("data") or {}).get("filesCreated") or [])
     if not res.get("success", True) or not files:
         raise RuntimeError("Fliki is olusturmadi: %s" % json.dumps(res)[:300])
-    file_id = files[0]
-    print("[fliki] is baslatildi:", file_id, "| editor: https://app.fliki.ai/editor/" + file_id)
+    print("[fliki] is baslatildi:", files[0], "| editor: https://app.fliki.ai/editor/" + files[0])
+    return files[0]
+
+def fliki_wait(file_id, out_mp4, max_wait):
+    """Dosya hazirsa indirir ve "ready" dondurur; surede bitmezse "wait"; Fliki hata verirse "failed"."""
     t0, last = time.time(), None
-    while time.time() - t0 < FLIKI_TIMEOUT:
-        time.sleep(15)
+    while True:
         try:
             st = _fliki("GET", "generate/status?fileId=" + urllib.parse.quote(file_id))
+            d = st.get("data") or st
         except RuntimeError as e:
-            print("[fliki] durum okunamadi, tekrar denenecek:", e)
-            continue
-        d = st.get("data") or st
+            print("[fliki] durum okunamadi:", e)
+            d = {}
         status = d.get("status")
-        if status != last or d.get("progress") is not None:
+        if status != last:
             print("[fliki] durum: %s %s" % (status, d.get("progress") or ""))
             last = status
         if status == "success" and d.get("download"):
             req = urllib.request.Request(d["download"], headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=300) as r, open(out_mp4, "wb") as f:
                 f.write(r.read())
-            return file_id
+            print("[fliki] video indirildi")
+            return "ready"
         if status in ("error", "canceled"):
-            raise RuntimeError("Fliki uretimi basarisiz: %s" % json.dumps(d)[:300])
-    raise RuntimeError("Fliki zaman asimi (%d dk)" % (FLIKI_TIMEOUT // 60))
+            print("[fliki] uretim basarisiz:", json.dumps(d)[:300])
+            return "failed"
+        if time.time() - t0 >= max_wait:
+            return "wait"
+        time.sleep(20)
+
+def fliki_count(state):
+    usage = state.get("fliki_usage") or {}
+    month = datetime.now(timezone.utc).strftime("%Y-%m")
+    if usage.get("month") != month:
+        usage = {"month": month, "count": 0}
+    usage["count"] = usage.get("count", 0) + 1
+    state["fliki_usage"] = usage
 
 def render(video, mp3, ass, out_mp4, dur):
     subprocess.check_call([
@@ -967,8 +982,109 @@ def stop(reason):
     summary("### Video yuklenmedi\n" + reason)
     sys.exit(1)
 
+def build_free(scenes, mp4):
+    """Ucretsiz yontem: edge-tts + Pexels/illustrasyon + ffmpeg."""
+    mp3 = os.path.join(WORK, "voice.mp3")
+    ass = os.path.join(WORK, "subs.ass")
+    words, durations, dur = tts_scenes(scenes, VOICE, mp3)
+    print("[main] ses: %s, %.1f sn, %d sahne" % (VOICE, dur, len(scenes)))
+    print("[main] stil:", ILLUSTRATION_STYLE[:40])
+    if not MIN_SECONDS <= dur <= MAX_SECONDS:
+        stop("video suresi uygun degil: %.1f sn" % dur)
+    return words, durations, dur, mp3, ass
+
+def produce_free(story, mp4):
+    words, durations, dur, mp3, ass = build_free(story["scenes"], mp4)
+    build_ass(words, ass, story.get("hook_text", ""))
+    video, real = build_visuals(story["scenes"], durations)
+    if real < math.ceil(len(story["scenes"]) * MIN_REAL_CLIP_RATIO):
+        stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(story["scenes"])))
+    render(video, mp3, ass, mp4, dur)
+
+def fliki_ok(mp4):
+    dur = media_duration(mp4)
+    print("[fliki] video suresi: %.1f sn" % dur)
+    if not MIN_SECONDS <= dur <= MAX_SECONDS:
+        print("[fliki] sure uygun degil, kullanilmayacak")
+        return False
+    return True
+
+def publish(story, mp4, engine, state, priority=None):
+    scenes = story["scenes"]
+    hashtags = story.get("hashtags") or []
+    if "#shorts" not in [h.lower() for h in hashtags]:
+        hashtags.insert(0, "#shorts")
+    title = re.sub(r"\s+", " ", str(story["title"])).strip()[:90]
+    if len(title) <= 92:
+        title += " #shorts"
+    src = story["source"]
+    if CFG["lang"] == "tr":
+        credit = ("Anlatım metni, seslendirme ve görseller yapay zekâ ile hazırlanmıştır." if engine == "fliki"
+                  else "Anlatım metni ve bazı görseller yapay zekâ ile hazırlanmıştır. Görüntüler: Pexels.")
+        desc_tpl = ("%s\n\n%s - mitoloji, efsaneler ve antik tarih.\n\nKaynak: %s (%s), CC BY-SA lisanslı.\n"
+                    + credit + "\n\n%s")
+    else:
+        credit = ("Narration script, voice and visuals are AI-generated." if engine == "fliki"
+                  else "Narration script and some illustrations are AI-generated. Footage: Pexels.")
+        desc_tpl = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
+                    + credit + "\n\n%s")
+    desc = desc_tpl % (" ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
+                       " ".join(hashtags))
+    print("[main] uretim yontemi:", engine, "| baslik:", title)
+    print("[main] Metin:", " ".join(s["text"] for s in scenes))
+    if DRY_RUN:
+        print("[main] DENEME MODU, yuklenmedi.")
+        summary("### Deneme videosu hazir (%s)\n**%s**\n\n%s" % (engine, title, " ".join(s["text"] for s in scenes)))
+        return
+    slot = next_publish_slot(datetime.now(timezone.utc), parse_slot(state.get("last_publish_at")))
+    print("[main] yayin saati (UTC):", format_slot(slot))
+    video_id = upload(mp4, title, desc, hashtags, slot)
+    state["last_publish_at"] = format_slot(slot)
+    summary("### Video yuklendi (%s)\n[%s](https://youtube.com/shorts/%s)\n\nKonu: %s | Kaynak: %s"
+            % (engine, title, video_id, src["topic"], src["article"]))
+    state["pending"] = None
+    if priority:
+        state["oncelikli"] = [t for t in state.get("oncelikli", []) if t != priority]
+    state["used_topics"] = (state.get("used_topics", []) + [src["topic"]])[-60:]
+    # uzun video secimi ve Fliki/ucretsiz karsilastirmasi icin
+    state["uploads"] = (state.get("uploads", []) + [{
+        "id": video_id, "topic": src["topic"], "article": src["article"],
+        "url": src["url"], "publish_at": format_slot(slot), "engine": engine}])[-60:]
+    save_state(state)
+    print("[main] tamamlandi.")
+
 def main():
     state = load_state()
+    mp4 = os.path.join(WORK, "final.mp4")
+
+    # Deneme: var olan bir Fliki dosyasini indirip kontrol et (kredi harcamaz)
+    test_id = os.environ.get("FLIKI_FILE_ID", "").strip()
+    if DRY_RUN and test_id:
+        res = fliki_wait(test_id, mp4, FLIKI_INLINE_WAIT)
+        if res != "ready":
+            stop("Fliki dosyasi hazir degil: %s" % res)
+        fliki_ok(mp4)
+        summary("### Fliki dosyasi indirildi\n%s" % test_id)
+        return
+
+    # 1) Onceki calismadan bekleyen Fliki siparisi varsa once onu teslim al
+    pend = state.get("fliki_pending")
+    if pend and FLIKI_KEY:
+        age = time.time() - pend.get("created", 0)
+        res = fliki_wait(pend["file_id"], mp4, 60)
+        if res == "ready" and fliki_ok(mp4):
+            state["fliki_pending"] = None
+            publish(pend["story"], mp4, "fliki", state, pend.get("priority"))
+            return
+        if res == "wait" and age < FLIKI_MAX_AGE:
+            print("[fliki] siparis hala hazirlaniyor (%d dk), sonraki calismada tekrar bakilacak" % (age // 60))
+            summary("### Fliki siparisi bekleniyor\n%s" % pend["file_id"])
+            return
+        print("[fliki] siparis kullanilamadi (%s), ayni senaryo ucretsiz yontemle uretiliyor" % res)
+        state["fliki_pending"] = None
+        produce_free(pend["story"], mp4)
+        publish(pend["story"], mp4, "ucretsiz", state, pend.get("priority"))
+        return
 
     if not DRY_RUN:
         now = datetime.now(timezone.utc)
@@ -1013,95 +1129,39 @@ def main():
             save_state(state)
         stop("yapay zeka uygun konu bulamadi")
 
-    scenes = story["scenes"]
-    voice = VOICE
-    mp3 = os.path.join(WORK, "voice.mp3")
-    ass = os.path.join(WORK, "subs.ass")
-    mp4 = os.path.join(WORK, "final.mp4")
-
-    engine, fliki_id = "ucretsiz", None
+    # 2) Fliki: siparis ver, bir sure bekle; bitmezse siparisi kaydet, sonraki calisma teslim alir
     prof = fliki_profile(state)
     if prof:
         try:
-            fliki_id = fliki_render(scenes, prof, mp4, story["title"])
-            dur = media_duration(mp4)
-            print("[main] Fliki videosu hazir: %.1f sn, %d sahne" % (dur, len(scenes)))
-            if not MIN_SECONDS <= dur <= MAX_SECONDS:
-                raise RuntimeError("Fliki video suresi uygun degil: %.1f sn" % dur)
-            engine = "fliki"
+            file_id = fliki_submit(story["scenes"], prof, story["title"])
+            fliki_count(state)
+            res = fliki_wait(file_id, mp4, FLIKI_INLINE_WAIT)
+            if res == "ready" and fliki_ok(mp4):
+                publish(story, mp4, "fliki", state, priority)
+                return
+            if res == "wait":
+                if DRY_RUN:
+                    print("[fliki] DENEME: video %d dk icinde bitmedi, dosya kimligi: %s" % (FLIKI_INLINE_WAIT // 60, file_id))
+                    summary("### Fliki deneme siparisi\nDosya: %s (FLIKI_FILE_ID ile teslim alinabilir)" % file_id)
+                    return
+                lite = dict(story, source={k: v for k, v in story["source"].items() if k != "text"})
+                state["fliki_pending"] = {"file_id": file_id, "story": lite, "priority": priority,
+                                          "created": time.time()}
+                save_state(state)
+                print("[fliki] video hazirlaniyor, siparis kaydedildi:", file_id)
+                summary("### Fliki siparisi verildi\n%s" % file_id)
+                return
         except Exception as e:
             print("[fliki] HATA, ucretsiz yonteme geciliyor:", e)
             summary("### Fliki kullanilamadi\n%s" % e)
-    if engine == "fliki":
-        usage = state.get("fliki_usage") or {}
-        month = datetime.now(timezone.utc).strftime("%Y-%m")
-        if usage.get("month") != month:
-            usage = {"month": month, "count": 0}
-        usage["count"] = usage.get("count", 0) + 1
-        state["fliki_usage"] = usage
-    else:
-        words, durations, dur = tts_scenes(scenes, voice, mp3)
-        print("[main] ses: %s, %.1f sn, %d sahne" % (voice, dur, len(scenes)))
-        print("[main] kanca:", story.get("hook_text"), "| stil:", ILLUSTRATION_STYLE[:40])
-        if not MIN_SECONDS <= dur <= MAX_SECONDS:
-            stop("video suresi uygun degil: %.1f sn" % dur)
 
-        build_ass(words, ass, story.get("hook_text", ""))
-        video, real = build_visuals(scenes, durations)
-        if real < math.ceil(len(scenes) * MIN_REAL_CLIP_RATIO):
-            stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(scenes)))
-        render(video, mp3, ass, mp4, dur)
-    print("[main] uretim yontemi:", engine)
-
-    hashtags = story.get("hashtags") or []
-    if "#shorts" not in [h.lower() for h in hashtags]:
-        hashtags.insert(0, "#shorts")
-    title = re.sub(r"\s+", " ", str(story["title"])).strip()[:90]
-    if len(title) <= 92:
-        title += " #shorts"
-    src = story["source"]
-    if CFG["lang"] == "tr":
-        desc_tpl = ("%s\n\n%s - mitoloji, efsaneler ve antik tarih.\n\nKaynak: %s (%s), CC BY-SA lisanslı.\n"
-                    "Anlatım metni ve bazı görseller yapay zekâ ile hazırlanmıştır. Görüntüler: Pexels.\n\n%s")
-    else:
-        desc_tpl = ("%s\n\n%s - learn something real every day.\n\nSource: %s (%s), licensed under CC BY-SA.\n"
-                    "Narration script and some illustrations are AI-generated. Footage: Pexels.\n\n%s")
-    if engine == "fliki":
-        desc_tpl = desc_tpl.replace("Anlatım metni ve bazı görseller yapay zekâ ile hazırlanmıştır. Görüntüler: Pexels.",
-                                    "Anlatım metni, seslendirme ve görseller yapay zekâ ile hazırlanmıştır.")
-        desc_tpl = desc_tpl.replace("Narration script and some illustrations are AI-generated. Footage: Pexels.",
-                                    "Narration script, voice and visuals are AI-generated.")
-    desc = (desc_tpl % (
-        " ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
-        " ".join(hashtags)))
-
-    if DRY_RUN:
-        print("[main] DENEME MODU, yuklenmedi. Baslik:", title)
-        print("[main] Metin:", " ".join(s["text"] for s in scenes))
-        summary("### Deneme videosu hazir (%s)\n**%s**\n\n%s" % (engine, title, " ".join(s["text"] for s in scenes)))
-        return
-
-    print("[main] Metin:", " ".join(s["text"] for s in scenes))
-    slot = next_publish_slot(datetime.now(timezone.utc), parse_slot(state.get("last_publish_at")))
-    print("[main] yayin saati (UTC):", format_slot(slot))
-    video_id = upload(mp4, title, desc, hashtags, slot)
-    state["last_publish_at"] = format_slot(slot)
-    summary("### Video yuklendi\n[%s](https://youtube.com/shorts/%s)\n\nKonu: %s | Kaynak: %s"
-            % (title, video_id, src["topic"], src["article"]))
-
-    state["pending"] = None
-    if priority:
-        state["oncelikli"] = [t for t in state.get("oncelikli", []) if t != priority]
-    state["used_topics"] = (state.get("used_topics", []) + [src["topic"]])[-60:]
-    # uzun video secimi icin: hangi Short hangi konu/kaynak
-    state["uploads"] = (state.get("uploads", []) + [{
-        "id": video_id, "topic": src["topic"], "article": src["article"],
-        "url": src["url"], "publish_at": format_slot(slot), "engine": engine}])[-60:]
-    save_state(state)
-    print("[main] tamamlandi.")
+    produce_free(story, mp4)
+    publish(story, mp4, "ucretsiz", state, priority)
 
 def queue_needs_video():
     state = load_state()
+    if state.get("fliki_pending"):
+        return True, datetime.now(timezone.utc)
     now = datetime.now(timezone.utc)
     nxt = next_publish_slot(now, parse_slot(state.get("last_publish_at")))
     return nxt - now <= QUEUE_AHEAD, nxt
