@@ -1,0 +1,31 @@
+name: Kanal Yonetimi
+
+on:
+  workflow_dispatch:
+    inputs:
+      komut:
+        description: "rapor | guncelle | sil"
+        default: rapor
+        type: string
+      veri:
+        description: "guncelle/sil icin JSON"
+        default: "[]"
+        type: string
+
+jobs:
+  kanal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q google-api-python-client google-auth
+      - name: Calistir
+        env:
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
+          VERI: ${{ inputs.veri }}
+        run: python kanal.py "${{ inputs.komut }}"

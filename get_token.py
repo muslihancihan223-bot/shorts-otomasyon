@@ -23,8 +23,14 @@ config = {
     }
 }
 
-flow = InstalledAppFlow.from_client_config(
-    config, scopes=["https://www.googleapis.com/auth/youtube.upload"])
+# Tam kanal yonetimi: yukleme, duzenleme, gizleme/silme + istatistik okuma
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+    "https://www.googleapis.com/auth/yt-analytics.readonly",
+]
+flow = InstalledAppFlow.from_client_config(config, scopes=SCOPES)
 creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
 
 print("\n" + "=" * 60)
