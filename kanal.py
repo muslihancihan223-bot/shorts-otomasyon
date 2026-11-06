@@ -5,6 +5,7 @@ Komutlar:
   rapor                      -> tum videolar + son 28 gun istatistikleri, ulke ve trafik kaynaklari
   guncelle  VERI=[{"id": "...", "title": "...", "description": "...", "privacy": "public|private|unlisted"}]
   sil       VERI=["videoId", ...]
+  durum     VERI=["videoId", ...]   (salt okuma: yukleme/isleme/red durumu)
   kanal_bilgi VERI={"description": "...", "keywords": "kelime \"iki kelime\"", "country": "US", "defaultLanguage": "en"}
 """
 import json, os, sys
@@ -131,6 +132,21 @@ def kapak(info):
     yt.thumbnails().set(videoId=info["id"], media_body=MediaFileUpload(info["path"], mimetype="image/jpeg")).execute()
     out("kapak yuklendi: %s" % info["id"])
 
+def durum(ids):
+    """Salt okuma: videonun yukleme/isleme/red durumu (uploads listesinde gorunmeyenler icin)."""
+    r = yt.videos().list(part="snippet,status,processingDetails,contentDetails", id=",".join(ids)).execute()
+    found = {v["id"]: v for v in r.get("items", [])}
+    for i in ids:
+        v = found.get(i)
+        if not v:
+            out("%s: bu kanalda bulunamadi (silinmis, reddedilmis ya da baska kanalda)" % i)
+            continue
+        st, pd = v["status"], v.get("processingDetails", {})
+        out("%s | %s | upload=%s red=%s hata=%s | gizlilik=%s plan=%s | isleme=%s | sure=%s" % (
+            i, v["snippet"]["title"][:60], st.get("uploadStatus"), st.get("rejectionReason"),
+            st.get("failureReason"), st.get("privacyStatus"), st.get("publishAt"),
+            pd.get("processingStatus"), v["contentDetails"].get("duration")))
+
 def sil(ids):
     for i in ids:
         yt.videos().delete(id=i).execute()
@@ -141,5 +157,5 @@ if __name__ == "__main__":
     data = json.loads(os.environ.get("VERI") or "[]")
     {"rapor": lambda: rapor(), "guncelle": lambda: guncelle(data), "sil": lambda: sil(data),
      "kanal_bilgi": lambda: kanal_bilgi(data), "banner": lambda: banner(data),
-     "aciklama": lambda: aciklama(data),
+     "aciklama": lambda: aciklama(data), "durum": lambda: durum(data),
      "kapak": lambda: kapak(data)}[cmd]()
