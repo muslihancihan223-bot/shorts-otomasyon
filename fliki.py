@@ -25,11 +25,17 @@ def sesler():
             print("dil bulunamadi:", code, "| ornek kayit:", json.dumps(langs[:2])[:300]); continue
         print("\n## %s  languageId=%s" % (lang.get("name"), lang.get("_id")))
         dialects = get("dialects", languageId=lang["_id"])
+        print("lehce ornegi:", json.dumps(dialects[:1])[:300], "| toplam:", len(dialects))
+        dialects = [d for d in dialects if not d.get("languageId") or d.get("languageId") == lang["_id"]]
         for d in dialects:
             dn = str(d.get("name", ""))
             if code == "en" and not any(k in dn for k in ("US", "United States", "UK", "United Kingdom", "Brit")):
                 continue
-            voices = get("voices", languageId=lang["_id"], dialectId=d["_id"])
+            try:
+                voices = get("voices", languageId=lang["_id"], dialectId=d["_id"])
+            except Exception as e:
+                body = getattr(e, "read", lambda: b"")()[:200]
+                print("ses listesi hatasi:", dn, e, body); continue
             print("\n### lehce: %s dialectId=%s | ses: %d" % (dn, d.get("_id"), len(voices)))
             for v in voices:
                 st = ", ".join(s.get("style", "") for s in (v.get("styles") or []))
