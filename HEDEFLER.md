@@ -19,6 +19,12 @@ Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Ha
 - Cihan Muslihan: 500 abone, video başı ortalama 1.000+ izlenme
 - Her kanalda en iyi giden 2-3 konu alanı veriyle belirlenmiş ve üretim onlara kaydırılmış olsun
 
+## Haftalık uzun video (Cihan Muslihan)
+- Format: "Uyumadan Önce Dinle": 20-30 dk sakin, bölümlü mitoloji anlatımı, Cumartesi 21:00 (make_long.py, long.yml).
+- Konu: son 14 günün en çok izlenen Short'u. Uzun video yayınlanınca o Short'a Studio'dan "İlgili video" olarak bağlanır (API yapamıyor, Cihan yapar).
+- Başlangıç verisi: eski 7-9 dk'lık uzun videolarda ortalama izlenme 1,5-2,5 dk (%18-35). Ölçüt: ortalama izlenme süresi ve toplam izlenme saati.
+- 30 gün hedefi: 4 uzun video, video başı ortalama izlenme süresi 4 dk+.
+
 ## Kurallar
 - Hız için doğruluktan ödün yok: kaynak kontrolü ve dil denetimi gevşetilmez, tıklama tuzağı yok.
 - Her hafta en fazla bir büyük değişiklik denenir ki etkisi ölçülebilsin.
