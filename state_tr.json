@@ -49,5 +49,82 @@
       "url": "https://en.wikipedia.org/wiki/Diogenes",
       "publish_at": "2026-11-07T17:00:00Z"
     }
-  ]
+  ],
+  "fliki_usage": {
+    "month": "2026-11",
+    "count": 1
+  },
+  "fliki_pending": {
+    "file_id": "6aef82100d5609ea1b849229",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Anubis neden simsiyah resmedildi",
+      "title": "Mısır Tanrısı Anubis Neden Siyah Resmedildi?",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#antikmısır",
+        "#tarih"
+      ],
+      "scenes": [
+        {
+          "text": "Eski mezarların başında nöbet tutan simsiyah bir koruyucu vardı.",
+          "illustration": "A mysterious pitch black canine guardian silhouette standing watch over an ancient Egyptian tomb at twilight.",
+          "visual": "ancient tomb twilight"
+        },
+        {
+          "text": "Adı Anubis'ti.",
+          "illustration": "A carved limestone wall relief revealing the ancient hieroglyphic name and figure of Anubis.",
+          "visual": "egyptian hieroglyph relief"
+        },
+        {
+          "text": "İnsan gövdesine ve vahşi bir köpeğin başına sahipti.",
+          "illustration": "A dark stone sculpture depicting an imposing human body topped with the slender head of a canine.",
+          "visual": "jackal god statue"
+        },
+        {
+          "text": "Ruhları yeraltı dünyasına ulaştıran güvenilir bir rehberdi.",
+          "illustration": "A dark jackal figure standing at the torchlit entrance of a deep stone subterranean corridor.",
+          "visual": "ancient underground passage"
+        },
+        {
+          "text": "Büyük terazinin başında durur, tartılan kalpleri dikkatle izlerdi.",
+          "illustration": "An ancient golden balance scale set up in a grand shadowy temple hall.",
+          "visual": "ancient balance scale"
+        },
+        {
+          "text": "Tapınak duvarlarında onu görenler hep koyu siyah renkle karşılaşırdı.",
+          "illustration": "An ancient painted temple wall showing a canine figure rendered in striking pitch-black pigment.",
+          "visual": "ancient egyptian fresco"
+        },
+        {
+          "text": "Ama bu siyah renk, ölümün veya karanlığın simgesi değildi.",
+          "illustration": "An ancient Egyptian artisan mixing deep black mineral pigment in a stone bowl.",
+          "visual": "ancient mineral pigment"
+        },
+        {
+          "text": "Nil Nehri'nin tarlalara hayat veren bereketli kara toprağını anlatıyordu.",
+          "illustration": "Dark fertile river silt glistening along the muddy banks of the flowing Nile river.",
+          "visual": "nile river silt"
+        },
+        {
+          "text": "Mumyalanan bedenin rengini ve ölümden sonraki yeniden doğuşu taşıyıyordu.",
+          "illustration": "Ancient linen wrappings carefully placed around an embalmed figure resting in a dim burial chamber.",
+          "visual": "ancient wrapped mummy"
+        },
+        {
+          "text": "İşte bu yüzden mezarları koruyan o tanrı daima simsiyah resmedildi.",
+          "illustration": "A sleek black jackal statue resting majestically atop an ancient gilded wooden chest.",
+          "visual": "black jackal figure"
+        }
+      ],
+      "source": {
+        "topic": "Anubis",
+        "article": "Anubis",
+        "url": "https://en.wikipedia.org/wiki/Anubis"
+      }
+    },
+    "priority": null,
+    "created": 1794082026.0942454
+  }
 }
