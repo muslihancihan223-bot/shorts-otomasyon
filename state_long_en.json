@@ -1,6 +1,16 @@
 {
-  "done": [],
-  "uploads": [],
+  "done": [
+    "Socotra"
+  ],
+  "uploads": [
+    {
+      "id": "sWXdJ4IDKnk",
+      "week": "2026-W45",
+      "article": "Socotra",
+      "title": "The Alien Shores of Socotra | Calm History for Sleep",
+      "publish_at": "2026-11-09T01:00:00Z"
+    }
+  ],
   "retired": [
     {
       "id": "QPIMMH2IVtY",
