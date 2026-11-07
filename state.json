@@ -34,7 +34,83 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 1
+    "count": 2
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6aef750f54b3ced849f61378",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Flames That Burned on Water",
+      "title": "The Lost Secret of Greek Fire",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#ancienthistory"
+      ],
+      "scenes": [
+        {
+          "text": "An ancient empire unleashed flames that refused to drown in sea water.",
+          "illustration": "Bright orange flames violently floating and burning on top of dark ocean waves at night.",
+          "visual": "ancient ocean storm"
+        },
+        {
+          "text": "This mysterious terror was Greek fire.",
+          "illustration": "A dramatic close-up of roaring liquid flames leaping across the crest of ocean water.",
+          "visual": "fire burning water"
+        },
+        {
+          "text": "Byzantine warships mounted long tubes that sprayed blazing liquid across the waves.",
+          "illustration": "An ancient wooden warship with a bronze dragon tube spraying bright fire onto the sea.",
+          "visual": "medieval warship ocean"
+        },
+        {
+          "text": "Sailors also hurled packed grenades directly onto enemy decks.",
+          "illustration": "An ancient clay grenade leaking fiery liquid flying through the night sky toward a ship deck.",
+          "visual": "ancient clay pot"
+        },
+        {
+          "text": "Hostile wooden fleets burned uncontrollably atop the churning ocean surface.",
+          "illustration": "Ancient wooden ships engulfed in brilliant flames with fire spreading over the water around them.",
+          "visual": "burning wooden ship"
+        },
+        {
+          "text": "Desperate rival kingdoms attempted to copy the devastating substance.",
+          "illustration": "Medieval scholars in robes examining bubbling jars and liquids inside a stone workshop.",
+          "visual": "ancient stone chamber"
+        },
+        {
+          "text": "Every opposing kingdom failed to decipher the imperial mixture.",
+          "illustration": "Cracked clay flasks leaking unlit murky liquid across a medieval stone table.",
+          "visual": "ancient alchemist laboratory"
+        },
+        {
+          "text": "Imperial leaders guarded the chemical formula as a strict state secret.",
+          "illustration": "A sealed ornate metal chest resting inside a grand Byzantine marble palace hall.",
+          "visual": "byzantine palace interior"
+        },
+        {
+          "text": "Today, scholars suspect a potent blend of petroleum and natural resins.",
+          "illustration": "Dark thick petroleum dripping into a shallow stone bowl surrounded by pine resin chunks.",
+          "visual": "crude petroleum liquid"
+        },
+        {
+          "text": "Still, the true ancient recipe remains entirely lost to history.",
+          "illustration": "An old blank rolled scroll resting on cold stone surrounded by ash and dust.",
+          "visual": "ancient burnt parchment"
+        },
+        {
+          "text": "Leaving the world wondering about flames that burn on water.",
+          "illustration": "A solitary streak of vibrant fire dancing on top of open dark blue ocean swells.",
+          "visual": "dark ocean waves"
+        }
+      ],
+      "source": {
+        "topic": "Greek fire",
+        "article": "Greek fire",
+        "url": "https://en.wikipedia.org/wiki/Greek_fire"
+      }
+    },
+    "priority": "Greek fire",
+    "created": 1794078695.796869
+  }
 }
