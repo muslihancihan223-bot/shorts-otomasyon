@@ -35,6 +35,17 @@ CLAUDE_MODELS = ["claude-sonnet-5-5", "claude-haiku-5-5"]
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"]
 RETRY_CODES = {408, 429, 500, 502, 503, 504, 529}
 RETRY_WAITS = [20, 60]
+# Calisma butcesi (dk): asilirsa yapay zeka cagrilari yeniden denenmez, is GitHub'in
+# zaman asimiyla iptal edilmeden once anlasilir bir hatayla biter. 0 = sinirsiz.
+RUN_START = time.time()
+RUN_BUDGET = float(os.environ.get("RUN_BUDGET_MIN") or 0) * 60
+
+def _budget_over():
+    return RUN_BUDGET > 0 and time.time() - RUN_START > RUN_BUDGET
+
+def _is_timeout(e):
+    return isinstance(e, TimeoutError) or (
+        isinstance(e, urllib.error.URLError) and isinstance(getattr(e, "reason", None), TimeoutError))
 
 # ---------------------------------------------------------------- kanallar
 # CHANNEL=en -> Odd Origins (Ingilizce genel kultur), CHANNEL=tr -> Cihan Muslihan (Turkce mitoloji/tarih)
@@ -193,6 +204,12 @@ def _with_retry(label, call, quick429=False):
         except Exception as e:
             print("[%s] hata: %s" % (label, e))
             last_err = e
+            if quick429 and _is_timeout(e):
+                # model yanit vermiyor: ayni modeli 5 dk daha beklemek yerine siradakine gec
+                break
+        if _budget_over():
+            print("[%s] calisma suresi butcesi doldu, yeniden denenmeyecek" % label)
+            break
         if wait:
             print("[%s] %d sn sonra yeniden denenecek" % (label, wait))
             time.sleep(wait)
