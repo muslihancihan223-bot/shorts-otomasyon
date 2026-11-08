@@ -90,6 +90,44 @@ def rapor():
         table("Yas/cinsiyet (%d gun)" % days, dimensions="ageGroup,gender", metrics="viewerPercentage")
     except Exception as e:
         out("\n**Analytics okunamadi:** %s" % e)
+    try:
+        para_kazanma(int(s.get("subscriberCount") or 0))
+    except Exception as e:
+        out("\n**Para kazanma takibi okunamadi:** %s" % e)
+
+
+# YouTube Partner Program esikleri (Tubefilter, 10 Agustos 2026). 1 Subat 2027'den itibaren yeni basvurularda
+# izlenme saati ve Shorts esikleri ikiye katlaniyor; fan destegi (uyelik, Super Thanks) esigi degismiyor.
+ESIKLER = [("Fan destegi", 500, 3000, 3_000_000),
+           ("YPP (1 Subat 2027'ye kadar)", 1000, 4000, 10_000_000),
+           ("YPP (1 Subat 2027'den sonra)", 1000, 8000, 20_000_000)]
+
+
+def para_kazanma(abone):
+    """Haftalik raporun para kazanma bolumu: son 365 gun uzun video izlenme saati, son 90 gun Shorts izlenmesi."""
+    ya = build("youtubeAnalytics", "v2", credentials=creds)
+    end = date.today()
+
+    def tur_bazli(gun, metric):
+        r = ya.reports().query(ids="channel==MINE", startDate=str(end - timedelta(days=gun)), endDate=str(end),
+                               dimensions="creatorContentType", metrics=metric).execute()
+        return {row[0]: row[1] for row in r.get("rows", [])}
+
+    dk = tur_bazli(365, "estimatedMinutesWatched")
+    izl = tur_bazli(90, "views")
+    uzun_saat = dk.get("videoOnDemand", dk.get("VIDEO_ON_DEMAND", 0)) / 60.0
+    shorts_saat = dk.get("shorts", dk.get("SHORTS", 0)) / 60.0
+    shorts_90 = izl.get("shorts", izl.get("SHORTS", 0))
+    toplam_saat = sum(dk.values()) / 60.0
+    out("\n### Para kazanma takibi")
+    out("abone: %d | uzun video izlenme saati (365 gun): %.1f | Shorts izlenme saati (365 gun, YPP'de sayilmaz): %.1f"
+        " | uzun videonun toplam saatteki payi: %%%.0f | Shorts izlenmesi (90 gun): %d" % (
+            abone, uzun_saat, shorts_saat, 100 * uzun_saat / toplam_saat if toplam_saat else 0, shorts_90))
+    out("ham tur dagilimi (dk, 365 gun): %s" % dk)
+    out("| esik | abone | uzun video saati | ya da Shorts izlenmesi (90 gun) |\n|---|---|---|---|")
+    for ad, a, h, v in ESIKLER:
+        out("| %s | %d/%d (%%%.0f) | %.0f/%d (%%%.1f) | %d/%d (%%%.2f) |" % (
+            ad, abone, a, 100 * abone / a, uzun_saat, h, 100 * uzun_saat / h, shorts_90, v, 100 * shorts_90 / v))
 
 def guncelle(items):
     for it in items:
