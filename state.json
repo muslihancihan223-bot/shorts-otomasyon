@@ -49,7 +49,84 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 3
+    "count": 4
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af04f857ff764bb4ddbee0b",
+    "story": {
+      "source_index": 2,
+      "hook_text": "An Army for the Afterlife",
+      "title": "Why China's Terracotta Army Was Built Underground",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#terracottaarmy"
+      ],
+      "scenes": [
+        {
+          "text": "An ancient emperor buried a secret army beneath the earth.",
+          "illustration": "A shadowy ancient ruler watching clay soldier statues arranged inside a vast subterranean hall.",
+          "visual": "ancient terracotta tomb"
+        },
+        {
+          "text": "This underground force was the Terracotta Army.",
+          "illustration": "Rows of life-sized terracotta soldiers standing assembled in tight military ranks underground.",
+          "visual": "terracotta warriors pit"
+        },
+        {
+          "text": "China's first emperor Qin Shi Huang created it as funerary art.",
+          "illustration": "An ancient Chinese imperial mausoleum chamber filled with grand stone architecture and clay artifacts.",
+          "visual": "ancient chinese emperor"
+        },
+        {
+          "text": "He designed the statues to protect him in his afterlife.",
+          "illustration": "Sculpted clay warriors holding ancient bronze weapons in a dimly lit underground chamber.",
+          "visual": "terracotta warrior statue"
+        },
+        {
+          "text": "Tall clay generals towered over eight thousand sculpted soldiers in three pits.",
+          "illustration": "A tall terracotta general in ornate sculpted armor overlooking deep trenches of clay infantry.",
+          "visual": "terracotta general statue"
+        },
+        {
+          "text": "Sculpted cavalry horses stood beside one hundred thirty chariots.",
+          "illustration": "Life-sized clay horses harnessed to a weathered ancient wooden war chariot.",
+          "visual": "terracotta horse chariot"
+        },
+        {
+          "text": "Sculpted entertainers were created for the emperor in his afterlife.",
+          "illustration": "Ancient terracotta sculptures depicting acrobats and performers dynamic poses inside an excavated pit.",
+          "visual": "ancient clay figurines"
+        },
+        {
+          "text": "Separate pits sheltered clay statues of acrobats, strongmen, and musicians.",
+          "illustration": "Terracotta figures sculpted as muscular strongmen and performers holding ancient musical instruments.",
+          "visual": "ancient stone statues"
+        },
+        {
+          "text": "Buried figures of government officials also occupied separate pits.",
+          "illustration": "Clay statues representing Chinese civil officials dressed in long traditional robes and formal caps.",
+          "visual": "ancient chinese artifacts"
+        },
+        {
+          "text": "In 1974, local farmers uncovered these buried figures in Lintong County.",
+          "illustration": "Farmers peering down into a freshly dug earthen pit revealing buried ancient clay sculptures.",
+          "visual": "archaeological excavation site"
+        },
+        {
+          "text": "Today, that silent army still protects its emperor beneath the earth.",
+          "illustration": "A vast modern archaeological shelter built over preserved rows of terracotta soldiers in trenches.",
+          "visual": "terracotta warriors museum"
+        }
+      ],
+      "source": {
+        "topic": "Terracotta Army",
+        "article": "Terracotta Army",
+        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      }
+    },
+    "priority": null,
+    "created": 1794134619.8923707
+  }
 }
