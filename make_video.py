@@ -43,6 +43,15 @@ RUN_BUDGET = float(os.environ.get("RUN_BUDGET_MIN") or 0) * 60
 def _budget_over():
     return RUN_BUDGET > 0 and time.time() - RUN_START > RUN_BUDGET
 
+def _fliki_inline_wait():
+    """Ayni calismada Fliki icin beklenecek sure. Yapay zeka asamasi uzadiysa kisaltilir;
+    boylece is GitHub'in 30 dk sinirinda iptal edilmeden siparis state'e kaydedilir
+    (iptal edilen iste "Commit state" adimi calismaz, siparis ve kredi bosa gider)."""
+    if RUN_BUDGET <= 0:
+        return FLIKI_INLINE_WAIT
+    left = RUN_BUDGET + 3 * 60 - (time.time() - RUN_START)   # yukleme + commit icin pay
+    return int(max(0, min(FLIKI_INLINE_WAIT, left)))
+
 def _is_timeout(e):
     return isinstance(e, TimeoutError) or (
         isinstance(e, urllib.error.URLError) and isinstance(getattr(e, "reason", None), TimeoutError))
@@ -1198,7 +1207,10 @@ def main():
         try:
             file_id = fliki_submit(story["scenes"], prof, story["title"])
             fliki_count(state)
-            res = fliki_wait(file_id, mp4, FLIKI_INLINE_WAIT)
+            inline = _fliki_inline_wait()
+            if inline < FLIKI_INLINE_WAIT:
+                print("[fliki] calisma suresi az, en fazla %d sn beklenecek" % inline)
+            res = fliki_wait(file_id, mp4, inline)
             if res == "ready" and fliki_ok(mp4):
                 publish(story, mp4, "fliki", state, priority)
                 return
