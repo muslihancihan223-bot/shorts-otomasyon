@@ -61,7 +61,74 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 1
+    "count": 2
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af0f836f0a3f47500a93ab4",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Yüz yıllık yılanın gizli sırrı",
+      "title": "Yüz Yıllık Yılanın Dönüşümü: Yuxa Efsanesi",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#turkmitolojisi",
+        "#efsane"
+      ],
+      "scenes": [
+        {
+          "text": "Karanlık kuytularda tam yüz yıl yaşayan bir yılan vardı.",
+          "illustration": "A giant serpent coiled in the shadows of an ancient damp cave.",
+          "visual": "dark cave serpent"
+        },
+        {
+          "text": "Zamanı dolunca bu yaratık bambaşka bir varlığa dönüştü.",
+          "illustration": "A mystical creature undergoing a magical transformation in glowing light.",
+          "visual": "mystical creature glowing"
+        },
+        {
+          "text": "Onun adı Yuxa idi.",
+          "illustration": "Ancient Turkic runic inscriptions carved on a weathered mountain rock.",
+          "visual": "ancient rock runes"
+        },
+        {
+          "text": "Gövdesi kertenkeleye benziyor, dikenli bir kuyruk taşıyordu.",
+          "illustration": "A massive reptilian creature displaying a spiked barbed tail on rocky terrain.",
+          "visual": "reptilian creature tail"
+        },
+        {
+          "text": "Ejderha başından alevler saçıyor ya da zehir akıtıyordu.",
+          "illustration": "A fearsome dragon head breathing bright flames into the dark night.",
+          "visual": "fire breathing dragon"
+        },
+        {
+          "text": "Ama canı istediğinde güzeller güzeli bir genç kıza bürünüyordu.",
+          "illustration": "A beautiful young woman standing mysteriously in a foggy mountain forest.",
+          "visual": "woman mountain forest"
+        },
+        {
+          "text": "Masallara göre çocuk sahibi olmak için erkeklerle evleniyordu.",
+          "illustration": "An ancient village cottage with a glowing window under the starry sky.",
+          "visual": "ancient village cottage"
+        },
+        {
+          "text": "Bazen de insanları korkutmak veya korumak için yakışıklı bir delikanlı oluyordu.",
+          "illustration": "A handsome young man walking slowly along an old stone path.",
+          "visual": "old stone path"
+        },
+        {
+          "text": "Yüz yıl yaşayan her yılan işte böyle aramızda dolaşıyordu. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A shadowy serpent shape slipping silently through an ancient settlement at twilight.",
+          "visual": "ancient settlement twilight"
+        }
+      ],
+      "source": {
+        "topic": "Yuxa",
+        "article": "Yuxa",
+        "url": "https://en.wikipedia.org/wiki/Yuxa"
+      }
+    },
+    "priority": null,
+    "created": 1794177808.552305
+  }
 }
