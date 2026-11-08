@@ -9,9 +9,10 @@
     "Voynich manuscript",
     "Socotra",
     "Kola Superdeep Borehole",
-    "Greek fire"
+    "Greek fire",
+    "Today (American TV program)"
   ],
-  "last_publish_at": "2026-11-08T01:00:00Z",
+  "last_publish_at": "2026-11-08T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -35,87 +36,20 @@
       "url": "https://en.wikipedia.org/wiki/Greek_fire",
       "publish_at": "2026-11-08T01:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "Bzx2RFkr1Ak",
+      "topic": "Today (American TV program)",
+      "article": "Today (American TV program)",
+      "url": "https://en.wikipedia.org/wiki/Today_(American_TV_program)",
+      "publish_at": "2026-11-08T18:00:00Z",
+      "engine": "fliki"
     }
   ],
-  "oncelikli": [
-    "Today (American TV program)"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
     "count": 3
   },
-  "fliki_pending": {
-    "file_id": "6aef7c8b1a93f792307da82d",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Morning TV Didn't Always Exist",
-      "title": "How The Today Show Invented Morning Television",
-      "hashtags": [
-        "#shorts",
-        "#television",
-        "#history",
-        "#popculture",
-        "#facts"
-      ],
-      "scenes": [
-        {
-          "text": "Before nineteen fifty-two, morning television did not exist anywhere on Earth.",
-          "illustration": "A dark retro living room in the early morning with a silent black-and-white television set.",
-          "visual": "vintage black television"
-        },
-        {
-          "text": "Broadcasters invented an entirely new television genre right at sunrise.",
-          "illustration": "Engineers working behind vintage audio mixing boards inside a brightly lit mid-century studio.",
-          "visual": "retro television studio"
-        },
-        {
-          "text": "Its name was The Today Show.",
-          "illustration": "A classic mid-century television studio desk illuminated by bright overhead spotlighting.",
-          "visual": "broadcast news desk"
-        },
-        {
-          "text": "The groundbreaking program debuted as a simple two-hour morning broadcast.",
-          "illustration": "A massive nineteen-fifties television camera rolling across a black polished studio floor.",
-          "visual": "vintage broadcast camera"
-        },
-        {
-          "text": "Bulky studio cameras transmitted live news straight into family living rooms.",
-          "illustration": "A glowing cathode-ray tube television glowing warmly inside a nineteen-fifties family parlor.",
-          "visual": "retro living room"
-        },
-        {
-          "text": "Rival networks finally challenged its dominance in the late nineteen-eighties.",
-          "illustration": "A wall of glowing television monitors inside an energetic nineteen-eighties control room.",
-          "visual": "control room monitors"
-        },
-        {
-          "text": "Yet the morning broadcast reclaimed the crown in nineteen ninety-five.",
-          "illustration": "A television production stage with glowing cue monitors and boom microphones overhead.",
-          "visual": "television production studio"
-        },
-        {
-          "text": "It stayed at number one for eight hundred fifty-two consecutive weeks.",
-          "illustration": "A calendar resting on a studio desk beside a shining golden broadcast award.",
-          "visual": "golden trophy pedestal"
-        },
-        {
-          "text": "The show eventually expanded across weekends and into four hours.",
-          "illustration": "A sprawling multi-stage television broadcast set equipped with modern robotic cameras.",
-          "visual": "modern television cameras"
-        },
-        {
-          "text": "It defined the morning television we now watch around the world.",
-          "illustration": "A bright modern kitchen with a family sitting around coffee while a morning broadcast plays.",
-          "visual": "breakfast table television"
-        }
-      ],
-      "source": {
-        "topic": "Today (American TV program)",
-        "article": "Today (American TV program)",
-        "url": "https://en.wikipedia.org/wiki/Today_(American_TV_program)"
-      }
-    },
-    "priority": "Today (American TV program)",
-    "created": 1794080609.7686758
-  }
+  "fliki_pending": null
 }
