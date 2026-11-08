@@ -33,6 +33,13 @@ Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Ha
 - **Temizlik:** kanal kimliğine uymayan (dil/konu) videolar silinmez, liste dışına alınır.
 - **Cihan'dan istenenler (API yapamıyor):** uzun videoyu Short'lara "İlgili video" olarak bağlamak, profil resmi.
 
+## Para kazanma (asıl hedef)
+Eşikler (Tubefilter, 10 Ağustos 2026): 1 Şubat 2027'den itibaren yeni başvurularda YPP için 1.000 abone + 365 günde 8.000 saat uzun video izlenmesi ya da 90 günde 20 milyon Shorts izlenmesi (öncesinde 4.000 saat / 10 milyon). Fan desteği eşiği değişmiyor: 500 abone + 3.000 saat ya da 3 milyon Shorts izlenmesi.
+- Strateji: Shorts vitrin (abone ve keşif), haftalık uzun videolar motor (biriken izlenme saati). Shorts izlenme saati YPP'de sayılmaz; 20M Shorts yolu bu ölçekte gerçekçi değil.
+- İlk ara hedef: Cihan Muslihan'da fan desteği (500 abone + 3.000 saat).
+- Her pazar raporunda `kanal.py rapor` çıktısındaki "Para kazanma takibi" bölümü okunur: abone, uzun video izlenme saati (365 gün), uzun videonun toplam saatteki payı, 90 günlük Shorts izlenmesi.
+- Başlangıç (8 Kasım 2026, Analytics 2-3 gün gecikmeli): tr 36 abone, uzun video 5,3 saat, uzun payı %12; en 0 abone, 0 saat.
+
 ## Kurallar
 - Hız için doğruluktan ödün yok: kaynak kontrolü ve dil denetimi gevşetilmez, tıklama tuzağı yok.
 - Her hafta en fazla bir büyük değişiklik denenir ki etkisi ölçülebilsin.
