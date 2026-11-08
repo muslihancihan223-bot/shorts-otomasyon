@@ -482,6 +482,20 @@ def make_story(sources):
     if problems:
         raise RuntimeError("senaryo kontrolu gecemedi: %s" % problems)
     print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"])
+    return add_series_closing(story)
+
+
+# Seri kapanisi: izleyiciye kanalin devam eden bir seri oldugunu soyler (abone olmak icin sebep).
+# Yapay zeka degil sabit metin; denetimden SONRA son sahneye eklenir ki her videoda ayni ve hatasiz olsun.
+SERIES_CLOSING = {"en": "Tomorrow, another odd origin. Don't miss it.",
+                  "tr": "Yarın başka bir kayıp efsane, kaçırma."}
+
+
+def add_series_closing(story):
+    closing = SERIES_CLOSING.get(CFG["lang"])
+    scenes = story.get("scenes") or []
+    if closing and scenes and not scenes[-1]["text"].rstrip().endswith(closing):
+        scenes[-1]["text"] = scenes[-1]["text"].rstrip() + " " + closing
     return story
 
 def source_overlap(script, source):
