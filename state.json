@@ -58,7 +58,78 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 4
+    "count": 5
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af0f34a9da7771362788c6b",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Why Medieval Books Faced Backwards",
+      "title": "Why Chained Libraries Turned Their Books Backwards",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#books"
+      ],
+      "scenes": [
+        {
+          "text": "For centuries, readers entered reference libraries where books faced backwards.",
+          "illustration": "An ancient stone library hall with rows of wooden shelves holding antique books turned backward.",
+          "visual": "antique library shelves"
+        },
+        {
+          "text": "This unusual design was known as a chained library.",
+          "illustration": "A dimly lit historic library where heavy iron chains hang from wooden bookshelves.",
+          "visual": "medieval library interior"
+        },
+        {
+          "text": "Long iron chains fastened valuable books directly to the bookcase.",
+          "illustration": "A thick leather-bound tome fastened to a dark oak bookcase with a heavy iron chain.",
+          "visual": "chained antique book"
+        },
+        {
+          "text": "The chain allowed visitors to read a volume, but never remove it.",
+          "illustration": "A scholar sitting at an oak desk reading a large folio attached to a metal chain.",
+          "visual": "person reading manuscript"
+        },
+        {
+          "text": "Because installing chains was expensive, only select large works received them.",
+          "illustration": "A massive antique reference book resting beside stacks of smaller unbound papers.",
+          "visual": "large vintage encyclopedia"
+        },
+        {
+          "text": "To protect the rest, medieval librarians inscribed curses inside the books.",
+          "illustration": "A medieval monk writing calligraphy and Latin script into an open parchment book.",
+          "visual": "monk writing parchment"
+        },
+        {
+          "text": "Workers attached the metal ringlets strictly to a cover or corner.",
+          "illustration": "A close-up of a metal ringlet bolted securely to the leather corner of a book cover.",
+          "visual": "leather book corner"
+        },
+        {
+          "text": "Clamping the spine would cause severe wear from moving the book.",
+          "illustration": "A worn leather book spine showing cracks and fraying along its stitched binding.",
+          "visual": "damaged book spine"
+        },
+        {
+          "text": "Because of the ringlet's placement, each volume sat with its spine inward.",
+          "illustration": "Antique books arranged on a wooden shelf with their spines hidden and pages pointing forward.",
+          "visual": "old books shelf"
+        },
+        {
+          "text": "Only the paper edges showed, leaving these books facing backwards. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A close view of the fore-edges of paper pages lined up across an ancient wooden shelf.",
+          "visual": "book pages edge"
+        }
+      ],
+      "source": {
+        "topic": "Chained library",
+        "article": "Chained library",
+        "url": "https://en.wikipedia.org/wiki/Chained_library"
+      }
+    },
+    "priority": null,
+    "created": 1794176545.0797846
+  }
 }
