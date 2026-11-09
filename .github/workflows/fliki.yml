@@ -12,6 +12,9 @@ on:
         default: sesler
         type: string
 
+permissions:
+  contents: write
+
 jobs:
   fliki:
     runs-on: ubuntu-latest
@@ -33,3 +36,13 @@ jobs:
           name: ses-ornekleri
           path: ornek/
           if-no-files-found: ignore
+      - name: Ornekleri ses-ornekleri dalina yaz
+        if: ${{ inputs.komut == 'tts_dene' }}
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan ses-ornekleri
+          git rm -rq --cached .
+          git add -f ornek/*.mp3
+          git commit -qm "Ses ornekleri $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -fq origin ses-ornekleri
