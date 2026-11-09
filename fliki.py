@@ -68,6 +68,25 @@ def ses_dene():
             print("[audio] zaman asimi:", fid)
 
 
+def durum():
+    """FLIKI_IDLER (virgulle) islerinin ham durum yanitini yazar; hazirsa ornek/ klasorune indirir."""
+    os.makedirs("ornek", exist_ok=True)
+    for fid in filter(None, os.environ.get("FLIKI_IDLER", "").split(",")):
+        req = urllib.request.Request(API + "generate/status?fileId=" + fid,
+                                     headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ham = json.loads(r.read())
+        d = ham.get("data", ham) if isinstance(ham, dict) else ham
+        print("[durum]", fid, json.dumps({k: v for k, v in (d or {}).items() if k != "download"})[:500],
+              "| download var mi:", bool((d or {}).get("download")), "| ust anahtarlar:", list(ham)[:8])
+        url = (d or {}).get("download") or (d or {}).get("file")
+        if url:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=120) as resp, open("ornek/%s.mp3" % fid, "wb") as f:
+                f.write(resp.read())
+            print("[durum] indirildi:", fid, os.path.getsize("ornek/%s.mp3" % fid))
+
+
 def sesler():
     if not KEY:
         sys.exit("FLIKI_API_KEY bos")
@@ -98,4 +117,4 @@ def sesler():
                       % (v.get("name"), v.get("gender"), v.get("isUltra"), v.get("_id"), st or "-"))
 
 if __name__ == "__main__":
-    {"sesler": sesler, "ses_dene": ses_dene}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()
+    {"sesler": sesler, "ses_dene": ses_dene, "durum": durum}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()

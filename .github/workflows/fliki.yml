@@ -3,8 +3,12 @@ name: Fliki Yardimci
 on:
   workflow_dispatch:
     inputs:
+      idler:
+        description: "durum icin Fliki fileId listesi (virgulle)"
+        default: ""
+        type: string
       komut:
-        description: "sesler | ses_dene"
+        description: "sesler | ses_dene | durum"
         default: sesler
         type: string
 
@@ -20,9 +24,10 @@ jobs:
       - name: Calistir
         env:
           FLIKI_API_KEY: ${{ secrets.FLIKI_API_KEY }}
+          FLIKI_IDLER: ${{ inputs.idler }}
         run: python fliki.py "${{ inputs.komut }}"
       - name: Ornekleri sakla
-        if: ${{ inputs.komut == 'ses_dene' }}
+        if: ${{ inputs.komut == 'ses_dene' || inputs.komut == 'durum' }}
         uses: actions/upload-artifact@v4
         with:
           name: ses-ornekleri
