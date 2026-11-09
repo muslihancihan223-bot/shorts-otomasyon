@@ -43,6 +43,7 @@ LONG = {
     "tr": {
         "state": "state_long.json", "tz": "Europe/Istanbul", "weekday": 5, "hour": 21,   # Cumartesi 21:00
         "voices": [mv.CFG["voice"]], "rate": "-12%", "lang": "tr", "language": "Turkish",
+        "fliki_voice": "67b344ca0efba34e631ca4f2",   # Doga (Ultra), Short'larla ayni anlatici
         "channel_desc": "'Cihan Muslihan', which tells mythology, legends and ancient history in Turkish",
         "topic_brief": ("rich, story-driven myths, epics or legends from ancient history, suitable for a calm "
                         "20-minute bedtime retelling for a Turkish audience (Greek, Norse, Egyptian, Mesopotamian, "
@@ -56,6 +57,7 @@ LONG = {
     "en": {
         "state": "state_long_en.json", "tz": "America/New_York", "weekday": 6, "hour": 20,  # Pazar 20:00 NY
         "voices": ["en-US-ChristopherNeural", "en-US-GuyNeural"], "rate": "-10%", "lang": "en",
+        "fliki_voice": "64c3dc6bb09657c53fe4789d",   # Gregory (Ultra), Short'larla ayni anlatici
         "language": "English",
         "channel_desc": ("'Odd Origins', which tells the surprising true stories behind everyday things, "
                          "ancient wonders and lost civilizations in English"),
@@ -76,6 +78,11 @@ PUBLISH_WEEKDAY = LONG["weekday"]
 PUBLISH_HOUR = LONG["hour"]
 VOICE = LONG["voices"][0]
 VOICE_RATE = LONG["rate"]
+# Fliki seslendirmesi: uyku formati icin yavas tempo (Cihan'a 9 Kasim'da 0,85 ve 1,0 ornekleri gonderildi; 0,85 secildi).
+# Yalnizca ses ucu kullanilir (generate/text-to-speech, istek basina en fazla 3000 karakter, ~0,5 kredi/dk).
+FLIKI_KEY = (os.environ.get("FLIKI_API_KEY") or "").strip()
+FLIKI_RATE = 0.85
+FLIKI_MAX_CHARS = 2800
 FPS = 24
 W, H = 1920, 1080
 CHAPTERS = (10, 12)
@@ -317,19 +324,74 @@ def write_chapter(src, outline, i):
 
 
 # ---------------------------------------------------------------- ses
+def _fliki_tts_part(text, path, voice_id):
+    import urllib.error
+    body = {"content": text, "voiceId": voice_id, "playbackRate": FLIKI_RATE, "format": "mp3", "sampleRate": 48000}
+    req = urllib.request.Request("https://api.fliki.ai/v1/generate/text-to-speech", data=json.dumps(body).encode(),
+                                 method="POST", headers={"Authorization": "Bearer " + FLIKI_KEY,
+                                                         "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            res = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("Fliki HTTP %s %s" % (e.code, e.read()[:200]))
+    url = (res.get("data", res) or {}).get("audio")
+    if not url:
+        raise RuntimeError("Fliki ses dondurmedi: %s" % json.dumps(res)[:200])
+    dreq = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(dreq, timeout=180) as r, open(path, "wb") as f:
+        f.write(r.read())
+
+
+def _fliki_parts(text):
+    """Metni cumle sinirlarindan FLIKI_MAX_CHARS'i asmayan parcalara boler."""
+    if len(text) <= FLIKI_MAX_CHARS:
+        return [text]
+    parts, cur = [], ""
+    for sent in re.split(r"(?<=[.!?…])\s+", text):
+        if cur and len(cur) + 1 + len(sent) > FLIKI_MAX_CHARS:
+            parts.append(cur)
+            cur = sent
+        else:
+            cur = (cur + " " + sent).strip()
+    if cur:
+        parts.append(cur)
+    return parts
+
+
+def _fliki_tts(text, path, voice_id):
+    parts = _fliki_parts(text)
+    if len(parts) == 1:
+        return _fliki_tts_part(text, path, voice_id)
+    files = []
+    for k, part in enumerate(parts):
+        fp = path + ".p%02d.mp3" % k
+        _fliki_tts_part(part, fp, voice_id)
+        files.append(fp)
+    lst = path + ".txt"
+    mv.concat_list(files, lst)
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                           "-c:a", "libmp3lame", "-q:a", "2", path])
+
+
 async def _tts_once(text, path, voice):
-    import edge_tts
-    await edge_tts.Communicate(text, voice, rate=VOICE_RATE).save(path)
+    if voice.startswith("fliki:"):
+        await asyncio.to_thread(_fliki_tts, text, path, voice.split(":", 1)[1])
+    else:
+        import edge_tts
+        await edge_tts.Communicate(text, voice, rate=VOICE_RATE).save(path)
     if not os.path.exists(path) or os.path.getsize(path) == 0:
         raise RuntimeError("bos ses")
 
 
 def pick_voice():
-    """Videonun tamami tek sesle okunur: calisan ilk sesi kisa bir denemeyle sec."""
+    """Videonun tamami tek sesle okunur: once Short'lardaki Fliki anlaticisi, olmazsa ucretsiz ses.
+    Calisan ilk sesi kisa bir denemeyle sec."""
     import time
     test = os.path.join(WORK, "voice_test.mp3")
-    for voice in LONG["voices"]:
-        for attempt in range(3):
+    adaylar = (["fliki:" + LONG["fliki_voice"]] if FLIKI_KEY and LONG.get("fliki_voice") else []) + LONG["voices"]
+    for voice in adaylar:
+        for attempt in range(3 if not voice.startswith("fliki:") else 2):
             try:
                 asyncio.run(_tts_once("Hello." if LONG["lang"] == "en" else "Merhaba.", test, voice))
                 log("ses:", voice)
@@ -669,7 +731,17 @@ def main():
     global VOICE
     VOICE = pick_voice()
     audio = os.path.join(WORK, "audio.m4a")
-    durs = build_audio(segments, audio)
+    try:
+        durs = build_audio(segments, audio)
+    except Exception as e:
+        if not VOICE.startswith("fliki:"):
+            raise
+        # Fliki yarida kesildi (kredi bitti vb.): sesler karismasin diye tum anlatimi ucretsiz sesle bastan oku
+        log("Fliki seslendirmesi yarida kaldi, ucretsiz sesle bastan okunuyor:", e)
+        global FLIKI_KEY
+        FLIKI_KEY = ""
+        VOICE = pick_voice()
+        durs = build_audio(segments, audio)
     total = sum(durs)
     log("ses suresi: %.1f dk" % (total / 60))
     if total < MIN_MINUTES * 60:
