@@ -67,7 +67,79 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 5
+    "count": 6
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af227812ef3a4c78d93f4c2",
+    "story": {
+      "source_index": 0,
+      "hook_text": "The Fake Chess Robot of 1770",
+      "title": "How the Mechanical Turk Fooled the World at Chess",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#oddorigins"
+      ],
+      "scenes": [
+        {
+          "text": "In 1770, an eerie wooden figure began defeating world leaders at chess.",
+          "illustration": "An ornate eighteenth-century wooden automaton seated behind a polished chess cabinet.",
+          "visual": "antique wooden mannequin"
+        },
+        {
+          "text": "This famous machine was called the Mechanical Turk.",
+          "illustration": "A vintage wooden clockwork figure wearing robes beside a chessboard.",
+          "visual": "mechanical automaton display"
+        },
+        {
+          "text": "Wolfgang von Kempelen constructed the device to impress Empress Maria Theresa.",
+          "illustration": "An inventor presenting an elaborate wooden machine inside an imperial palace.",
+          "visual": "baroque palace hall"
+        },
+        {
+          "text": "The automaton challenged famous statesmen, defeating Napoleon Bonaparte and Benjamin Franklin.",
+          "illustration": "Carved wooden chess pieces resting on an ornate wooden board.",
+          "visual": "wooden chess board"
+        },
+        {
+          "text": "It toured royal courts for eighty-four years as an autonomous player.",
+          "illustration": "An antique wooden theatrical stage illuminated by dim footlights.",
+          "visual": "vintage theater stage"
+        },
+        {
+          "text": "Yet a hidden lower cavity sat directly beneath the chessboard.",
+          "illustration": "The open wooden doors of an antique cabinet showing complex gears and empty space.",
+          "visual": "wooden cabinet interior"
+        },
+        {
+          "text": "A skilled human chess master sat cramped inside the dark space.",
+          "illustration": "A shadowy human silhouette sitting cramped inside a narrow wooden compartment.",
+          "visual": "dark narrow compartment"
+        },
+        {
+          "text": "The hidden operator moved the pieces using internal levers and magnets.",
+          "illustration": "Glow of brass levers and magnets mounted beneath a wooden tabletop.",
+          "visual": "brass clockwork mechanism"
+        },
+        {
+          "text": "An 1854 fire destroyed the machine before anyone proved the hoax.",
+          "illustration": "Flames consuming a wooden antique cabinet in a burning hall.",
+          "visual": "burning wooden furniture"
+        },
+        {
+          "text": "The world finally understood the figure that shocked royalty at chess. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A detailed historical diagram explaining hidden levers beneath a chessboard.",
+          "visual": "vintage mechanical diagram"
+        }
+      ],
+      "source": {
+        "topic": "Mechanical Turk",
+        "article": "Mechanical Turk",
+        "url": "https://en.wikipedia.org/wiki/Mechanical_Turk"
+      }
+    },
+    "priority": null,
+    "created": 1794255104.6754184
+  }
 }
