@@ -68,6 +68,31 @@ def ses_dene():
             print("[audio] zaman asimi:", fid)
 
 
+def tts_dene():
+    """Anlik ses ucu (generate/text-to-speech): ayni paragraf iki hizda, ornek/ klasorune."""
+    voice = os.environ.get("SES_ID", "67b344ca0efba34e631ca4f2")   # Doga (Ultra)
+    os.makedirs("ornek", exist_ok=True)
+    for hiz in (0.85, 1.0):
+        t0 = time.time()
+        try:
+            r = post("generate/text-to-speech", {"content": ORNEK_TR, "voiceId": voice, "playbackRate": hiz,
+                                                 "format": "mp3", "sampleRate": 48000})
+        except RuntimeError as e:
+            print("[tts] hata (hiz %s): %s" % (hiz, e)); continue
+        print("[tts] yanit %.0f sn:" % (time.time() - t0), json.dumps({k: v for k, v in r.items() if k != "audio"})[:300])
+        url = r.get("audio")
+        if url:
+            yol = "ornek/doga_hiz_%s.mp3" % str(hiz).replace(".", "_")
+            if url.startswith("http"):
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=120) as resp, open(yol, "wb") as f:
+                    f.write(resp.read())
+            else:
+                import base64
+                open(yol, "wb").write(base64.b64decode(url.split(",")[-1]))
+            print("[tts] kaydedildi:", yol, os.path.getsize(yol))
+
+
 def durum():
     """FLIKI_IDLER (virgulle) islerinin ham durum yanitini yazar; hazirsa ornek/ klasorune indirir."""
     os.makedirs("ornek", exist_ok=True)
@@ -117,4 +142,4 @@ def sesler():
                       % (v.get("name"), v.get("gender"), v.get("isUltra"), v.get("_id"), st or "-"))
 
 if __name__ == "__main__":
-    {"sesler": sesler, "ses_dene": ses_dene, "durum": durum}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()
+    {"sesler": sesler, "ses_dene": ses_dene, "durum": durum, "tts_dene": tts_dene}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()

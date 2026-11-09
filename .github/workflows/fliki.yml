@@ -27,7 +27,7 @@ jobs:
           FLIKI_IDLER: ${{ inputs.idler }}
         run: python fliki.py "${{ inputs.komut }}"
       - name: Ornekleri sakla
-        if: ${{ inputs.komut == 'ses_dene' || inputs.komut == 'durum' }}
+        if: ${{ inputs.komut == 'ses_dene' || inputs.komut == 'durum' || inputs.komut == 'tts_dene' }}
         uses: actions/upload-artifact@v4
         with:
           name: ses-ornekleri
