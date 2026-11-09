@@ -1,6 +1,6 @@
 """Fliki API yardimcisi: baglanti testi ve ses/dil listeleme.
 Kullanim: python fliki.py sesler   (FLIKI_API_KEY ortam degiskeni gerekir)"""
-import json, os, sys, urllib.request, urllib.parse
+import json, os, sys, time, urllib.request, urllib.parse
 
 API = "https://api.fliki.ai/v1/"
 KEY = os.environ.get("FLIKI_API_KEY", "").strip()
@@ -12,6 +12,61 @@ def get(path, **q):
     with urllib.request.urlopen(req, timeout=30) as r:
         data = json.loads(r.read())
     return data.get("data", data) if isinstance(data, dict) else data
+
+def post(path, body):
+    req = urllib.request.Request(API + path, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("HTTP %s %s" % (e.code, e.read()[:400]))
+    return data.get("data", data) if isinstance(data, dict) else data
+
+
+# Uyku formati ornegi: sakin masalci dili, "siz" hitabi, ansiklopedik -mistir ekleri yok.
+ORNEK_TR = ("Gözlerinizi yavaşça kapatın ve nefesinizi bırakın. Şimdi sizi çok eski bir zamana, "
+            "Ege'nin sessiz kıyılarına götürüyorum. Gece çökmüş, deniz neredeyse hiç kıpırdamıyor. "
+            "Uzakta küçük bir gemi var, yelkenleri ay ışığında gümüş gibi parlıyor. Güvertede yorgun "
+            "bir adam oturuyor; adı Odysseus. Yıllardır evine dönmeye çalışıyor ama denizler ona hep "
+            "başka bir yol gösteriyor. Rüzgâr hafifçe esiyor, dalgalar teknenin kenarına usulca vuruyor. "
+            "Odysseus gökyüzüne bakıyor ve yıldızları tek tek sayıyor... Her yıldız, geride bıraktığı "
+            "bir anı gibi. Siz de onunla birlikte o yıldızlara bakın. Acele etmeye gerek yok. "
+            "Bu gece deniz sakin, yolculuk uzun ve hikâye daha yeni başlıyor.")
+
+
+def ses_dene():
+    """Fliki'nin yalnizca ses ureten ucunu dener: ayni paragraf iki farkli hizda, ornek/ klasorune."""
+    if not KEY:
+        sys.exit("FLIKI_API_KEY bos")
+    voice = os.environ.get("SES_ID", "67b344ca0efba34e631ca4f2")   # Doga (Ultra)
+    os.makedirs("ornek", exist_ok=True)
+    print("karakter:", len(ORNEK_TR))
+    for hiz in (0.85, 1.0):
+        t0 = time.time()
+        try:
+            r = post("generate/audio", {"content": ORNEK_TR, "voiceId": voice, "playbackRate": hiz, "format": "mp3"})
+        except RuntimeError as e:
+            print("[audio] hata (hiz %s): %s" % (hiz, e)); continue
+        fid = r.get("fileId") or r.get("id")
+        print("[audio] is:", fid, "| ham:", json.dumps(r)[:200])
+        while time.time() - t0 < 420:
+            st = get("generate/status", fileId=fid)
+            durum = st.get("status")
+            if durum == "success" and st.get("download"):
+                yol = "ornek/doga_hiz_%s.mp3" % str(hiz).replace(".", "_")
+                req = urllib.request.Request(st["download"], headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=120) as resp, open(yol, "wb") as f:
+                    f.write(resp.read())
+                print("[audio] hazir %.0f sn: %s (%d bayt) | durum:" % (time.time() - t0, yol, os.path.getsize(yol)),
+                      json.dumps({k: v for k, v in st.items() if k != "download"})[:300])
+                break
+            if durum in ("failed", "error"):
+                print("[audio] basarisiz:", st); break
+            time.sleep(5)
+        else:
+            print("[audio] zaman asimi:", fid)
+
 
 def sesler():
     if not KEY:
@@ -43,4 +98,4 @@ def sesler():
                       % (v.get("name"), v.get("gender"), v.get("isUltra"), v.get("_id"), st or "-"))
 
 if __name__ == "__main__":
-    {"sesler": sesler}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()
+    {"sesler": sesler, "ses_dene": ses_dene}[sys.argv[1] if len(sys.argv) > 1 else "sesler"]()

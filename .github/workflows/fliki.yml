@@ -4,14 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       komut:
-        description: "sesler"
+        description: "sesler | ses_dene"
         default: sesler
         type: string
 
 jobs:
   fliki:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,3 +21,10 @@ jobs:
         env:
           FLIKI_API_KEY: ${{ secrets.FLIKI_API_KEY }}
         run: python fliki.py "${{ inputs.komut }}"
+      - name: Ornekleri sakla
+        if: ${{ inputs.komut == 'ses_dene' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ses-ornekleri
+          path: ornek/
+          if-no-files-found: ignore
