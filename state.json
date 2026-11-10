@@ -85,7 +85,79 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 7
+    "count": 8
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af38d17966115e7d6520935",
+    "story": {
+      "source_index": 2,
+      "hook_text": "This tree wears a rainbow.",
+      "title": "The Rainbow Eucalyptus",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#nature",
+        "#trees"
+      ],
+      "scenes": [
+        {
+          "text": "Deep in tropical jungles stands a trunk painted in shocking shades of neon green and bright orange.",
+          "illustration": "A tall tree trunk glowing with vibrant green, blue, and orange vertical stripes inside a lush rainforest.",
+          "visual": "colorful tree trunk"
+        },
+        {
+          "text": "This masterpiece of nature is known as the rainbow eucalyptus.",
+          "illustration": "A wide shot of a towering rainbow eucalyptus tree surrounded by dense jungle vegetation.",
+          "visual": "rainbow eucalyptus tree"
+        },
+        {
+          "text": "It stands out as the single eucalyptus species that usually lives in rainforest habitats.",
+          "illustration": "A dense canopy of tropical rainforest leaves framing a uniquely colored tree trunk.",
+          "visual": "tropical rainforest canopy"
+        },
+        {
+          "text": "Unlike standard timber, its surface sheds old layers to reveal brilliant new pigments underneath.",
+          "illustration": "Close up of peeling colorful bark revealing bright green inner layers on a smooth tree trunk.",
+          "visual": "peeling tree bark"
+        },
+        {
+          "text": "Thin strips peel away constantly throughout the year.",
+          "illustration": "Colorful strips of smooth tree bark hanging off a wet tropical tree trunk.",
+          "visual": "colorful bark strips"
+        },
+        {
+          "text": "As exposure to the air continues, the fresh green layer darkens into bold purples and deep maroons.",
+          "illustration": "A close up view of tree bark transitioning from bright green to deep purple and maroon.",
+          "visual": "smooth tree bark"
+        },
+        {
+          "text": "This continuous shedding process leaves behind a striking multicolored pattern.",
+          "illustration": "A vibrant tree trunk displaying multiple stripes of blue, purple, orange, and green.",
+          "visual": "vibrant striped bark"
+        },
+        {
+          "text": "Its natural growing range even extends right into the Northern Hemisphere.",
+          "illustration": "A tall colorful tree standing proudly beneath a bright tropical sky.",
+          "visual": "tall tropical tree"
+        },
+        {
+          "text": "Island regions like the Philippines and Papua New Guinea host these painted giants.",
+          "illustration": "A lush tropical landscape in Papua New Guinea featuring a brightly colored forest tree.",
+          "visual": "papua new guinea jungle"
+        },
+        {
+          "text": "No brush is needed when this forest wear comes alive as a living rainbow. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Sunlight filtering through the canopy onto the brilliantly colored trunk of a rainbow eucalyptus.",
+          "visual": "sunlit rainbow tree"
+        }
+      ],
+      "source": {
+        "topic": "Eucalyptus deglupta",
+        "article": "Eucalyptus deglupta",
+        "url": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta"
+      }
+    },
+    "priority": null,
+    "created": 1794346988.1367762
+  }
 }
