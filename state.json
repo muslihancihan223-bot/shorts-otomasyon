@@ -13,9 +13,10 @@
     "Today (American TV program)",
     "Terracotta Army",
     "Chained library",
-    "Mechanical Turk"
+    "Mechanical Turk",
+    "Snake Island (Brazil)"
   ],
-  "last_publish_at": "2026-11-10T18:00:00Z",
+  "last_publish_at": "2026-11-11T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -71,6 +72,14 @@
       "url": "https://en.wikipedia.org/wiki/Mechanical_Turk",
       "publish_at": "2026-11-10T18:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "Y8XRKV4QqC4",
+      "topic": "Snake Island (Brazil)",
+      "article": "Ilha da Queimada Grande",
+      "url": "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
+      "publish_at": "2026-11-11T01:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [],
@@ -78,77 +87,5 @@
     "month": "2026-11",
     "count": 7
   },
-  "fliki_pending": {
-    "file_id": "6af3336c12bf34f75c762c14",
-    "story": {
-      "source_index": 5,
-      "hook_text": "An island entirely closed to the public",
-      "title": "The Forbidden Island Owned By Golden Vipers",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#snakeisland",
-        "#nature"
-      ],
-      "scenes": [
-        {
-          "text": "A remote Atlantic landmass remains strictly forbidden to the general public.",
-          "illustration": "An isolated rocky island rising sharply from deep blue ocean waters.",
-          "visual": "ocean island aerial"
-        },
-        {
-          "text": "This place is universally known as Snake Island.",
-          "illustration": "A close view of a dense green rainforest canopy covering rugged terrain.",
-          "visual": "tropical island forest"
-        },
-        {
-          "text": "Rising ocean levels trapped these creatures here thousands of years ago.",
-          "illustration": "Ancient rocky coastline slowly separating from a larger landmass as water rises.",
-          "visual": "coastal waves rocks"
-        },
-        {
-          "text": "Rising waters completely cut them off from the mainland.",
-          "illustration": "Clear turquoise ocean water surrounding the edges of a steep cliffside island.",
-          "visual": "island shoreline waves"
-        },
-        {
-          "text": "Evolution forced a rapid population surge in total isolation.",
-          "illustration": "A textured snake scale pattern glowing faintly under natural sunlight.",
-          "visual": "snake skin pattern"
-        },
-        {
-          "text": "Today it serves as the only natural home for a critically endangered pit viper.",
-          "illustration": "A venomous golden pit viper resting motionless on green forest foliage.",
-          "visual": "venomous snake branch"
-        },
-        {
-          "text": "Their specialized diet consists entirely of birds passing through.",
-          "illustration": "A small wild bird perched on a branch above green jungle leaves.",
-          "visual": "wild bird perched"
-        },
-        {
-          "text": "Because of extreme danger, human visitation is strictly prohibited.",
-          "illustration": "A heavy metal warning sign posted near a rugged coastline path.",
-          "visual": "warning sign metal"
-        },
-        {
-          "text": "Only selected researchers and the navy are ever allowed entry.",
-          "illustration": "A small military boat approaching a steep rocky island shore.",
-          "visual": "navy boat ocean"
-        },
-        {
-          "text": "This leaves an island entirely closed to the public to the reptiles. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A deadly golden lancehead viper coiled tightly on a dark forest rock.",
-          "visual": "snake coiled rock"
-        }
-      ],
-      "source": {
-        "topic": "Snake Island (Brazil)",
-        "article": "Ilha da Queimada Grande",
-        "url": "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande"
-      }
-    },
-    "priority": null,
-    "created": 1794323711.6399353
-  }
+  "fliki_pending": null
 }
