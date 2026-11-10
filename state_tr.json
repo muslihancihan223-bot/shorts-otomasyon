@@ -79,7 +79,84 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 3
+    "count": 4
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af3357612bf34f75c768222",
+    "story": {
+      "source_index": 1,
+      "hook_text": "Ölümcül kayalıkların arasındaki korkunç canavar",
+      "title": "Mitolojinin En Korkunç Canavarı: Scylla",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#yunanmitolojisi",
+        "#tarih"
+      ],
+      "scenes": [
+        {
+          "text": "Daracık bir su kanalının iki yakasında korkunç bir tuzak bekliyordu.",
+          "illustration": "A narrow dark sea channel between steep jagged rock cliffs.",
+          "visual": "narrow sea strait"
+        },
+        {
+          "text": "Denizcilerin korkulu rüyası olan bu yaratığın adı Scylla idi.",
+          "illustration": "A towering ancient sea monster lurking near dark stone cliffs.",
+          "visual": "sea monster rocks"
+        },
+        {
+          "text": "Eski efsanelere göre o aslında çok güzel bir peri kızıydı.",
+          "illustration": "A beautiful ancient Greek water nymph standing near the shore.",
+          "visual": "ancient Greek nymph"
+        },
+        {
+          "text": "Zamanla korkunç bir canavara dönüşüp bu dar boğaza yerleşti.",
+          "illustration": "A monstrous metamorphosis of a female figure into a terrifying beast.",
+          "visual": "dark mythical transformation"
+        },
+        {
+          "text": "Beline kadar insan kalan bu yaratığın alt kısmı yılan gövdesiydi.",
+          "illustration": "A mythological creature with a woman torso and a long serpentine body.",
+          "visual": "serpent body myth"
+        },
+        {
+          "text": "İşin en korkunç yanı ise her iki yanında altışar tane köpek başı olmasıydı.",
+          "illustration": "A terrifying mythological beast featuring multiple fierce dog heads.",
+          "visual": "multi headed monster"
+        },
+        {
+          "text": "Karşı kıyıda ise suları yutup tekrar püskürten Charybdis adında başka bir bela vardı.",
+          "illustration": "A massive swirling ocean whirlpool in the middle of a dark sea.",
+          "visual": "ocean whirlpool storm"
+        },
+        {
+          "text": "Denizciler bu iki tehlikenin arasından geçmek zorunda kalıyordu.",
+          "illustration": "An ancient wooden sailing ship navigating between dangerous rocky cliffs.",
+          "visual": "ancient ship sailing"
+        },
+        {
+          "text": "Girdaptan kaçmaya çalışanlar doğrudan Scylla'nın köpeklerine yakalanıyordu.",
+          "illustration": "Fierce monster heads attacking a small wooden boat from towering rocks.",
+          "visual": "monster attacking ship"
+        },
+        {
+          "text": "İşte bu yüzden iki zorlu seçenek arasında kalmak deyimi bu sulardan doğdu.",
+          "illustration": "A conceptual dark ancient sea channel representing a difficult dilemma.",
+          "visual": "dangerous sea cliffs"
+        },
+        {
+          "text": "O daracık su kanalında ölümcül kayalıkların arasındaki canavar hep bekledi. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Shadowy silhouette of a multi headed monster against dark ocean waves.",
+          "visual": "dark ocean waves"
+        }
+      ],
+      "source": {
+        "topic": "Scylla",
+        "article": "Scylla",
+        "url": "https://en.wikipedia.org/wiki/Scylla"
+      }
+    },
+    "priority": null,
+    "created": 1794324559.0637558
+  }
 }
