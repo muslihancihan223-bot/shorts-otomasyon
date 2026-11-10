@@ -33,9 +33,10 @@
     "Hattusa",
     "Diogenes",
     "Anubis",
-    "Yuxa"
+    "Yuxa",
+    "Rhea (mythology)"
   ],
-  "last_publish_at": "2026-11-09T17:00:00Z",
+  "last_publish_at": "2026-11-10T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -66,83 +67,19 @@
       "url": "https://en.wikipedia.org/wiki/Yuxa",
       "publish_at": "2026-11-09T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "ukWJG0877hw",
+      "topic": "Rhea (mythology)",
+      "article": "Rhea (mythology)",
+      "url": "https://en.wikipedia.org/wiki/Rhea_(mythology)",
+      "publish_at": "2026-11-10T17:00:00Z",
+      "engine": "fliki"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 3
   },
-  "fliki_pending": {
-    "file_id": "6af22ddd3ea1926c74e6afb2",
-    "story": {
-      "source_index": 2,
-      "hook_text": "Çocuklarını Yutan Bir Tanrı",
-      "title": "Çocuklarını Yutan Kronos ve Rhea'nın Akılalmaz Planı",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#yunanmitolojisi",
-        "#tarih"
-      ],
-      "scenes": [
-        {
-          "text": "Bir baba, tahtını kaybetmemek için doğan her çocuğunu tek tek yutuyordu.",
-          "illustration": "A colossal shadowy titan sitting on a dark stone throne, about to swallow a glowing figure.",
-          "visual": "dark ancient temple ruins"
-        },
-        {
-          "text": "Bir anne ise bu acımasız kadere tek başına dur dedi.",
-          "illustration": "A grief-stricken Greek goddess in draped garments standing beneath a stormy sky.",
-          "visual": "ancient marble statue woman"
-        },
-        {
-          "text": "Onun adı Rhea idi.",
-          "illustration": "A noble titan goddess with a golden tiara staring fiercely ahead.",
-          "visual": "classical stone sculpture"
-        },
-        {
-          "text": "Kocası Kronos, kendi evladı tarafından tahttan indirileceğini biliyordu.",
-          "illustration": "An ancient bearded titan sitting anxiously upon an obsidian throne.",
-          "visual": "antique stone relief"
-        },
-        {
-          "text": "Rhea ilk beş evladını çaresizce ona teslim etmek zorunda kaldı.",
-          "illustration": "An ancient mother handing a baby into dark towering shadows.",
-          "visual": "ancient greek relief"
-        },
-        {
-          "text": "Altıncı çocuğu Zeus doğunca, onu hızla Girit adasına kaçırdı.",
-          "illustration": "A goddess carrying an infant into a secluded rocky cave by the sea.",
-          "visual": "coastal sea cave"
-        },
-        {
-          "text": "Kocasının aç ellerine ise çocuk yerine sert bir kaya bıraktı.",
-          "illustration": "Hands handing a rough heavy grey stone to a giant dark figure.",
-          "visual": "rough stone rock"
-        },
-        {
-          "text": "Kronos gerçeği anlamadan o kayayı bir çırpıda yuttu.",
-          "illustration": "A giant shadowy figure swallowing a large stone whole in darkness.",
-          "visual": "dark rocky cavern"
-        },
-        {
-          "text": "Girit'te saklanan Zeus büyüdü ve kardeşlerini kurtarıp babasını yendi.",
-          "illustration": "A powerful adult god surrounded by liberated siblings defeating a fallen titan.",
-          "visual": "ancient temple columns"
-        },
-        {
-          "text": "İşte o taş, doğan çocuklarını yutan bu babanın sonunu hazırladı. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A solitary ancient stone resting solemnly on a mountain summit at sunset.",
-          "visual": "mountain peak sunset"
-        }
-      ],
-      "source": {
-        "topic": "Rhea (mythology)",
-        "article": "Rhea (mythology)",
-        "url": "https://en.wikipedia.org/wiki/Rhea_(mythology)"
-      }
-    },
-    "priority": null,
-    "created": 1794256651.973769
-  }
+  "fliki_pending": null
 }
