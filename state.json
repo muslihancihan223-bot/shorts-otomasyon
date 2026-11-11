@@ -15,9 +15,10 @@
     "Chained library",
     "Mechanical Turk",
     "Snake Island (Brazil)",
-    "Eucalyptus deglupta"
+    "Eucalyptus deglupta",
+    "Action Park"
   ],
-  "last_publish_at": "2026-11-11T18:00:00Z",
+  "last_publish_at": "2026-11-12T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -89,6 +90,14 @@
       "url": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta",
       "publish_at": "2026-11-11T18:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "glUcTs5oaqw",
+      "topic": "Action Park",
+      "article": "Action Park",
+      "url": "https://en.wikipedia.org/wiki/Action_Park",
+      "publish_at": "2026-11-12T01:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [],
@@ -96,81 +105,5 @@
     "month": "2026-11",
     "count": 9
   },
-  "fliki_pending": {
-    "file_id": "6af47f0f836a662137da2785",
-    "story": {
-      "source_index": 2,
-      "hook_text": "The most dangerous amusement park",
-      "title": "The Deadliest Amusement Park in History",
-      "hashtags": [
-        "#shorts",
-        "#history",
-        "#amusementpark"
-      ],
-      "scenes": [
-        {
-          "text": "Thrill seekers once flocked to a New Jersey park known for extreme danger.",
-          "illustration": "A vintage 1970s water park entrance sign with towering waterslides in the background under a sunny sky.",
-          "visual": "vintage water park"
-        },
-        {
-          "text": "It was officially called Action Park.",
-          "illustration": "A weathered wooden park map sign displaying various thrill ride attractions.",
-          "visual": "amusement park sign"
-        },
-        {
-          "text": "Locals quickly renamed it Traction Park due to relentless injuries.",
-          "illustration": "An empty fiberglass water slide twisting down a steep artificial hill.",
-          "visual": "abandoned water slide"
-        },
-        {
-          "text": "The attractions featured poorly designed layouts and undertrained teenage staff.",
-          "illustration": "A concrete bobsled track winding through grassy hills with no safety netting.",
-          "visual": "concrete bobsled track"
-        },
-        {
-          "text": "Even intoxicated guests and operators freely rode the chaotic mechanical devices.",
-          "illustration": "A motorized go-kart on a dusty asphalt track with worn-out tires.",
-          "visual": "retro go kart"
-        },
-        {
-          "text": "Waterworld introduced brand new aquatic thrills to the public.",
-          "illustration": "A steep multi-lane water slide rushing downward into a large concrete splash pool.",
-          "visual": "steep water slide"
-        },
-        {
-          "text": "At least six people tragically died from mishaps on the rides.",
-          "illustration": "A somber closed ticket booth surrounded by overgrown green bushes.",
-          "visual": "closed ticket booth"
-        },
-        {
-          "text": "State regulators somehow made little effort to address the repeat safety violations.",
-          "illustration": "A rusty metal inspection tag hanging from a weathered control lever.",
-          "visual": "rusty metal lever"
-        },
-        {
-          "text": "Management eventually resorted to illegal financial schemes to stay solvent.",
-          "illustration": "An old fashioned cash register sitting empty on a wooden counter.",
-          "visual": "vintage cash register"
-        },
-        {
-          "text": "Criminal indictments finally forced the famous disaster zone to close.",
-          "illustration": "A rusted chain link gate locked shut with a heavy brass padlock.",
-          "visual": "locked chain gate"
-        },
-        {
-          "text": "That is why thrill seekers flocked to a New Jersey park known for extreme danger. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "An overgrown concrete pool basin slowly being reclaimed by forest trees.",
-          "visual": "overgrown pool ruins"
-        }
-      ],
-      "source": {
-        "topic": "Action Park",
-        "article": "Action Park",
-        "url": "https://en.wikipedia.org/wiki/Action_Park"
-      }
-    },
-    "priority": null,
-    "created": 1794408207.8028195
-  }
+  "fliki_pending": null
 }
