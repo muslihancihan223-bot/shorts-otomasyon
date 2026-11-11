@@ -88,7 +88,80 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 4
+    "count": 5
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af4eae7069c0cd2e84a8be9",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Denizin ortasındaki aşılmaz adayı nasıl fethetti?",
+      "title": "Büyük İskender ve Aşılmaz Ada Şehri Tyre Kuşatması",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#antikkent",
+        "#savaş",
+        "#büyükiskender"
+      ],
+      "scenes": [
+        {
+          "text": "Dalgaların ortasında öyle bir kaya vardı ki, kimse onu alt edemiyordu.",
+          "illustration": "An imposing ancient island fortress surrounded by crashing ocean waves at sunset.",
+          "visual": "island fortress waves"
+        },
+        {
+          "text": "Burası Akdeniz'in en stratejik kıyı kenti Tyre'ydi.",
+          "illustration": "Ancient stone harbor city walls rising directly out of the deep blue sea.",
+          "visual": "ancient coastal city"
+        },
+        {
+          "text": "Kıyıdan bir kilometre açıkta yer alıyordu ve surları doğrudan suya bakıyordu.",
+          "illustration": "Massive stone fortification walls facing a calm open sea from an island.",
+          "visual": "sea walls fortress"
+        },
+        {
+          "text": "Büyük İskender sıradan yöntemlerle bu kaleyi aşamadı.",
+          "illustration": "An ancient Greek commander looking out over the sea towards a distant fortified island.",
+          "visual": "ancient commander sea"
+        },
+        {
+          "text": "Çaresiz kalmadı ve denizin içine devasa bir yol inşa ettirdi.",
+          "illustration": "Thousands of soldiers building a long stone causeway stretching across the sea.",
+          "visual": "building stone bridge"
+        },
+        {
+          "text": "Ancak suyun derinliği artınca yolun yapımı durdu.",
+          "illustration": "Workers looking into deep blue water where a stone construction abruptly stops.",
+          "visual": "deep water ocean"
+        },
+        {
+          "text": "İşte o an seyyar devasa kuşatma kulelerini denizin ortasına taşıttı.",
+          "illustration": "Huge wooden siege towers mounted on floating ships approaching a stone wall.",
+          "visual": "siege towers ships"
+        },
+        {
+          "text": "Kulelerin tepesindeki mancınıklar kalenin surlarını yerle bir etti.",
+          "illustration": "Giant catapults firing stones from wooden platforms toward a massive fortress.",
+          "visual": "ancient catapult siege"
+        },
+        {
+          "text": "Şehir düştüğünde büyük bir öfke sokakta taştı.",
+          "illustration": "Smoke rising behind ancient stone architecture during a chaotic battle aftermath.",
+          "visual": "burning ancient city"
+        },
+        {
+          "text": "İskender şehrin yarısını yok etti ve dalgaların ortasındaki o kayayı fethetti. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Ruined ancient stone columns standing silently beside the restless sea.",
+          "visual": "ancient stone ruins"
+        }
+      ],
+      "source": {
+        "topic": "Siege of Tyre (332 BC)",
+        "article": "Siege of Tyre (332 BC)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)"
+      }
+    },
+    "priority": null,
+    "created": 1794435816.148264
+  }
 }
