@@ -199,7 +199,22 @@ def wikipedia_full(title):
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
     if len(text) < 4000:
         return None
-    return {"article": pages[0]["title"], "url": pages[0].get("fullurl", ""), "text": text[:18000]}
+    return {"article": pages[0]["title"], "url": pages[0].get("fullurl", ""), "text": cut_at_sentence(text, 18000)}
+
+
+def cut_at_sentence(text, limit):
+    # Kaynagi kelime ortasinda kesme: denetci yarim kalan son cumleyi her seferinde sorun sayiyor
+    # ve intro/outro asla onaylanmiyordu. Sinirdan onceki son paragraf/cumle sonunda kes.
+    if len(text) <= limit:
+        return text
+    head = text[:limit]
+    cut = head.rfind("\n\n")
+    if cut < limit * 0.8:
+        cut = max(head.rfind(m) for m in (". ", "! ", "? ", ".\n"))
+        cut = cut + 1 if cut >= 0 else -1
+    if cut < limit * 0.5:
+        return head
+    return head[:cut].rstrip()
 
 
 # ---------------------------------------------------------------- senaryo
