@@ -103,7 +103,83 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 9
+    "count": 10
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af567cda385620a93752b21",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Born from a simple ghost story",
+      "title": "The Teenager Who Created Frankenstein",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#literature"
+      ],
+      "scenes": [
+        {
+          "text": "A rainy night in Switzerland inspired a legendary monster.",
+          "illustration": "A dark stormy night over a gloomy lake with lightning striking in the distance.",
+          "visual": "stormy lake night"
+        },
+        {
+          "text": "Four famous travelers agreed to try writing a terrifying tale.",
+          "illustration": "A group of quill pens and parchment on a dark wooden table.",
+          "visual": "quill parchment table"
+        },
+        {
+          "text": "The brilliant writer behind the work was named Mary Shelley.",
+          "illustration": "A young Victorian woman sitting by a candle writing in a journal.",
+          "visual": "young woman writing"
+        },
+        {
+          "text": "She started crafting the dark narrative when she was only eighteen.",
+          "illustration": "An open leather-bound book on a wooden desk with flickering candlelight.",
+          "visual": "open book candle"
+        },
+        {
+          "text": "Her journey through Europe had brought her near a strange fortress.",
+          "illustration": "An ancient stone castle perched high on a hill above a winding river.",
+          "visual": "ancient stone castle"
+        },
+        {
+          "text": "Centuries earlier an alchemist had engaged in bizarre experiments there.",
+          "illustration": "An old stone laboratory table filled with strange glassware and vessels.",
+          "visual": "alchemist laboratory table"
+        },
+        {
+          "text": "Her companions debated wild ideas about reviving dead tissue with electricity.",
+          "illustration": "A glass jar with glowing electrical sparks inside a dark room.",
+          "visual": "electrical sparks jar"
+        },
+        {
+          "text": "These unusual scientific talks sparked her imagination during the trip.",
+          "illustration": "A silhouette of a stitched creature standing behind a frosted glass window.",
+          "visual": "creature silhouette window"
+        },
+        {
+          "text": "The first edition was published anonymously in London during the winter.",
+          "illustration": "An old book cover with faded text resting on a dark shelf.",
+          "visual": "vintage book cover"
+        },
+        {
+          "text": "Her name finally appeared years later in a foreign translation.",
+          "illustration": "A vintage foreign book page with printed text and elegant typography.",
+          "visual": "vintage book page"
+        },
+        {
+          "text": "Thus a rainy night in Switzerland brought a monster to life. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A dark stormy lake under heavy clouds echoing the very beginning.",
+          "visual": "stormy lake night"
+        }
+      ],
+      "source": {
+        "topic": "Frankenstein",
+        "article": "Frankenstein",
+        "url": "https://en.wikipedia.org/wiki/Frankenstein"
+      }
+    },
+    "priority": null,
+    "created": 1794468518.9097369
+  }
 }
