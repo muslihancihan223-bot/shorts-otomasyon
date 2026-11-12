@@ -1,6 +1,7 @@
 {
   "done": [
-    "Socotra"
+    "Socotra",
+    "Terracotta Army"
   ],
   "uploads": [
     {
@@ -9,6 +10,13 @@
       "article": "Socotra",
       "title": "The Alien Shores of Socotra | Calm History for Sleep",
       "publish_at": "2026-11-09T01:00:00Z"
+    },
+    {
+      "id": "mI5EpT8QlJk",
+      "week": "2026-W46",
+      "article": "Terracotta Army",
+      "title": "The Silent Army Beneath Mount Li | Calm History for Sleep",
+      "publish_at": "2026-11-16T01:00:00Z"
     }
   ],
   "retired": [
