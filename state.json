@@ -17,9 +17,10 @@
     "Snake Island (Brazil)",
     "Eucalyptus deglupta",
     "Action Park",
-    "Frankenstein"
+    "Frankenstein",
+    "Corpse wax"
   ],
-  "last_publish_at": "2026-11-12T18:00:00Z",
+  "last_publish_at": "2026-11-13T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -107,6 +108,14 @@
       "url": "https://en.wikipedia.org/wiki/Frankenstein",
       "publish_at": "2026-11-12T18:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "Tnl4k6Y0PgY",
+      "topic": "Corpse wax",
+      "article": "Adipocere",
+      "url": "https://en.wikipedia.org/wiki/Adipocere",
+      "publish_at": "2026-11-13T18:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [],
@@ -114,71 +123,5 @@
     "month": "2026-11",
     "count": 11
   },
-  "fliki_pending": {
-    "file_id": "6af6b140e890f9d0cb0e5983",
-    "story": {
-      "source_index": 4,
-      "hook_text": "Human fat turns into solid wax.",
-      "title": "The Strange Mystery of Corpse Wax",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#science"
-      ],
-      "scenes": [
-        {
-          "text": "Under the right conditions, buried bodies undergo a bizarre chemical transformation.",
-          "illustration": "A dark muddy grave deep in the ground viewed from above.",
-          "visual": "dark muddy grave"
-        },
-        {
-          "text": "This eerie phenomenon is known as adipocere, or corpse wax.",
-          "illustration": "A close up of a pale, grayish waxy substance resembling hardened animal fat.",
-          "visual": "waxy organic substance"
-        },
-        {
-          "text": "Instead of normal decay, tissue is replaced by a permanent firm cast.",
-          "illustration": "A rigid, preserved human skull and bones coated in a hard layer.",
-          "visual": "preserved skeletal remains"
-        },
-        {
-          "text": "Internal organs and facial features are locked in place forever.",
-          "illustration": "An ancient stone carving of a human face emerging from a block.",
-          "visual": "ancient stone carving"
-        },
-        {
-          "text": "This strange burial preservation happens entirely through bacterial hydrolysis.",
-          "illustration": "Microscopic view of bubbling liquid reacting with organic matter.",
-          "visual": "microscopic chemical reaction"
-        },
-        {
-          "text": "Body fat reacts deep underground without any oxygen present.",
-          "illustration": "A deep underground cave illuminated by a dim beam of light.",
-          "visual": "underground cave dark"
-        },
-        {
-          "text": "Putrefaction completely stops, leaving behind a durable, wax-like organic substance.",
-          "illustration": "A thick block of grey wax resting on damp forest soil.",
-          "visual": "grey wax block"
-        },
-        {
-          "text": "It creates a permanent mask of the deceased from their own tissue.",
-          "illustration": "A smooth wax sculpture of a face resting in the dirt.",
-          "visual": "smooth wax face"
-        },
-        {
-          "text": "Nature turns buried human fat into solid wax. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A close up of a hardened waxy layer covering dark earth.",
-          "visual": "hardened wax layer"
-        }
-      ],
-      "source": {
-        "topic": "Corpse wax",
-        "article": "Adipocere",
-        "url": "https://en.wikipedia.org/wiki/Adipocere"
-      }
-    },
-    "priority": null,
-    "created": 1794552855.6473057
-  }
+  "fliki_pending": null
 }
