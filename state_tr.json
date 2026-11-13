@@ -106,7 +106,74 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 6
+    "count": 7
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af7483a6f4a7f23d6652c70",
+    "story": {
+      "source_index": 3,
+      "hook_text": "Tanrıların bile çekindiği o karanlık",
+      "title": "Zeus'un Bile Korktuğu Gizemli Gece Tanrıçası Nyx",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#yunanmitolojisi",
+        "#tarih"
+      ],
+      "scenes": [
+        {
+          "text": "Olimpos'un kudretli efendisi Zeus bile ondan çekiniyordu.",
+          "illustration": "A powerful ancient Greek god sitting on a glowing throne, looking tense and worried.",
+          "visual": "greek god throne"
+        },
+        {
+          "text": "Karşınızda gecenin ve karanlığın en eski sahibi Nyx duruyordu.",
+          "illustration": "A majestic shadowy female figure standing under a sky full of ancient stars.",
+          "visual": "dark starry night"
+        },
+        {
+          "text": "Dünyanın başlangıcındaki o büyük kaostan ansızın doğmuştu.",
+          "illustration": "A swirling dark cosmic void with glowing nebulae and ancient starlight.",
+          "visual": "cosmic space nebula"
+        },
+        {
+          "text": "Yeryüzünün en ücra köşesinde, uçurumun kenarında mesken kurmuştu.",
+          "illustration": "A dark ancient cliff overlooking a misty abyss at the edge of the world.",
+          "visual": "dark mountain cliff"
+        },
+        {
+          "text": "Üzerinde simsiyah kıyafetleriyle gökyüzünde koşturuyordu.",
+          "illustration": "A mystical figure in black robes driving a celestial chariot across the dark sky.",
+          "visual": "chariot night sky"
+        },
+        {
+          "text": "Atlarını karanlık rüzgârların sürdüğü bu arabayla ufukları aşıyordu.",
+          "illustration": "Wild dark horses running through storm clouds under a starry cosmos.",
+          "visual": "running dark horses"
+        },
+        {
+          "text": "Yalnız başına dünyanın en olumsuz güçlerini dünyaya getirmişti.",
+          "illustration": "Mysterious shadows taking shape in a dark ancient mystical temple.",
+          "visual": "mysterious dark shadows"
+        },
+        {
+          "text": "Tapınakların en gizli yerinde Zeus'a kehanetler fısıldıyordu.",
+          "illustration": "An ancient stone sanctuary altar glowing with mysterious oracle light.",
+          "visual": "ancient stone altar"
+        },
+        {
+          "text": "İşte bu yüzden tanrıların bile çekindiği o karanlık hep göklerde süzülüyordu. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A vast dark night sky filled with countless glowing ancient stars.",
+          "visual": "vast starry night"
+        }
+      ],
+      "source": {
+        "topic": "Nyx",
+        "article": "Nyx",
+        "url": "https://en.wikipedia.org/wiki/Nyx"
+      }
+    },
+    "priority": null,
+    "created": 1794591485.3190267
+  }
 }
