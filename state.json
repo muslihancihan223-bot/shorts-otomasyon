@@ -121,7 +121,73 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 11
+    "count": 12
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af7a30506fecd699b763f36",
+    "story": {
+      "source_index": 3,
+      "hook_text": "The Ancient Code Nobody Can Read",
+      "title": "The Stamped Mystery of the Phaistos Disc",
+      "hashtags": [
+        "#shorts",
+        "#ancienthistory",
+        "#archaeology"
+      ],
+      "scenes": [
+        {
+          "text": "An Italian archaeologist unearthed an unreadable spiral puzzle on the island of Crete.",
+          "illustration": "An archaeologist brushes dust away from an ancient stone trench under bright Mediterranean sunlight.",
+          "visual": "archaeological excavation site"
+        },
+        {
+          "text": "This mysterious clay artifact is the Phaistos Disc.",
+          "illustration": "A round terracotta disc covered in strange spiral hieroglyphs sits on a stone pedestal.",
+          "visual": "ancient clay artifact"
+        },
+        {
+          "text": "An ancient artisan pressed forty-five separate stamps into soft clay before firing it.",
+          "illustration": "A Bronze Age artisan presses an engraved stamp firmly into a damp clay surface.",
+          "visual": "potter pressing clay"
+        },
+        {
+          "text": "Exactly two hundred forty-two markings curl toward the center on both sides.",
+          "illustration": "A detailed close view of delicate spiral symbols curving inward across a terracotta tablet.",
+          "visual": "ancient spiral carvings"
+        },
+        {
+          "text": "The sixteen-centimeter circular tablet puzzled experts who suspected it was an elaborate hoax.",
+          "illustration": "Scholars in early twentieth-century suits examine a small fired clay disc under an electric lamp.",
+          "visual": "scholars inspecting relic"
+        },
+        {
+          "text": "Later research confirmed the ancient clay plate was completely genuine.",
+          "illustration": "The authentic clay disc rests safely inside a glowing glass museum display case.",
+          "visual": "museum display case"
+        },
+        {
+          "text": "Palaeographers and amateur decoders spent decades studying the enigmatic stamped symbols.",
+          "illustration": "A researcher examines detailed hand-drawn sketches of ancient glyphs with a magnifying glass.",
+          "visual": "man studying manuscript"
+        },
+        {
+          "text": "Neither the original script nor the forgotten spoken language has ever been translated.",
+          "illustration": "A weathered clay tablet with unknown spiral writing rests beside an open notebook.",
+          "visual": "ancient clay tablet"
+        },
+        {
+          "text": "The palace ruins still guard the secrets of this unreadable spiral puzzle. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Sunlight washes over the ancient stone walls and courtyards of the Minoan palace ruins.",
+          "visual": "ancient palace ruins"
+        }
+      ],
+      "source": {
+        "topic": "Phaistos Disc",
+        "article": "Phaistos Disc",
+        "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+      }
+    },
+    "priority": null,
+    "created": 1794614162.8644392
+  }
 }
