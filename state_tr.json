@@ -36,9 +36,10 @@
     "Yuxa",
     "Rhea (mythology)",
     "Scylla",
-    "Siege of Tyre (332 BC)"
+    "Siege of Tyre (332 BC)",
+    "Telipinu"
   ],
-  "last_publish_at": "2026-11-12T17:00:00Z",
+  "last_publish_at": "2026-11-13T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -93,83 +94,19 @@
       "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
       "publish_at": "2026-11-12T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "iU7FVvMp80s",
+      "topic": "Telipinu",
+      "article": "Telipinu (mythology)",
+      "url": "https://en.wikipedia.org/wiki/Telipinu_(mythology)",
+      "publish_at": "2026-11-13T17:00:00Z",
+      "engine": "fliki"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 6
   },
-  "fliki_pending": {
-    "file_id": "6af651c4e961a0d576656215",
-    "story": {
-      "source_index": 1,
-      "hook_text": "Tanrı kaybolunca bütün evren dondu.",
-      "title": "Tanrı Kaybolunca Dünyaya Ne Oldu?",
-      "hashtags": [
-        "#mitoloji",
-        "#tarih",
-        "#hikaye",
-        "#shorts"
-      ],
-      "scenes": [
-        {
-          "text": "Camlara sis çöktü ve evlerin bacasındaki dumanlar birdenbire boğuldu.",
-          "illustration": "A dark ancient house with thick fog pressing against dirty windows",
-          "visual": "foggy ancient house"
-        },
-        {
-          "text": "Ocağın başındaki kütükler yanamaz oldu, tanrılar bile sunaklarında nefessiz kaldı.",
-          "illustration": "A cold stone altar in a dark temple with unlit wood",
-          "visual": "cold stone altar"
-        },
-        {
-          "text": "Ağıldaki koyunlar ve ahırdaki inekler yavrularını beslemeyi reddetti.",
-          "illustration": "Distressed farm animals standing together in a gloomy barn",
-          "visual": "gloomy old barn"
-        },
-        {
-          "text": "Bereketin ve tarımın koruyucusu olan bu gizemli tanrının adı Telipinu idi.",
-          "illustration": "An ancient stone statue of an Anatolian deity in soft light",
-          "visual": "ancient stone deity"
-        },
-        {
-          "text": "Hava tanrısının oğlu olan Telipinu bir gün sessizce ortadan kaybolmuştu.",
-          "illustration": "A solitary figure walking away into a misty mountain valley",
-          "visual": "misty mountain valley"
-        },
-        {
-          "text": "Onun gidişiyle doğadaki tüm canlılık yok olmaya başladı.",
-          "illustration": "Withered plants and dry cracked earth under a grey sky",
-          "visual": "dry cracked earth"
-        },
-        {
-          "text": "Halk onu bulmak için her yıl kutsal meşe ağacının etrafında toplandı.",
-          "illustration": "Ancient people gathered around a large sacred oak tree in autumn",
-          "visual": "sacred oak tree"
-        },
-        {
-          "text": "Sonbahar geldiğinde bin koyun ve elli öküz kurban edilerek festivaller yapıldı.",
-          "illustration": "An ancient stone sanctuary during a grand seasonal ceremony",
-          "visual": "ancient stone sanctuary"
-        },
-        {
-          "text": "Kutsal ağaç yeniden dikildi ve tanrının öfkesi böylece dindirildi.",
-          "illustration": "A pair of hands carefully planting a small sapling in rich soil",
-          "visual": "planting a sapling"
-        },
-        {
-          "text": "Çünkü o tanrı geri gelmeden evrendeki sis bir an olsun dağılmadı. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "Thick mist slowly clearing away from an ancient ruined city",
-          "visual": "clearing mist ruins"
-        }
-      ],
-      "source": {
-        "topic": "Telipinu",
-        "article": "Telipinu (mythology)",
-        "url": "https://en.wikipedia.org/wiki/Telipinu_(mythology)"
-      }
-    },
-    "priority": null,
-    "created": 1794528414.2495587
-  }
+  "fliki_pending": null
 }
