@@ -1,11 +1,19 @@
 {
   "done": [
-    "Odyssey",
-    "Hattusa"
+    "Odyssey"
   ],
   "uploads": [
     {
       "id": "T1mpqbCWEBE",
+      "week": "2026-W45",
+      "article": "Odyssey",
+      "title": "Odysseus'un Eve Dönüş Yolculuğu | Uyumadan Önce Dinle",
+      "publish_at": "2026-11-07T18:00:00Z"
+    }
+  ],
+  "retired": [
+    {
+      "id": "sEBsegjbqTI",
       "week": "2026-W45",
       "article": "Odyssey",
       "title": "Odysseus'un Eve Dönüş Yolculuğu | Uyumadan Önce Dinle",
@@ -17,15 +25,6 @@
       "article": "Hattusa",
       "title": "Hititlerin Taş Başkenti Hattuşa | Uyumadan Önce Dinle",
       "publish_at": "2026-11-14T18:00:00Z"
-    }
-  ],
-  "retired": [
-    {
-      "id": "sEBsegjbqTI",
-      "week": "2026-W45",
-      "article": "Odyssey",
-      "title": "Odysseus'un Eve Dönüş Yolculuğu | Uyumadan Önce Dinle",
-      "publish_at": "2026-11-07T18:00:00Z"
     }
   ]
 }
