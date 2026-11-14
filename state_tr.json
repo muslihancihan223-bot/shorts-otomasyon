@@ -115,9 +115,81 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 7
+    "count": 8
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6af82d16bf2d1c013b51d64d",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Öldürülen tanrıyı parça parça aradılar",
+      "title": "Mısır'ın En Büyük Tanrısı Osiris'in Sırrı",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#antiktarih",
+        "#misirmitolojisi"
+      ],
+      "scenes": [
+        {
+          "text": "Kardeşinin ihanetiyle bedeni sayısız parçaya bölündü ve mısır topraklarına saçıldı.",
+          "illustration": "An ancient stone floor scattered with broken fragments under a dark sky.",
+          "visual": "stone fragments ground"
+        },
+        {
+          "text": "O tanrının adı Osiris idi.",
+          "illustration": "An ancient egyptian statue standing tall in a dark chamber.",
+          "visual": "egyptian stone statue"
+        },
+        {
+          "text": "Yeryüzü ile gökyüzünün evlatlarından biriydi.",
+          "illustration": "A vast desert landscape stretching beneath a starry night sky.",
+          "visual": "desert night sky"
+        },
+        {
+          "text": "Kız kardeşi sadık eşiyle birlikte her köşeyi köşe bucak aradı.",
+          "illustration": "A mysterious female figure walking through ancient ruins with a torch.",
+          "visual": "ancient ruins torch"
+        },
+        {
+          "text": "Dağınık haldeki bütün parçaları tek tek bulup bir araya getirdiler.",
+          "illustration": "Glowing relics resting gently on an old stone table.",
+          "visual": "relics on stone"
+        },
+        {
+          "text": "Yalnızca bir parça hariç hepsi toplandı.",
+          "illustration": "An empty space on an intricate ancient artifact.",
+          "visual": "empty artifact slot"
+        },
+        {
+          "text": "Bulunamayan o eksik parça yüzünden bedeni özel kumaşlarla sarıldı.",
+          "illustration": "An ancient mummy wrapped tightly in woven linen cloth.",
+          "visual": "mummy linen wrap"
+        },
+        {
+          "text": "Bu gizli sarılış onun yeniden hayata dönmesini sağladı.",
+          "illustration": "A mystical glow emanating from a wrapped ancient figure.",
+          "visual": "mystical glowing mummy"
+        },
+        {
+          "text": "Ölülerin ve yeraltı aleminin hakimi tahtına oturdu.",
+          "illustration": "A grand stone throne sitting inside a dark subterranean hall.",
+          "visual": "stone throne hall"
+        },
+        {
+          "text": "Efsaneye göre kardeşi onu parçalara ayırdı ama o sessizliğin efendisi olarak tahtında kaldı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A shadowy figure standing before a magnificent ancient Egyptian gateway.",
+          "visual": "egyptian temple gate"
+        }
+      ],
+      "source": {
+        "topic": "Osiris",
+        "article": "Osiris",
+        "url": "https://en.wikipedia.org/wiki/Osiris"
+      }
+    },
+    "priority": "Osiris",
+    "created": 1794649607.652166
+  },
   "oncelikli": [
     "Osiris",
     "Socrates",
