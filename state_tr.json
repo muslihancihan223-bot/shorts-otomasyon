@@ -117,5 +117,12 @@
     "month": "2026-11",
     "count": 7
   },
-  "fliki_pending": null
+  "fliki_pending": null,
+  "oncelikli": [
+    "Osiris",
+    "Socrates",
+    "Thoth",
+    "Pythagoras",
+    "Bastet"
+  ]
 }

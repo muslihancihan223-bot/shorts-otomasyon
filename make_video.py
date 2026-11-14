@@ -993,9 +993,10 @@ PUBLISH_TZ = ZoneInfo(CFG["tz"])
 PUBLISH_HOURS = CFG["hours"]        # en: NY 13:00/20:00 (kis TR 21:00/04:00), tr: Istanbul 20:00
 MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
 # Kuyruk: siradaki bos yayin saati bundan daha uzaktaysa bu calisma video uretmez.
-# Workflow 3 saatte bir calisir; GitHub cron'u gecikse/atlasa da yaklasik 1 gunluk
-# planli video hazirda bekledigi icin yayin saatleri bos kalmaz.
-QUEUE_AHEAD = timedelta(hours=26)
+# Workflow 3 saatte bir calisir. ~2 gunluk tampon: yapay zeka servisleri (Gemini kota/503)
+# saatlerce cevap vermese bile yayin saatinden once 10+ yeniden deneme firsati olur.
+# (12 Kasim'da 26 saatlik tamponla EN kanalinda bir yayin saati bos kalmisti.)
+QUEUE_AHEAD = timedelta(hours=50)
 
 def next_publish_slot(now, last_slot=None):
     """Simdiden yeterince ileride olan, daha once alinmamis ilk yayin saatini verir."""

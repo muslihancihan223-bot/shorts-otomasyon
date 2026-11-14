@@ -127,7 +127,13 @@
       "engine": "fliki"
     }
   ],
-  "oncelikli": [],
+  "oncelikli": [
+    "Derinkuyu underground city",
+    "Göbekli Tepe",
+    "Roman concrete",
+    "Damascus steel",
+    "Baghdad Battery"
+  ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 12
