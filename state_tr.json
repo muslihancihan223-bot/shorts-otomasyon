@@ -124,9 +124,91 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 8
+    "count": 9
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6af8bce623af5e80ba5571af",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Hiçbir yazı yazmayan en büyük filozof",
+      "title": "Hiçbir Yazı Yazmayan En Büyük Filozof Sokrates",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#felsefe",
+        "#antikyunan"
+      ],
+      "scenes": [
+        {
+          "text": "Antik Atina sokaklarında kendi adına taşınan tek bir satır bile bırakmayan gizemli bir adam dolaşıyordu.",
+          "illustration": "An enigmatic ancient Greek figure walking through dusty stone streets at twilight.",
+          "visual": "ancient stone street"
+        },
+        {
+          "text": "Adı Sokrates'ti.",
+          "illustration": "A close-up of a weathered stone bust of an ancient philosopher.",
+          "visual": "stone bust sculpture"
+        },
+        {
+          "text": "Batı felsefesinin temellerini atan bu adam hayatı boyunca hiç kitap yazmamıştı.",
+          "illustration": "A solitary old man sitting quietly without any scrolls or papers around him.",
+          "visual": "empty ancient scroll"
+        },
+        {
+          "text": "Onun hakkında bildiğimiz her şeyi sadece öğrencileri kaydetmişti.",
+          "illustration": "An ancient Greek student writing philosophy by candlelight on parchment.",
+          "visual": "writing on parchment"
+        },
+        {
+          "text": "Öğrencileri konuşmalarını soru ve cevap tarzında kağıda döküyordu.",
+          "illustration": "Two ancient figures having a deep philosophical discussion in a courtyard.",
+          "visual": "ancient courtyard debate"
+        },
+        {
+          "text": "Fakat bu farklı anlatımlar birbirini tutmuyor ve büyük bir bilmece yaratıyordu.",
+          "illustration": "Confusing maze of glowing ancient Greek architectural pillars.",
+          "visual": "greek temple pillars"
+        },
+        {
+          "text": "Atina halkı arasında hızla kutuplaşmaya yol açtı.",
+          "illustration": "An intense crowd of ancient citizens arguing in a public square.",
+          "visual": "ancient crowd arguing"
+        },
+        {
+          "text": "Gençlerin aklını çelmekle ve tanrılara inanmamakla suçlandı.",
+          "illustration": "A stern ancient Greek courtroom with judges looking down.",
+          "visual": "ancient courtroom trial"
+        },
+        {
+          "text": "Mahkemesi sadece bir gün sürdü ve sonunda ölüm cezasına çarptırıldı.",
+          "illustration": "An hourglass running out of sand on a dark wooden table.",
+          "visual": "hourglass running out"
+        },
+        {
+          "text": "Arkadaşları kaçması için ona yardım etmek istedi ama o reddetti.",
+          "illustration": "A dark prison cell with heavy iron bars lit by a torch.",
+          "visual": "dark prison cell"
+        },
+        {
+          "text": "Son nefesinde kendisine sunulan baldırıkan zehrini içti.",
+          "illustration": "A small ceramic cup holding dark herbal liquid on a stone block.",
+          "visual": "ceramic poison cup"
+        },
+        {
+          "text": "İşte böylece hiçbir yazı yazmayan adam felsefenin hiç sönmeyen ateşi oldu. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A single bright flame burning steadily in the dark ancient ruins.",
+          "visual": "flame in ruins"
+        }
+      ],
+      "source": {
+        "topic": "Socrates",
+        "article": "Socrates",
+        "url": "https://en.wikipedia.org/wiki/Socrates"
+      }
+    },
+    "priority": "Socrates",
+    "created": 1794686906.8664217
+  },
   "oncelikli": [
     "Socrates",
     "Thoth",
