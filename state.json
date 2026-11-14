@@ -136,7 +136,78 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 12
+    "count": 13
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af8257052bf3853e99ccde8",
+    "story": {
+      "source_index": 0,
+      "hook_text": "An entire city hidden underground",
+      "title": "The Massive Underground City Hidden Beneath Turkey",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#turkey"
+      ],
+      "scenes": [
+        {
+          "text": "Beneath the soil of modern Turkey lies a massive world hidden in complete darkness.",
+          "illustration": "A dark subterranean tunnel carved from solid rock with rough textured walls.",
+          "visual": "underground cave tunnel"
+        },
+        {
+          "text": "This subterranean marvel is called Derinkuyu.",
+          "illustration": "A carved stone entrance arch leading deeper into a dark cavern.",
+          "visual": "stone cave entrance"
+        },
+        {
+          "text": "It plunges to a staggering depth of eighty-five metres below the surface.",
+          "illustration": "A vertical stone shaft dropping down into deep underground levels.",
+          "visual": "deep stone well"
+        },
+        {
+          "text": "Multiple secret levels stretch downward to form a gigantic excavated complex.",
+          "illustration": "Several stacked tiers of carved stone rooms visible through an opening.",
+          "visual": "multi level cave"
+        },
+        {
+          "text": "This ancient shelter was entirely carved out of rock in the Cappadocia region.",
+          "illustration": "A vast underground cavern supported by massive natural stone pillars.",
+          "visual": "cappadocia underground city"
+        },
+        {
+          "text": "An astonishing twenty thousand people could live here at the exact same time.",
+          "illustration": "A wide subterranean hall echoing with ancient stonework and shadows.",
+          "visual": "large underground chamber"
+        },
+        {
+          "text": "Even domestic livestock found safe shelter deep within these stony walls.",
+          "illustration": "A dark hollowed-out stone alcove suitable for housing farm animals.",
+          "visual": "stone animal shelter"
+        },
+        {
+          "text": "Massive food stores kept the massive population fed during prolonged sieges.",
+          "illustration": "Large heavy stone jars resting inside a carved subterranean storage room.",
+          "visual": "ancient storage jars"
+        },
+        {
+          "text": "It stands proudly as the largest underground city excavated in Turkey.",
+          "illustration": "A sweeping view of a vast multi-tiered subterranean settlement.",
+          "visual": "vast underground city"
+        },
+        {
+          "text": "Whole communities once thrived entirely beneath the soil of modern Turkey. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An ancient stone corridor disappearing into the dim underground distance.",
+          "visual": "ancient stone hallway"
+        }
+      ],
+      "source": {
+        "topic": "Derinkuyu underground city",
+        "article": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      }
+    },
+    "priority": "Derinkuyu underground city",
+    "created": 1794648058.0400743
+  }
 }
