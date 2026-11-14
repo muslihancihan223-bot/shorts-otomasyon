@@ -1,7 +1,8 @@
 {
   "done": [
     "Odyssey",
-    "Hattusa"
+    "Hattusa",
+    "Anubis"
   ],
   "uploads": [
     {
@@ -17,6 +18,13 @@
       "article": "Hattusa",
       "title": "Hititlerin Taş Başkenti Hattuşa | Uyumadan Önce Dinle",
       "publish_at": "2026-11-14T18:00:00Z"
+    },
+    {
+      "id": "ZI42jtLeQNk",
+      "week": "2026-W47",
+      "article": "Anubis",
+      "title": "Anubis: Mısır'ın Sessiz Çakal Tanrısı ve Ölüler Diyarı | Uyumadan Önce Dinle",
+      "publish_at": "2026-11-21T18:00:00Z"
     }
   ],
   "retired": [
