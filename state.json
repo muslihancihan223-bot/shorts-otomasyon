@@ -20,9 +20,10 @@
     "Frankenstein",
     "Corpse wax",
     "Phaistos Disc",
-    "Derinkuyu underground city"
+    "Derinkuyu underground city",
+    "Göbekli Tepe"
   ],
-  "last_publish_at": "2026-11-15T01:00:00Z",
+  "last_publish_at": "2026-11-15T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -134,10 +135,17 @@
       "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
       "publish_at": "2026-11-15T01:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "D4TpD___X7Q",
+      "topic": "Göbekli Tepe",
+      "article": "Göbekli Tepe",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "publish_at": "2026-11-15T18:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [
-    "Göbekli Tepe",
     "Roman concrete",
     "Damascus steel",
     "Baghdad Battery"
@@ -146,76 +154,5 @@
     "month": "2026-11",
     "count": 14
   },
-  "fliki_pending": {
-    "file_id": "6af865eb993a0ed3e79a5ff3",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Monuments built before metal or pottery",
-      "title": "The Mysterious Stone Pillars of Göbekli Tepe",
-      "hashtags": [
-        "#shorts",
-        "#history",
-        "#archaeology"
-      ],
-      "scenes": [
-        {
-          "text": "Imagine massive stone monoliths rising on a lonely mountaintop long before the invention of pottery.",
-          "illustration": "Massive ancient stone pillars stand on a lonely mountain ridge under a vast sky.",
-          "visual": "ancient stone pillars"
-        },
-        {
-          "text": "This breathtaking site is called Göbekli Tepe.",
-          "illustration": "A wide view of an ancient excavated archaeological site with circular stone enclosures.",
-          "visual": "archaeological site ruins"
-        },
-        {
-          "text": "Builders hauled heavy rocks into vast circular rings across the heights of Upper Mesopotamia.",
-          "illustration": "Workers shaping massive megalithic stones on a rocky hilltop in ancient times.",
-          "visual": "stone age construction"
-        },
-        {
-          "text": "Carved pillars display strange wild animals and mysterious anthropomorphic details.",
-          "illustration": "Close-up of an ancient stone pillar featuring carved reliefs of wild beasts.",
-          "visual": "ancient animal carvings"
-        },
-        {
-          "text": "Some stones even feature sculpted clothing carved into the rock.",
-          "illustration": "Detailed stone relief showing ancient symbolic clothing on a megalith.",
-          "visual": "stone relief sculpture"
-        },
-        {
-          "text": "Ancient domestic structures and stone-cut cisterns fill the twenty-acre tell.",
-          "illustration": "An aerial shot of an ancient tiered mound settlement with stone foundations.",
-          "visual": "ancient hilltop settlement"
-        },
-        {
-          "text": "This monumental complex dates back to the very dawn of permanent human settlements.",
-          "illustration": "A dramatic sunset casting shadows over ancient stone ruins on a high ridge.",
-          "visual": "ancient stone ruins"
-        },
-        {
-          "text": "Prehistorians link this era to the great revolution of early agriculture.",
-          "illustration": "Ancient grassy hills and rocky terrain in the Middle East.",
-          "visual": "mesopotamia landscape hills"
-        },
-        {
-          "text": "Yet experts still fiercely debate whether farming caused people to settle down or vice versa.",
-          "illustration": "An archaeologist brushing dust off an ancient carved stone artifact.",
-          "visual": "archaeologist unearthing artifacts"
-        },
-        {
-          "text": "These giant pillars stood proudly on their mountaintop before pottery was ever baked. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A towering megalithic stone standing tall against the horizon.",
-          "visual": "ancient megalithic pillar"
-        }
-      ],
-      "source": {
-        "topic": "Göbekli Tepe",
-        "article": "Göbekli Tepe",
-        "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
-      }
-    },
-    "priority": "Göbekli Tepe",
-    "created": 1794664641.43832
-  }
+  "fliki_pending": null
 }
