@@ -152,7 +152,88 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 14
+    "count": 15
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6af908fa52bf3853e9c6a03d",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Ancient concrete that heals itself",
+      "title": "Why Ancient Roman Concrete Heals Itself",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#rome"
+      ],
+      "scenes": [
+        {
+          "text": "Two thousand years later, this ancient infrastructure refuses to crumble.",
+          "illustration": "An ancient stone aqueduct stretches across a sunlit green valley.",
+          "visual": "ancient roman aqueduct"
+        },
+        {
+          "text": "It is made of Roman concrete.",
+          "illustration": "A weathered block of ancient grey concrete lies in the grass.",
+          "visual": "weathered roman concrete"
+        },
+        {
+          "text": "Modern buildings develop cracks that threaten their structural safety.",
+          "illustration": "A large crack splits across the surface of a modern concrete wall.",
+          "visual": "cracked modern wall"
+        },
+        {
+          "text": "For centuries, experts thought volcanic ash was the secret ingredient.",
+          "illustration": "Dark volcanic ash rests inside a rough stone bowl.",
+          "visual": "dark volcanic ash"
+        },
+        {
+          "text": "They believed the ash simply stopped cracks from spreading.",
+          "illustration": "A microscopic view shows jagged cracks stopping at dark mineral particles.",
+          "visual": "mineral particles close up"
+        },
+        {
+          "text": "However, recent research revealed a much stranger mechanism at play.",
+          "illustration": "A modern scientist in a bright laboratory examines a grey stone sample.",
+          "visual": "laboratory rock analysis"
+        },
+        {
+          "text": "Builders mixed different types of lime into the wet aggregate.",
+          "illustration": "White chunks of quicklime sit inside a wooden construction bucket.",
+          "visual": "white lime chunks"
+        },
+        {
+          "text": "These materials formed small conglomerate clasts throughout the structure.",
+          "illustration": "A textured piece of ancient aggregate reveals bright white mineral spots.",
+          "visual": "stone aggregate texture"
+        },
+        {
+          "text": "When water enters a crack, it reacts with these lime formations.",
+          "illustration": "Clear droplets of water glisten on a rough grey concrete surface.",
+          "visual": "water drops concrete"
+        },
+        {
+          "text": "The chemical reaction generates new material that repairs the damage.",
+          "illustration": "A thin white mineral crust fills a narrow crack in a stone block.",
+          "visual": "mineral crack repair"
+        },
+        {
+          "text": "This clever chemical trick explains why ancient bridges still stand.",
+          "illustration": "An ancient stone bridge arches gracefully over a rushing blue river.",
+          "visual": "ancient stone bridge"
+        },
+        {
+          "text": "That is how ancient infrastructure refuses to crumble. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An ancient stone reservoir wall stands strong against the passing centuries.",
+          "visual": "ancient stone wall"
+        }
+      ],
+      "source": {
+        "topic": "Roman concrete",
+        "article": "Roman concrete",
+        "url": "https://en.wikipedia.org/wiki/Roman_concrete"
+      }
+    },
+    "priority": "Roman concrete",
+    "created": 1794705961.1211581
+  }
 }
