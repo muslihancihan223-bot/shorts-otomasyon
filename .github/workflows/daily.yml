@@ -107,6 +107,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           FLIKI_FILE_ID: ${{ inputs.fliki_file_id }}
           DRY_RUN: ${{ inputs.dry_run }}
+          NO_FLIKI: "1"
           PYTHONUNBUFFERED: "1"   # is iptal edilse de loglar kaybolmasin
           RUN_BUDGET_MIN: "22"    # 30 dk is sinirindan once temiz bitis
         run: python make_video.py
