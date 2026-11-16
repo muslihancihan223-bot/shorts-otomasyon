@@ -170,7 +170,79 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 16
+    "count": 17
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afae8d758665fb4bbbe9b11",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Ancient Battery Or Magic Spell?",
+      "title": "Was the Baghdad Battery Really Electric?",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#ancienthistory",
+        "#archaeology"
+      ],
+      "scenes": [
+        {
+          "text": "In nineteen thirty-six, workers in Iraq unearthed a jar sealed with bitumen.",
+          "illustration": "Archaeological workers unearth a yellow ceramic pot coated in dark bitumen from dusty desert soil.",
+          "visual": "desert archaeological excavation"
+        },
+        {
+          "text": "Inside rested a hollow copper cylinder surrounding a solid iron rod.",
+          "illustration": "A cutaway view displays an aged copper tube encasing a central iron rod inside an earthen vessel.",
+          "visual": "ancient metal artifact"
+        },
+        {
+          "text": "This controversial relic is known as the Baghdad Battery.",
+          "illustration": "An ancient clay jar with a copper cylinder displayed under a museum spotlight on a dark pedestal.",
+          "visual": "museum artifact display"
+        },
+        {
+          "text": "A museum director claimed the ceramic jar generated an electrical charge.",
+          "illustration": "A laboratory researcher in vintage attire examines an ancient clay pot under an inspection lamp.",
+          "visual": "vintage laboratory experiment"
+        },
+        {
+          "text": "He suggested craftsmen used the vessel to electroplate ancient metal items.",
+          "illustration": "An ancient artisan holds a metal bowl over a clay jar in a workshop.",
+          "visual": "ancient metal craft"
+        },
+        {
+          "text": "Yet archaeologists found no electroplated objects anywhere from this ancient era.",
+          "illustration": "Archaeologists closely examine ancient metal relics and bronze fragments arranged on a wooden table.",
+          "visual": "archaeologist inspecting relics"
+        },
+        {
+          "text": "Scholars universally rejected the idea of an early electrical battery.",
+          "illustration": "Scholars examine detailed archaeological sketches and blueprints of the relic in a library.",
+          "visual": "archival research documents"
+        },
+        {
+          "text": "Instead, matching clay jars in Seleucia held cylinders with papyrus rolls.",
+          "illustration": "Ancient clay jars sitting beside sealed bronze tubes and decaying rolls of papyrus.",
+          "visual": "ancient papyrus scroll"
+        },
+        {
+          "text": "These sealed containers held written magic spells designed for protection or curses.",
+          "illustration": "An ancient scribe writes symbols onto papyrus beside an open ceramic jar.",
+          "visual": "ancient parchment writing"
+        },
+        {
+          "text": "This mysterious clay vessel was built to hold curses, not electricity. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An intact ancient clay jar sealed with dark bitumen standing in a shadowy stone chamber.",
+          "visual": "ancient stone tomb"
+        }
+      ],
+      "source": {
+        "topic": "Baghdad Battery",
+        "article": "Baghdad Battery",
+        "url": "https://en.wikipedia.org/wiki/Baghdad_Battery"
+      }
+    },
+    "priority": "Baghdad Battery",
+    "created": 1794828846.2691324
+  }
 }
