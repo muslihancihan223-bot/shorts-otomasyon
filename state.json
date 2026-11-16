@@ -178,7 +178,78 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 17
+    "count": 18
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afb8584c7abbf1dd8e352f5",
+    "story": {
+      "source_index": 0,
+      "hook_text": "He weighed your soul against a feather",
+      "title": "The Dark Secret of Anubis",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#egypt"
+      ],
+      "scenes": [
+        {
+          "text": "He decided if a dead soul could enter the realm of the dead.",
+          "illustration": "A stone statue of a jackal-headed deity standing in a dark ancient tomb.",
+          "visual": "ancient stone carving"
+        },
+        {
+          "text": "His name was Anubis.",
+          "illustration": "An ancient Egyptian wall painting showing a black canine figure.",
+          "visual": "egyptian wall painting"
+        },
+        {
+          "text": "Ancient Egyptians painted him pitch black for a very specific reason.",
+          "illustration": "A dark obsidian statue of a jackal gleaming under a single ray of light.",
+          "visual": "black stone statue"
+        },
+        {
+          "text": "That dark shade represented the rich soil of the flooding river.",
+          "illustration": "Dark fertile mud along the banks of a winding river under a bright sun.",
+          "visual": "nile river bank"
+        },
+        {
+          "text": "It also symbolized the surprising color of a preserved corpse after treatment.",
+          "illustration": "An ancient linen-wrapped mummy resting inside a decorated stone chamber.",
+          "visual": "ancient mummy wrapping"
+        },
+        {
+          "text": "Black was actually the color of life and regeneration to them.",
+          "illustration": "Green lotus flowers blooming out of rich dark earth near water.",
+          "visual": "lotus flower mud"
+        },
+        {
+          "text": "He started out as the mighty guardian protecting sacred desert graves.",
+          "illustration": "A stone jackal figure standing guard over a hidden desert tomb entrance.",
+          "visual": "desert tomb entrance"
+        },
+        {
+          "text": "He even worked as the chief embalmer preparing bodies for eternity.",
+          "illustration": "Ancient jars and linen bandages arranged neatly on a stone table.",
+          "visual": "ancient egyptian artifacts"
+        },
+        {
+          "text": "Later on, another god took over his throne as lord of the underworld.",
+          "illustration": "A golden royal throne sitting empty inside a shadowy stone hall.",
+          "visual": "golden royal throne"
+        },
+        {
+          "text": "Yet he remained the one who weighed souls against a feather. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An old bronze scale holding a feather and a glowing heart on its pans.",
+          "visual": "antique brass scale"
+        }
+      ],
+      "source": {
+        "topic": "Anubis",
+        "article": "Anubis",
+        "url": "https://en.wikipedia.org/wiki/Anubis"
+      }
+    },
+    "priority": "Anubis",
+    "created": 1794869262.5518835
+  }
 }
