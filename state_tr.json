@@ -40,9 +40,10 @@
     "Telipinu",
     "Nyx",
     "Osiris",
-    "Socrates"
+    "Socrates",
+    "Thoth"
   ],
-  "last_publish_at": "2026-11-16T17:00:00Z",
+  "last_publish_at": "2026-11-17T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -129,87 +130,22 @@
       "url": "https://en.wikipedia.org/wiki/Socrates",
       "publish_at": "2026-11-16T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "tzwe1LTUVKc",
+      "topic": "Thoth",
+      "article": "Thoth",
+      "url": "https://en.wikipedia.org/wiki/Thoth",
+      "publish_at": "2026-11-17T17:00:00Z",
+      "engine": "fliki"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 10
   },
-  "fliki_pending": {
-    "file_id": "6afa0765b418c7256ac6a0ca",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Tapınağı Şeker Fabrikası Olan Tanrı",
-      "title": "Mısır Bilgelik Tanrısı Thoth ve Mabedinin Sonu",
-      "hashtags": [
-        "#mitoloji",
-        "#antikmısır",
-        "#tarih",
-        "#shorts"
-      ],
-      "scenes": [
-        {
-          "text": "Güneş tanrısının gemisinde durup koca evrenin dengesini koruyan gizemli bir varlık vardı.",
-          "illustration": "An ancient Egyptian golden solar barque sailing through a celestial starry river, steered by a divine figure.",
-          "visual": "egyptian solar barque"
-        },
-        {
-          "text": "Kimi zaman bir ibisin, kimi zaman kutsal bir babunun başını taşırdı.",
-          "illustration": "An ancient Egyptian wall relief depicting a deity with the head of an ibis and a sacred baboon beside him.",
-          "visual": "ancient ibis hieroglyph"
-        },
-        {
-          "text": "Adı Thoth.",
-          "illustration": "A majestic depiction of the Egyptian god Thoth standing tall in an ancient temple.",
-          "visual": "egyptian god thoth"
-        },
-        {
-          "text": "Ayın, hiyerogliflerin, bilimin, büyünün ve adaletin efendisiydi.",
-          "illustration": "An ancient papyrus scroll covered in Egyptian hieroglyphs beneath a luminous crescent moon.",
-          "visual": "ancient papyrus hieroglyphs"
-        },
-        {
-          "text": "Eşi Ma'at ile birlikte diğer tanrıların arasındaki kavgaları çözerdi.",
-          "illustration": "The Egyptian goddess Maat with her feather, standing beside Thoth before other deities.",
-          "visual": "egyptian goddess relief"
-        },
-        {
-          "text": "Hermopolis şehrinde onun adına devasa bir baş tapınak yükseliyordu.",
-          "illustration": "A magnificent ancient stone temple with towering sandstone pillars rising under the Egyptian sun.",
-          "visual": "ancient temple pillars"
-        },
-        {
-          "text": "Tapınağın devasa giriş kapısı bin sekiz yüz yirmi altıda hâlâ ayaktaydı.",
-          "illustration": "A massive, weathered ancient Egyptian stone pronaos standing solitary against an open sky.",
-          "visual": "ancient stone ruins"
-        },
-        {
-          "text": "Ama on dokuzuncu yüzyılın ortasında o kutsal taşlar teker teker söküldü.",
-          "illustration": "Workers in nineteenth-century clothing dismantling colossal ancient temple stone blocks under the sun.",
-          "visual": "stone quarrying excavation"
-        },
-        {
-          "text": "Koca mabedi bir şeker fabrikasının temeline dolgu malzemesi yaptılar.",
-          "illustration": "A smoking nineteenth-century industrial sugar factory built directly on ancient carved stone blocks.",
-          "visual": "old factory brickwork"
-        },
-        {
-          "text": "Evrenin dengesini tutan o kudretli tanrı, sonunda bir fabrikaya temel oldu. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A cracked ancient hieroglyphic stone showing an ibis embedded deep within the foundation wall of a factory.",
-          "visual": "ancient stone foundation"
-        }
-      ],
-      "source": {
-        "topic": "Thoth",
-        "article": "Thoth",
-        "url": "https://en.wikipedia.org/wiki/Thoth"
-      }
-    },
-    "priority": "Thoth",
-    "created": 1794771513.6680446
-  },
+  "fliki_pending": null,
   "oncelikli": [
-    "Thoth",
     "Pythagoras",
     "Bastet",
     "Terracotta Army"
