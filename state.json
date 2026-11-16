@@ -22,9 +22,10 @@
     "Phaistos Disc",
     "Derinkuyu underground city",
     "Göbekli Tepe",
-    "Roman concrete"
+    "Roman concrete",
+    "Damascus steel"
   ],
-  "last_publish_at": "2026-11-16T01:00:00Z",
+  "last_publish_at": "2026-11-16T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -152,10 +153,17 @@
       "url": "https://en.wikipedia.org/wiki/Roman_concrete",
       "publish_at": "2026-11-16T01:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "KklTDFhxrxQ",
+      "topic": "Damascus steel",
+      "article": "Damascus steel",
+      "url": "https://en.wikipedia.org/wiki/Damascus_steel",
+      "publish_at": "2026-11-16T18:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [
-    "Damascus steel",
     "Baghdad Battery",
     "Anubis",
     "Diogenes"
@@ -164,82 +172,5 @@
     "month": "2026-11",
     "count": 16
   },
-  "fliki_pending": {
-    "file_id": "6afa027372854943b6978d79",
-    "story": {
-      "source_index": 0,
-      "hook_text": "The True Origin of Damascus Steel",
-      "title": "The Surprising Origin of Damascus Steel",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#history",
-        "#damascussteel"
-      ],
-      "scenes": [
-        {
-          "text": "A legendary sword carries the name of a city that never invented it.",
-          "illustration": "An ancient curved sword resting on an aged wooden table.",
-          "visual": "antique sword blade"
-        },
-        {
-          "text": "This weapon is Damascus steel.",
-          "illustration": "A polished steel blade reflecting candlelight in a dim armory.",
-          "visual": "ancient steel sword"
-        },
-        {
-          "text": "Mottled patterns resembling flowing water rippled across its polished surface.",
-          "illustration": "Macro view of watery rippling patterns across dark polished metal.",
-          "visual": "damascus steel pattern"
-        },
-        {
-          "text": "High-carbon crucible metal formed bands of ladder and rose shapes.",
-          "illustration": "Close inspection of circular rose and ladder motifs in forged metal.",
-          "visual": "folded steel texture"
-        },
-        {
-          "text": "These blades resisted shattering and held a remarkably sharp edge.",
-          "illustration": "A razor-sharp sword edge slicing through thick hanging hemp rope.",
-          "visual": "sharp sword edge"
-        },
-        {
-          "text": "Yet the medieval city of Damascus was likely just early branding.",
-          "illustration": "Ancient stone ramparts and towers of medieval Damascus under bright sun.",
-          "visual": "ancient stone city"
-        },
-        {
-          "text": "The steelmaking techniques actually developed in India and Sri Lanka.",
-          "illustration": "Ancient artisans tending earthen smelting kilns along a tropical riverbank.",
-          "visual": "ancient metal smelting"
-        },
-        {
-          "text": "Merchants imported raw steel ingots into the Near East.",
-          "illustration": "A row of dark heavy metal ingots arranged on coarse fabric.",
-          "visual": "metal ingots pile"
-        },
-        {
-          "text": "Craftsmen forged weapons there using the wootz process.",
-          "illustration": "A metalsmith striking a glowing orange blade on a heavy iron anvil.",
-          "visual": "blacksmith forging blade"
-        },
-        {
-          "text": "Even the Arabic word for steel came from ancient Persian.",
-          "illustration": "An ancient vellum manuscript displaying historic calligraphic writing.",
-          "visual": "ancient arabic manuscript"
-        },
-        {
-          "text": "The blade still carries the name of a city that never invented it. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A patterned steel sabre standing upright before an ancient fortress wall.",
-          "visual": "ancient fortress sword"
-        }
-      ],
-      "source": {
-        "topic": "Damascus steel",
-        "article": "Damascus steel",
-        "url": "https://en.wikipedia.org/wiki/Damascus_steel"
-      }
-    },
-    "priority": "Damascus steel",
-    "created": 1794770005.8486233
-  }
+  "fliki_pending": null
 }
