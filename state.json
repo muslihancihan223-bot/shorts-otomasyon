@@ -193,7 +193,78 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 19
+    "count": 20
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afc9e49fbe59865c09799ab",
+    "story": {
+      "source_index": 4,
+      "hook_text": "An alien visitor zipped past Earth",
+      "title": "The First Interstellar Visitor in Our Solar System",
+      "hashtags": [
+        "#shorts",
+        "#space",
+        "#astronomy"
+      ],
+      "scenes": [
+        {
+          "text": "An alien visitor zipped past our planet unseen.",
+          "illustration": "A dark rocky object hurtling through the deep starry void of space.",
+          "visual": "asteroid in space"
+        },
+        {
+          "text": "Astronomers call this mysterious traveler Oumuamua.",
+          "illustration": "An elongated reddish space rock tumbling against a backdrop of distant stars.",
+          "visual": "interstellar asteroid"
+        },
+        {
+          "text": "It was discovered long after its closest approach to the sun.",
+          "illustration": "A large Hawaiian telescope dome pointing upward into a twilight sky.",
+          "visual": "observatory telescope dome"
+        },
+        {
+          "text": "This strange traveler came from deep interstellar space.",
+          "illustration": "A glowing cosmic path stretching from a distant galaxy toward the solar system.",
+          "visual": "deep space galaxy"
+        },
+        {
+          "text": "Measuring up to a thousand meters long, it looked entirely unique.",
+          "illustration": "A massive slender rock floating silently in the vacuum of the solar system.",
+          "visual": "elongated space rock"
+        },
+        {
+          "text": "It glowed with a deep red color like outer solar system bodies.",
+          "illustration": "A rust-red asteroid reflecting faint sunlight in the dark cosmos.",
+          "visual": "red asteroid space"
+        },
+        {
+          "text": "Yet it lacked any dusty cloud around it.",
+          "illustration": "A clean rocky surface of an asteroid moving without any trailing gas tail.",
+          "visual": "asteroid surface space"
+        },
+        {
+          "text": "Even stranger, it sped up unexpectedly as it moved away.",
+          "illustration": "A fast-moving celestial rock accelerating rapidly into the dark horizon.",
+          "visual": "fast moving comet"
+        },
+        {
+          "text": "Some forces pushed it along besides gravity.",
+          "illustration": "Bright solar radiation rays striking the dark metallic surface of a space rock.",
+          "visual": "solar radiation rays"
+        },
+        {
+          "text": "Our very first interstellar guest vanished back into the dark. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A tiny rocky silhouette fading away into an endless sea of stars.",
+          "visual": "distant starry night"
+        }
+      ],
+      "source": {
+        "topic": "Oumuamua",
+        "article": "1I/ʻOumuamua",
+        "url": "https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua"
+      }
+    },
+    "priority": null,
+    "created": 1794941213.291291
+  }
 }
