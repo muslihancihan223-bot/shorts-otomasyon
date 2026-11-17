@@ -151,9 +151,81 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 11
+    "count": 12
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6afca18e8896584303c77367",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Korkunç savaşçı kediye nasıl dönüştü",
+      "title": "Mısır'ın Korkunç Savaşçısı Nasıl Sevimli Bir Kediye Dönüştü?",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#antiktarih",
+        "#misir"
+      ],
+      "scenes": [
+        {
+          "text": "Mısır çöllerinde devasa bir dişi aslan heybetle yürüyordu.",
+          "illustration": "A massive female lion walking majestically across the ancient Egyptian desert.",
+          "visual": "egyptian desert"
+        },
+        {
+          "text": "O devasa kudretin tek bir sahibi vardı.",
+          "illustration": "A glowing mystical symbol of an ancient Egyptian goddess carved in stone.",
+          "visual": "ancient stone carving"
+        },
+        {
+          "text": "Karşınızda Bastet.",
+          "illustration": "An ancient Egyptian temple interior with mystical lighting and statues.",
+          "visual": "egyptian temple"
+        },
+        {
+          "text": "Tapınaklarda ilk zamanlar kana susamış biraslan gibi anılıyordu.",
+          "illustration": "A fierce stone lioness statue standing inside a dark ancient sanctuary.",
+          "visual": "lion sculpture"
+        },
+        {
+          "text": "Aynı güç, Sekhmet adıyla korku salıyordu.",
+          "illustration": "A powerful warrior goddess figure holding a weapon in the shadows.",
+          "visual": "warrior statue"
+        },
+        {
+          "text": "Zaman akıp gitti ve inançlar yavaşça kabuk değiştirdi.",
+          "illustration": "An ancient stone sundial casting a long shadow in the sand.",
+          "visual": "ancient sundial"
+        },
+        {
+          "text": "İki ayrı tanrıça tek bir bedende birleşti.",
+          "illustration": "Two mystical glowing energy beams merging into a single bright light.",
+          "visual": "mystical light"
+        },
+        {
+          "text": "Korkunç savaşçı yönü Sekhmet olarak kaldı.",
+          "illustration": "A fierce warrior helmet resting on an ancient stone pedestal.",
+          "visual": "ancient helmet"
+        },
+        {
+          "text": "Yumuşak ve merhametli yüzü ise evcil bir kediye büründü.",
+          "illustration": "A graceful domestic cat sitting serenely in a sunlit ancient courtyard.",
+          "visual": "cat courtyard"
+        },
+        {
+          "text": "İşte o aslan, yüzyıllar içinde insanın en tatlı dostuna dönüştü. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "An Egyptian cat statue gleaming softly under the golden sunlight.",
+          "visual": "cat sculpture"
+        }
+      ],
+      "source": {
+        "topic": "Bastet",
+        "article": "Bastet",
+        "url": "https://en.wikipedia.org/wiki/Bastet"
+      }
+    },
+    "priority": "Bastet",
+    "created": 1794942049.2588577
+  },
   "oncelikli": [
     "Bastet",
     "Terracotta Army"
