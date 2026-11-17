@@ -186,7 +186,83 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 18
+    "count": 19
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afc6a2467438332f3669aae",
+    "story": {
+      "source_index": 0,
+      "hook_text": "He lived inside a clay jar",
+      "title": "The Ancient Greek Philosopher Who Lived In A Jar",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#philosophy"
+      ],
+      "scenes": [
+        {
+          "text": "This ancient Greek philosopher chose to live inside a massive ceramic wine jar.",
+          "illustration": "A giant clay storage jar lying sideways on a dusty street in ancient Greece.",
+          "visual": "ancient clay jar"
+        },
+        {
+          "text": "His name was Diogenes of Sinope.",
+          "illustration": "A weathered stone bust of an ancient philosopher with long beard and intense gaze.",
+          "visual": "stone philosopher bust"
+        },
+        {
+          "text": "He traded all his wealth for an existence of total poverty and self-sufficiency.",
+          "illustration": "A ragged man sitting humbly on the bare ground with empty hands.",
+          "visual": "beggar sitting ground"
+        },
+        {
+          "text": "A shocking money scandal in his hometown forced him into permanent exile.",
+          "illustration": "Ancient metal coins scattered on stone pavement near a marketplace.",
+          "visual": "ancient metal coins"
+        },
+        {
+          "text": "That dramatic banishment shattered his respect for normal societal values.",
+          "illustration": "An ancient Greek scroll torn in half against a dark background.",
+          "visual": "torn ancient scroll"
+        },
+        {
+          "text": "He rejected material possessions and called for a complete return to nature.",
+          "illustration": "A lone bearded wanderer walking barefoot through a wild rocky landscape.",
+          "visual": "wandering barefoot nature"
+        },
+        {
+          "text": "In broad daylight he wandered public spaces carrying a lit lantern.",
+          "illustration": "A scruffy man holding a glowing oil lantern under the bright afternoon sun.",
+          "visual": "holding lit lantern"
+        },
+        {
+          "text": "Passersby watched in confusion as he claimed he was looking for a wise man.",
+          "illustration": "Crowds of ancient citizens staring in bewilderment at a strange wanderer.",
+          "visual": "crowd looking confused"
+        },
+        {
+          "text": "Even the powerful conqueror Alexander the Great came face to face with him.",
+          "illustration": "A grand royal crown resting on a velvet pillow next to a simple wooden staff.",
+          "visual": "royal crown staff"
+        },
+        {
+          "text": "He even proclaimed himself to be a citizen of the entire world.",
+          "illustration": "A glowing celestial globe resting on a wooden table in a dim room.",
+          "visual": "glowing globe room"
+        },
+        {
+          "text": "That is why he called a ceramic jar his home. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A large terracotta jar standing alone under a clear blue sky.",
+          "visual": "terracotta jar outdoors"
+        }
+      ],
+      "source": {
+        "topic": "Diogenes",
+        "article": "Diogenes",
+        "url": "https://en.wikipedia.org/wiki/Diogenes"
+      }
+    },
+    "priority": "Diogenes",
+    "created": 1794927362.7447295
+  }
 }
