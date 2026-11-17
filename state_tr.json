@@ -41,9 +41,10 @@
     "Nyx",
     "Osiris",
     "Socrates",
-    "Thoth"
+    "Thoth",
+    "Pythagoras"
   ],
-  "last_publish_at": "2026-11-17T17:00:00Z",
+  "last_publish_at": "2026-11-18T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -138,87 +139,22 @@
       "url": "https://en.wikipedia.org/wiki/Thoth",
       "publish_at": "2026-11-17T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "Giy-QDjnbIo",
+      "topic": "Pythagoras",
+      "article": "Pythagoras",
+      "url": "https://en.wikipedia.org/wiki/Pythagoras",
+      "publish_at": "2026-11-18T17:00:00Z",
+      "engine": "fliki"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 11
   },
-  "fliki_pending": {
-    "file_id": "6afb809ec7abbf1dd8e22a46",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Kendine ilk kez filozof diyen adam",
-      "title": "Kendine İlk Kez Filozof Diyen Gizemli Bilge",
-      "hashtags": [
-        "#shorts",
-        "#tarih",
-        "#felsefe",
-        "#antikçağ"
-      ],
-      "scenes": [
-        {
-          "text": "Antik çağda kimse kendisine bu unvanı yakıştırmaya cesaret edemiyordu.",
-          "illustration": "An ancient Greek scholar standing in deep thought among stone pillars.",
-          "visual": "ancient greek pillars"
-        },
-        {
-          "text": "İşte o adam Samos adasından yola çıkıp güneye ayak bastı.",
-          "illustration": "A solitary traveler walking along a sunlit rocky Mediterranean coastline.",
-          "visual": "mediterranean rocky coast"
-        },
-        {
-          "text": "Adı Pythagoras idi.",
-          "illustration": "A close-up of an ancient stone carving depicting a wise Greek philosopher.",
-          "visual": "ancient stone carving"
-        },
-        {
-          "text": "Güney İtalya'da gizli kapaklı bir okul kurdu.",
-          "illustration": "A mysterious stone courtyard hidden behind towering ancient walls.",
-          "visual": "hidden stone courtyard"
-        },
-        {
-          "text": "Öğrencileri sırlar yeminiyle içeri alınır ve çetin kurallarla yaşardı.",
-          "illustration": "hooded initiates gathering quietly around a low wooden table in the dark.",
-          "visual": "dark cloaked figures"
-        },
-        {
-          "text": "Herkes onun gökyüzünü ve sayıların sırrını çözdüğünü konuşuyordu.",
-          "illustration": "An old parchment map marked with glowing geometric shapes and constellations.",
-          "visual": "ancient geometric manuscript"
-        },
-        {
-          "text": "Sabah ve akşam gökte parlayan o iki parlak yıldızın aslında tek bir gezegen olduğunu ilk o fark etti.",
-          "illustration": "A bright evening star shining intensely above dark mountain peaks.",
-          "visual": "bright evening star"
-        },
-        {
-          "text": "Dünyanın yuvarlak olduğunu ve iklim kuşaklarına bölündüğünü savundu.",
-          "illustration": "A glowing stone sphere resting on a wooden table in a dimly lit room.",
-          "visual": "stone globe map"
-        },
-        {
-          "text": "Bilgeliği seven anlamına gelen kelimeyi ilk defa kendi için kullandı.",
-          "illustration": "An open antique book illuminated by a single warm candle flame.",
-          "visual": "antique book candle"
-        },
-        {
-          "text": "Çünkü o bilgeliğe sahip olduğunu değil, sadece onu sevdiğini söylüyordu. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A wise elderly philosopher looking out toward a vast open horizon.",
-          "visual": "philosopher looking horizon"
-        }
-      ],
-      "source": {
-        "topic": "Pythagoras",
-        "article": "Pythagoras",
-        "url": "https://en.wikipedia.org/wiki/Pythagoras"
-      }
-    },
-    "priority": "Pythagoras",
-    "created": 1794867701.1486537
-  },
+  "fliki_pending": null,
   "oncelikli": [
-    "Pythagoras",
     "Bastet",
     "Terracotta Army"
   ]
