@@ -202,7 +202,84 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 20
+    "count": 21
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afd91df35501f13d52f21d3",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Underwater Lakes Are Real And Deadly",
+      "title": "The Deadly Underwater Lakes of the Deep Ocean",
+      "hashtags": [
+        "#shorts",
+        "#oceanfacts",
+        "#deepsea",
+        "#sciencefacts"
+      ],
+      "scenes": [
+        {
+          "text": "Deep beneath the ocean waves lies an actual underwater lake.",
+          "illustration": "A luminous underwater pool sitting peacefully at the bottom of the ocean floor with distinct rippling shores.",
+          "visual": "deep underwater trench"
+        },
+        {
+          "text": "Oceanographers call this strange phenomenon a brine pool.",
+          "illustration": "A deep sea research submarine illuminating a distinct dark lake resting on the seabed.",
+          "visual": "deep sea submarine"
+        },
+        {
+          "text": "Deep seafloor depressions gather extremely dense, salty water into pools.",
+          "illustration": "A wide crater on the ocean floor filled with murky, ultra-dense brine.",
+          "visual": "ocean floor abyss"
+        },
+        {
+          "text": "This trapped fluid is up to eight times saltier than the ocean.",
+          "illustration": "A swirling boundary where light ocean water meets heavy, concentrated salt brine below.",
+          "visual": "underwater current boundary"
+        },
+        {
+          "text": "Massive subterranean salt deposits dissolve to fill the submerged basin.",
+          "illustration": "Ancient underground salt rock formations slowly crumbling beneath deep oceanic sediment.",
+          "visual": "underground salt cavern"
+        },
+        {
+          "text": "Geothermal tectonic centers also vent heated brine into the deep seabed.",
+          "illustration": "Hot mineral-rich liquid venting upward from a tectonic rift in the oceanic crust.",
+          "visual": "hydrothermal vent ocean"
+        },
+        {
+          "text": "Bizarre extremophile organisms cluster in colonies around the pool's shoreline.",
+          "illustration": "Dense clusters of pale deep-sea creatures lining the edge of an underwater pool.",
+          "visual": "deep sea creatures"
+        },
+        {
+          "text": "These resilient creatures consume bubbling plumes of methane and hydrogen sulfide.",
+          "illustration": "Gas bubbles of methane rising through dark water near pale bacterial mats.",
+          "visual": "underwater gas bubbles"
+        },
+        {
+          "text": "But any marine animal swimming inside suffers swift and fatal toxic shock.",
+          "illustration": "A lone crab stumbling into the murky underwater lake as toxic brine envelopes it.",
+          "visual": "deep sea crab"
+        },
+        {
+          "text": "The dense pool holds no oxygen, making its waters completely uninhabitable.",
+          "illustration": "An ominous, pitch-black underwater pool devoid of any swimming fish or plants.",
+          "visual": "dark ocean abyss"
+        },
+        {
+          "text": "A deadly underwater lake rests hidden beneath the ocean waves. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A wide cinematic view of a glowing underwater lake resting on the silent seafloor.",
+          "visual": "seafloor landscape ocean"
+        }
+      ],
+      "source": {
+        "topic": "Brine pool",
+        "article": "Brine pool",
+        "url": "https://en.wikipedia.org/wiki/Brine_pool"
+      }
+    },
+    "priority": null,
+    "created": 1795003231.7871783
+  }
 }
