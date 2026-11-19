@@ -28,9 +28,10 @@
     "Anubis",
     "Diogenes",
     "Oumuamua",
-    "Brine pool"
+    "Brine pool",
+    "Theremin"
   ],
-  "last_publish_at": "2026-11-19T01:00:00Z",
+  "last_publish_at": "2026-11-19T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -206,6 +207,14 @@
       "url": "https://en.wikipedia.org/wiki/Brine_pool",
       "publish_at": "2026-11-19T01:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "BuHMkNRl8P8",
+      "topic": "Theremin",
+      "article": "Theremin",
+      "url": "https://en.wikipedia.org/wiki/Theremin",
+      "publish_at": "2026-11-19T18:00:00Z",
+      "engine": "fliki"
     }
   ],
   "oncelikli": [],
@@ -213,81 +222,5 @@
     "month": "2026-11",
     "count": 22
   },
-  "fliki_pending": {
-    "file_id": "6afe0c010bf57b761308fae3",
-    "story": {
-      "source_index": 1,
-      "hook_text": "Play music without touching anything",
-      "title": "The Eerie Instrument Played Without Touching",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#music"
-      ],
-      "scenes": [
-        {
-          "text": "An unusual device lets musicians create eerie melodies without ever making physical contact.",
-          "illustration": "A glowing electronic device sitting on a dark wooden table in a dimly lit room.",
-          "visual": "electronic music device"
-        },
-        {
-          "text": "This strange invention is called the theremin.",
-          "illustration": "A vintage patent drawing of a complex electronic apparatus with metallic rods.",
-          "visual": "vintage patent drawing"
-        },
-        {
-          "text": "Its creator was Leon Theremin, who patented the device in nineteen twenty eight.",
-          "illustration": "An old black and white portrait of a thoughtful scientist wearing a suit.",
-          "visual": "historic portrait man"
-        },
-        {
-          "text": "Two metal antennas stick out from the controlling section of the instrument.",
-          "illustration": "Two vertical metal rods mounted on a polished wooden box.",
-          "visual": "metal antennas device"
-        },
-        {
-          "text": "These metallic rods do not function as standard radio antennas.",
-          "illustration": "Close up of a metallic antenna sensor gleaming under soft studio lighting.",
-          "visual": "metal rod sensor"
-        },
-        {
-          "text": "Instead, they act as position sensors reacting to the player's hands.",
-          "illustration": "A person hovering hands near metallic poles without touching them.",
-          "visual": "hands near antenna"
-        },
-        {
-          "text": "Each hand forms one half of an invisible electrical capacitor.",
-          "illustration": "A glowing abstract wave pattern connecting human fingers to a metal rod.",
-          "visual": "electrical capacitor wave"
-        },
-        {
-          "text": "One hand controls the frequency while the other manages the amplitude.",
-          "illustration": "A musician moving hands gracefully through the air near a wooden box.",
-          "visual": "musician moving hands"
-        },
-        {
-          "text": "Electric signals travel from these sensors directly into an amplifier.",
-          "illustration": "Old glowing vacuum tubes inside a vintage electronic sound amplifier.",
-          "visual": "vacuum tube amplifier"
-        },
-        {
-          "text": "A loudspeaker finally turns those signals into haunting phantom sounds.",
-          "illustration": "A classic vintage loudspeaker cone vibrating in a dark recording studio.",
-          "visual": "vintage loudspeaker cone"
-        },
-        {
-          "text": "That is why this ghost-like music happens without ever touching anything. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Fingers floating magically above glowing metal antennas in total darkness.",
-          "visual": "ghostly music floating"
-        }
-      ],
-      "source": {
-        "topic": "Theremin",
-        "article": "Theremin",
-        "url": "https://en.wikipedia.org/wiki/Theremin"
-      }
-    },
-    "priority": null,
-    "created": 1795034840.80987
-  }
+  "fliki_pending": null
 }
