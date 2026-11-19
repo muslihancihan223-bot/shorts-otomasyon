@@ -20,6 +20,7 @@ import re
 import math
 import asyncio
 import subprocess
+import time
 import urllib.request
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -666,22 +667,25 @@ def sleep_playlist(yt):
         resp = req.execute()
         for p in resp.get("items", []):
             if p["snippet"]["title"] == LONG["playlist_title"]:
-                return p["id"]
+                return p["id"], False
         req = yt.playlists().list_next(req, resp)
     body = {"snippet": {"title": LONG["playlist_title"], "description": LONG["playlist_desc"],
                         "defaultLanguage": LONG["lang"]},
             "status": {"privacyStatus": "public"}}
     pid = yt.playlists().insert(part="snippet,status", body=body).execute()["id"]
     log("oynatma listesi olusturuldu:", pid)
-    return pid
+    return pid, True
 
 
 def add_to_sleep_playlist(video_ids):
     """Uzun videolari listeye ekler (zaten olanlari atlar). Hata yayini durdurmaz."""
     try:
         yt = youtube()
-        pid = sleep_playlist(yt)
-        have, req = set(), yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50)
+        pid, new = sleep_playlist(yt)
+        # yeni olusturulan liste API'de birkac saniye "bulunamadi" doner; bos oldugu zaten belli
+        have, req = set(), (None if new else yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50))
+        if new:
+            time.sleep(10)
         while req is not None:
             resp = req.execute()
             have |= {i["contentDetails"]["videoId"] for i in resp.get("items", [])}
