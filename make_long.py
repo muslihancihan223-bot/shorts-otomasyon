@@ -637,7 +637,7 @@ def upload_long(path, thumb, title, desc, tags, slot):
     body = {"snippet": {"title": title[:100], "description": desc[:4900], "tags": tags,
                         "categoryId": "27", "defaultLanguage": LONG["lang"], "defaultAudioLanguage": LONG["lang"]},
             "status": {"privacyStatus": "private", "publishAt": mv.format_slot(slot),
-                       "selfDeclaredMadeForKids": False}}
+                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(path, mimetype="video/mp4", resumable=True,
                                                         chunksize=16 * 1024 * 1024))

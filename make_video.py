@@ -410,7 +410,30 @@ def collect_sources(topics, used):
             break
     return sources
 
-def make_story(sources):
+# Short formatlari sirayla degisir: kanal tek bir sablondan cikmis gibi gorunmesin (YouTube "inauthentic
+# content" / tekrarlayan icerik kurali kanalin butunune bakar). Hepsi ayni dogruluk kurallarina tabidir.
+FORMATS = {
+    "story": ("Classic story: build the whole Short around one surprising angle or tension in the facts, "
+              "told as a short story with a clear turn."),
+    "assumption": ("Expectation vs. reality: open with what a viewer would naturally assume about this subject "
+                   "(framed as an assumption, e.g. 'You would think...'), then reveal what the source actually "
+                   "shows. Never invent a 'myth' and never claim that people widely believe something unless the "
+                   "source says so."),
+    "three": ("Three surprises: give exactly three surprising facts from the source, each sharper than the last, "
+              "with the strongest one at the end. Say 'first', 'second', 'and the strangest' (or natural "
+              "equivalents) so the structure is clear."),
+    "mystery": ("Open question: start from the most puzzling detail in the source, walk through what is known "
+                "step by step, and end on what the evidence suggests (or what remains unknown if the source says so)."),
+}
+FORMAT_ORDER = ["story", "assumption", "three", "mystery"]
+
+
+def pick_format(state):
+    n = len((state or {}).get("uploads", []))
+    return FORMAT_ORDER[n % len(FORMAT_ORDER)]
+
+
+def make_story(sources, fmt="story"):
     blocks = []
     for i, s in enumerate(sources):
         blocks.append("[%d] TRENDING: %s\nARTICLE: %s\nSOURCE TEXT:\n%s"
@@ -428,7 +451,10 @@ def make_story(sources):
         "tension in the facts and build the whole Short around that single idea.\n"
         "- Each scene must move that idea forward and connect to the previous one.\n"
         "- Use your own wording and interpretation. Never copy a phrase from the source.\n"
-        "- Avoid generic openers and formulas; the structure should fit this particular story.\n\n"
+        "- Avoid generic openers and formulas; the structure should fit this particular story.\n"
+        "- Add ONE line of your own perspective near the end: what this story reveals about people, "
+        "ingenuity or history. Frame it clearly as a reflection, not as a new fact, and add no new facts.\n\n"
+        "FORMAT FOR THIS SHORT: " + FORMATS.get(fmt, FORMATS["story"]) + "\n\n"
         "ACCURACY RULES (most important):\n"
         "- State only facts supported by its SOURCE TEXT. Do not add outside facts, "
         "dates, numbers or quotes.\n"
@@ -459,7 +485,9 @@ def make_story(sources):
         '  "hook_text": "short on-screen hook",\n'
         '  "title": "honest curiosity title naming the subject, max 70 characters, no hashtags",\n'
         '  "hashtags": ["#shorts", "#facts", "#relevanttag"],\n'
-        '  "scenes": [{"text": "spoken sentence", "illustration": "image description", "visual": "stock search phrase"}]\n'
+        '  "scenes": [{"text": "spoken sentence", "illustration": "image description", "visual": "stock search phrase"}],\n'
+        '  "comment_question": "one short, open question for viewers in the comments about this story, in '
+        + CFG["language"] + ', that invites an opinion or a guess (not yes/no, no emojis)"\n'
         "}"
     )
     story = _parse_story(ask_ai(prompt), sources)
@@ -483,7 +511,9 @@ def make_story(sources):
         problems = review_story(story)
     if problems:
         raise RuntimeError("senaryo kontrolu gecemedi: %s" % problems)
-    print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"])
+    print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"],
+          "| format:", fmt)
+    story["format"] = fmt
     return add_series_closing(story)
 
 
@@ -562,6 +592,7 @@ def _parse_story(text, sources):
     story["hook_text"] = re.sub(r"\s+", " ", str(story.get("hook_text") or "")).strip()[:60]
     story["source"] = sources[idx]
     story["source_index"] = idx
+    story["comment_question"] = re.sub(r"\s+", " ", str(story.get("comment_question") or "")).strip()[:200]
     return story
 
 # ---------------------------------------------------------------- tts
@@ -1048,6 +1079,9 @@ def upload(video_path, title, description, tags, publish_at):
             "privacyStatus": "private",   # publishAt yalnizca private videoda gecerli
             "publishAt": format_slot(publish_at),
             "selfDeclaredMadeForKids": False,
+            # Fliki gorselleri antik yerleri gercekci gosterebiliyor: YouTube'un "yapay/degistirilmis
+            # icerik" beyani acik (guvenli taraf; aciklamada da yapay zeka notu var)
+            "containsSyntheticMedia": True,
         },
     }
     media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
@@ -1138,13 +1172,53 @@ def publish(story, mp4, engine, state, priority=None):
     # uzun video secimi ve Fliki/ucretsiz karsilastirmasi icin
     state["uploads"] = (state.get("uploads", []) + [{
         "id": video_id, "topic": src["topic"], "article": src["article"],
-        "url": src["url"], "publish_at": format_slot(slot), "engine": engine}])[-60:]
+        "url": src["url"], "publish_at": format_slot(slot), "engine": engine,
+        "format": story.get("format"), "question": story.get("comment_question") or None}])[-60:]
     save_state(state)
     print("[main] tamamlandi.")
+
+def youtube_client():
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    creds = Credentials(None, refresh_token=os.environ["REFRESH_TOKEN"], client_id=os.environ["CLIENT_ID"],
+                        client_secret=os.environ["CLIENT_SECRET"], token_uri="https://oauth2.googleapis.com/token")
+    return build("youtube", "v3", credentials=creds)
+
+
+def post_questions(state):
+    """Yayina girmis (public) Short'lara kanal hesabindan bir soru yorumu birakir (etkilesim icin).
+    Durum tutmaz: videoda kanalin kendi yorumu varsa atlar. Hata yayini asla durdurmaz."""
+    if DRY_RUN or not os.environ.get("REFRESH_TOKEN"):
+        return
+    now = datetime.now(timezone.utc)
+    todo = [u for u in state.get("uploads", []) if u.get("question") and parse_slot(u.get("publish_at"))
+            and now - timedelta(days=3) <= parse_slot(u["publish_at"]) <= now]
+    if not todo:
+        return
+    try:
+        yt = youtube_client()
+        me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        st = {v["id"]: v["status"].get("privacyStatus") for v in yt.videos().list(
+            part="status", id=",".join(u["id"] for u in todo)).execute().get("items", [])}
+        for u in todo:
+            if st.get(u["id"]) != "public":
+                continue
+            threads = yt.commentThreads().list(part="snippet", videoId=u["id"], maxResults=100,
+                                               order="time").execute().get("items", [])
+            if any(th["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me
+                   for th in threads):
+                continue
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"channelId": me, "videoId": u["id"],
+                "topLevelComment": {"snippet": {"textOriginal": u["question"]}}}}).execute()
+            print("[yorum] soru birakildi:", u["id"], "|", u["question"])
+    except Exception as e:
+        print("[yorum] soru yorumu birakilamadi:", str(e)[:300])
+
 
 def main():
     state = load_state()
     mp4 = os.path.join(WORK, "final.mp4")
+    post_questions(state)
 
     # Deneme: var olan bir Fliki dosyasini indirip kontrol et (kredi harcamaz)
     test_id = os.environ.get("FLIKI_FILE_ID", "").strip()
@@ -1208,7 +1282,7 @@ def main():
         stop("kaynagi olan uygun konu bulunamadi")
 
     try:
-        story = make_story(sources)
+        story = make_story(sources, pick_format(state))
     except Exception as e:
         stop("senaryo uretilemedi: %s" % e)
     if not story:
