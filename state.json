@@ -220,90 +220,75 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 23
+    "count": 24
   },
   "fliki_pending": {
-    "file_id": "6afee1a8aba8e23e4953c1b2",
+    "file_id": "6aff43c21e13fc58be2baa55",
     "story": {
-      "source_index": 1,
-      "hook_text": "This ancient glass changes color magically",
-      "title": "The Roman Glass That Changes Color",
+      "source_index": 0,
+      "hook_text": "The Planet That Rains Glass",
+      "title": "Why Does Exoplanet HD 189733 b Rain Molten Glass?",
       "hashtags": [
         "#shorts",
-        "#history",
-        "#rome"
+        "#facts",
+        "#space"
       ],
       "scenes": [
         {
-          "text": "This priceless Roman chalice completely changes its color depending on the light.",
-          "illustration": "A glowing ornate glass cup on a dark stone pedestal.",
-          "visual": "glowing ancient glass"
+          "text": "Why would a peaceful deep blue world rain molten glass?",
+          "illustration": "A deep cobalt blue exoplanet glowing softly against the dark expanse of space.",
+          "visual": "blue exoplanet space"
         },
         {
-          "text": "It is known worldwide as the Lycurgus Cup.",
-          "illustration": "A close up shot of a detailed glass cup with carved figures.",
-          "visual": "carved ancient cup"
+          "text": "Its name is HD 189733 b.",
+          "illustration": "A massive gas giant planet illuminated by a bright, close parent star.",
+          "visual": "gas giant planet"
         },
         {
-          "text": "When lit from behind, the glass glows a striking red.",
-          "illustration": "An ancient glass vessel illuminated brightly from the rear.",
-          "visual": "red glowing glass"
+          "text": "French astronomers discovered the giant planet transiting its host star.",
+          "illustration": "Silhouette of a large round planet crossing across the glowing face of a star.",
+          "visual": "planet transiting star"
         },
         {
-          "text": "When lit from the front, it shifts to an opaque green.",
-          "illustration": "The same glass cup illuminated from the front showing a green hue.",
-          "visual": "green glass artifact"
+          "text": "The massive world races at three hundred forty thousand miles per hour.",
+          "illustration": "A giant celestial sphere streaking at high velocity along an orbital trajectory.",
+          "visual": "planet orbit motion"
         },
         {
-          "text": "Roman artisans achieved this by embedding microscopic metal particles into the material.",
-          "illustration": "Microscopic view of tiny metal specks embedded inside a clear material.",
-          "visual": "microscopic metal particles"
+          "text": "Light observations confirmed that its vast atmosphere shines deep blue.",
+          "illustration": "Spectroscopic light beams reflecting off a vivid sapphire planetary atmosphere.",
+          "visual": "deep blue atmosphere"
         },
         {
-          "text": "The outer surface is painstakingly carved into a delicate decorative cage.",
-          "illustration": "An intricate glass cage cut deeply into the outer surface of a chalice.",
-          "visual": "intricate carved cage"
+          "text": "A thermal map revealed an inferno orbiting in just two days.",
+          "illustration": "A false-color heat map projection showing extreme red and yellow temperatures on a planet.",
+          "visual": "infrared thermal map"
         },
         {
-          "text": "Instead of abstract shapes, the cage depicts a violent mythological struggle.",
-          "illustration": "Carved figures of a mythical king entangled in twisting vines.",
-          "visual": "mythological carvings"
+          "text": "Carbon dioxide fills this furnace where living creatures cannot survive.",
+          "illustration": "Violent swirling vapor clouds of carbon dioxide covering a scorching planetary surface.",
+          "visual": "stormy planet surface"
         },
         {
-          "text": "King Lycurgus is shown being trapped and killed by a transformed follower of Dionysus.",
-          "illustration": "A stone or glass carving of a desperate king wrapped in plant stems.",
-          "visual": "entangled king carving"
+          "text": "Such harsh realms reveal how fragile our own planetary home is.",
+          "illustration": "The serene, fragile curve of Earth floating quietly in dark space.",
+          "visual": "planet earth view"
         },
         {
-          "text": "This is the only complete Roman object ever found made from this dichroic material.",
-          "illustration": "A single unique glass artifact displayed inside a secure museum case.",
-          "visual": "unique museum artifact"
-        },
-        {
-          "text": "It remains the most spectacular surviving piece of glass from that entire era.",
-          "illustration": "An ancient masterwork of glass shining under dramatic gallery spotlights.",
-          "visual": "spectacular ancient glass"
-        },
-        {
-          "text": "Ancient craftsmen often mastered advanced techniques we struggle to fully replicate.",
-          "illustration": "An old artisan workshop filled with ancient tools and glowing glass pieces.",
-          "visual": "ancient craftsmanship workshop"
-        },
-        {
-          "text": "This priceless Roman chalice completely changes its color depending on the light. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "The dichroic glass cup glowing brilliantly against a dark background.",
-          "visual": "dichroic glass cup"
+          "text": "Evidence finally explains why that deep blue world rains molten glass. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Droplets of glowing liquid glass falling horizontally across an azure alien sky.",
+          "visual": "burning rain drops"
         }
       ],
-      "comment_question": "How do you think Roman artisans managed to work with such precise microscopic materials?",
+      "comment_question": "What kind of alien weather sounds the most terrifying to you?",
       "source": {
-        "topic": "Lycurgus Cup",
-        "article": "Lycurgus Cup",
-        "url": "https://en.wikipedia.org/wiki/Lycurgus_Cup"
+        "topic": "HD 189733 b",
+        "article": "HD 189733 b",
+        "url": "https://en.wikipedia.org/wiki/HD_189733_b"
       },
       "format": "mystery"
     },
     "priority": null,
-    "created": 1795089533.1000931
+    "created": 1795114651.3614285
   }
 }
