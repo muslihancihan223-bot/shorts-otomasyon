@@ -125,6 +125,7 @@ def record(game_path, attempt):
     with sync_playwright() as p:
         br = p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
         ctx = br.new_context(viewport={"width": 540, "height": 960}, device_scale_factor=1,
+                             locale="tr-TR" if CHANNEL == "tr" else "en-US",
                              record_video_dir=vid_dir, record_video_size={"width": 540, "height": 960})
         page = ctx.new_page()
         import time
