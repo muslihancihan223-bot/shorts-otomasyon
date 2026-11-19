@@ -1105,6 +1105,9 @@ def stop(reason):
     summary("### Video yuklenmedi\n" + reason)
     sys.exit(1)
 
+class SureHatasi(Exception):
+    """Ucretsiz yontemle uretilen ses/video Shorts sure sinirinin disinda kaldi."""
+
 def build_free(scenes, mp4):
     """Ucretsiz yontem: edge-tts + Pexels/illustrasyon + ffmpeg."""
     mp3 = os.path.join(WORK, "voice.mp3")
@@ -1113,7 +1116,7 @@ def build_free(scenes, mp4):
     print("[main] ses: %s, %.1f sn, %d sahne" % (VOICE, dur, len(scenes)))
     print("[main] stil:", ILLUSTRATION_STYLE[:40])
     if not MIN_SECONDS <= dur <= MAX_SECONDS:
-        stop("video suresi uygun degil: %.1f sn" % dur)
+        raise SureHatasi("video suresi uygun degil: %.1f sn" % dur)
     return words, durations, dur, mp3, ass
 
 def produce_free(story, mp4):
@@ -1245,9 +1248,17 @@ def main():
             return
         print("[fliki] siparis kullanilamadi (%s), ayni senaryo ucretsiz yontemle uretiliyor" % res)
         state["fliki_pending"] = None
-        produce_free(pend["story"], mp4)
-        publish(pend["story"], mp4, "ucretsiz", state, pend.get("priority"))
-        return
+        try:
+            produce_free(pend["story"], mp4)
+        except SureHatasi as e:
+            # Senaryo iki yontemde de sure sinirina sigmadi. Kaydi silmezsek her calisma ayni
+            # senaryoyu tekrar dener ve kanal kilitlenir; kaydi birakip yeni senaryo uretilir.
+            print("[fliki] bekleyen senaryo kullanilamadi (%s), kayit silinip yeni senaryo uretiliyor" % e)
+            summary("### Bekleyen senaryo atlandi\n%s" % e)
+            save_state(state)
+        else:
+            publish(pend["story"], mp4, "ucretsiz", state, pend.get("priority"))
+            return
 
     if not DRY_RUN:
         now = datetime.now(timezone.utc)
@@ -1321,7 +1332,10 @@ def main():
             print("[fliki] HATA, ucretsiz yonteme geciliyor:", e)
             summary("### Fliki kullanilamadi\n%s" % e)
 
-    produce_free(story, mp4)
+    try:
+        produce_free(story, mp4)
+    except SureHatasi as e:
+        stop(str(e))
     publish(story, mp4, "ucretsiz", state, priority)
 
 def queue_needs_video():
