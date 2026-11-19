@@ -43,9 +43,10 @@
     "Socrates",
     "Thoth",
     "Pythagoras",
-    "Bastet"
+    "Bastet",
+    "Terracotta Army"
   ],
-  "last_publish_at": "2026-11-19T17:00:00Z",
+  "last_publish_at": "2026-11-20T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -156,86 +157,20 @@
       "url": "https://en.wikipedia.org/wiki/Bastet",
       "publish_at": "2026-11-19T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "GhrgB40n6fM",
+      "topic": "Terracotta Army",
+      "article": "Terracotta Army",
+      "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+      "publish_at": "2026-11-20T17:00:00Z",
+      "engine": "fliki"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 13
   },
-  "fliki_pending": {
-    "file_id": "6afe12d44247c287836819a8",
-    "story": {
-      "source_index": 0,
-      "hook_text": "İmparatoru korumak için toprağa gömüldüler",
-      "title": "Çin'in Toprağa Gömülü Gizli Ordusu",
-      "hashtags": [
-        "#shorts",
-        "#tarih",
-        "#antikdünya",
-        "#arkeoloji"
-      ],
-      "scenes": [
-        {
-          "text": "Binlerce sessiz savaşçı toprağın altında yüzyıllardır bekliyordu.",
-          "illustration": "A close-up of a detailed terracotta warrior face emerging from dark damp soil.",
-          "visual": "terracotta warrior face"
-        },
-        {
-          "text": "Buna Çin Şi Huang'ın toprak ordusu diyorlar.",
-          "illustration": "A vast underground pit filled with rows of ancient clay statues.",
-          "visual": "ancient clay army"
-        },
-        {
-          "text": "İlk Çin imparatorunun ölümünden sonra yapılmışlardı.",
-          "illustration": "An ancient Chinese imperial tomb mound covered in green grass.",
-          "visual": "chinese imperial tomb"
-        },
-        {
-          "text": "Amacı öbür dünyada imparatoru korumaktı.",
-          "illustration": "A stone emperor statue standing solemnly in a dark chamber.",
-          "visual": "stone emperor statue"
-        },
-        {
-          "text": "Çiftçiler bin dokuz yüz yetmiş dört yılında onları buldu.",
-          "illustration": "A peasant farmer holding a cracked piece of ancient pottery in a dirt field.",
-          "visual": "farmer holding pottery"
-        },
-        {
-          "text": "Her heykelin boyu rütbesine göre değişiyordu.",
-          "illustration": "A tall terracotta general figure standing beside a shorter foot soldier.",
-          "visual": "terracotta general statue"
-        },
-        {
-          "text": "Sadece askerler de değildi çamurdan yapılanlar.",
-          "illustration": "A weathered clay figure of an ancient musician playing an instrument.",
-          "visual": "ancient clay musician"
-        },
-        {
-          "text": "Akrobatlar ve müzisyenler de farklı çukurlarda bulunmuştu.",
-          "illustration": "An old terracotta acrobat sculpture frozen in a dynamic pose.",
-          "visual": "terracotta acrobat statue"
-        },
-        {
-          "text": "Binlerce asker ve at arabaları hala orada duruyor.",
-          "illustration": "A weathered terracotta horse hitched to a clay chariot wheel.",
-          "visual": "terracotta horse chariot"
-        },
-        {
-          "text": "Sessiz ordu yerin altında hâlâ nöbet tutuyor. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A long underground trench filled with rows of silent clay soldiers in the dark.",
-          "visual": "underground trench soldiers"
-        }
-      ],
-      "source": {
-        "topic": "Terracotta Army",
-        "article": "Terracotta Army",
-        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
-      }
-    },
-    "priority": "Terracotta Army",
-    "created": 1795036384.7772207
-  },
-  "oncelikli": [
-    "Terracotta Army"
-  ]
+  "fliki_pending": null,
+  "oncelikli": []
 }
