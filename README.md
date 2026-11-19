@@ -15,3 +15,9 @@ Tam otomatik YouTube Shorts uretim sistemi.
 - `GEMINI_API_KEY` — Claude yanit vermezse yedek
 
 **Manuel test:** Actions sekmesi -> "Gunluk Shorts Uret ve Yukle" -> Run workflow (yuklemeden denemek icin `dry_run` secilir)
+
+## Yörünge oyun Shorts'u (haftalık)
+`make_game_short.py` + `.github/workflows/yorunge.yml`: her cuma bir bot Yörünge'yi oynar, kayıt
+1080x1920 Short'a çevrilir ve her iki kanala cumartesi 15:00'e (kanal saatiyle) zamanlanır.
+Açıklamadaki link `?src=yt-tr` / `?src=yt-en` ile GoatCounter'da ayrı sayılır. Kayıt, oyunun reklam ve
+sayaç kodları kapalı yerel kopyasıyla yapılır (bot trafiği Adsterra'ya gitmez).
