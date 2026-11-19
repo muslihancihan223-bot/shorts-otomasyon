@@ -9,7 +9,7 @@ on:
         type: choice
         options: [en, tr]
       komut:
-        description: "rapor | guncelle | sil | kanal_bilgi | banner"
+        description: "rapor | guncelle | sil | kanal_bilgi | banner | uyku_listesi"
         default: rapor
         type: string
       gun:
@@ -39,4 +39,10 @@ jobs:
           VERI: ${{ inputs.veri }}
           KOMUT: ${{ inputs.komut }}
           GUN: ${{ inputs.gun }}
-        run: python kanal.py "$KOMUT"
+          CHANNEL: ${{ inputs.kanal }}
+        run: |
+          if [ "$KOMUT" = "uyku_listesi" ]; then
+            python make_long.py --playlist
+          else
+            python kanal.py "$KOMUT"
+          fi

@@ -53,6 +53,9 @@ LONG = {
         "story_example": "'Bu gece ... hikâyesini dinliyoruz' (for example 'Odysseia' or 'Gılgamış Destanı')",
         "intro_label": "Giriş", "outro_label": "Kapanış",
         "title_suffix": " | Uyumadan Önce Dinle", "badge": "UYUMADAN ÖNCE DİNLE",
+        "playlist_title": "Uyumadan Önce Dinle | Mitoloji ve Tarih Uyku Hikâyeleri",
+        "playlist_desc": ("Mitoloji, efsane ve antik tarihten sakin anlatımlı uzun hikâyeler. Uyumadan önce "
+                          "açın, arka arkaya dinleyin. Her hafta yeni bölüm."),
     },
     "en": {
         "state": "state_long_en.json", "tz": "America/New_York", "weekday": 6, "hour": 20,  # Pazar 20:00 NY
@@ -70,6 +73,9 @@ LONG = {
         "story_example": "'Tonight we follow the story of ...' (for example 'tea' or 'the Silk Road')",
         "intro_label": "Introduction", "outro_label": "Goodnight",
         "title_suffix": " | Calm History for Sleep", "badge": "HISTORY FOR SLEEP",
+        "playlist_title": "Calm History for Sleep | Odd Origins Bedtime Stories",
+        "playlist_desc": ("Slow, calm retellings of the surprising true stories behind ancient wonders, lost "
+                          "civilizations and everyday things. Press play, close your eyes. New story every week."),
     },
 }[mv.CHANNEL]
 STATE_FILE = os.path.join(ROOT, LONG["state"])
@@ -653,12 +659,61 @@ def upload_long(path, thumb, title, desc, tags, slot):
     return vid
 
 
+def sleep_playlist(yt):
+    """Kanalin uyku hikayeleri listesi: basliga gore bulunur, yoksa herkese acik olarak olusturulur."""
+    req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
+    while req is not None:
+        resp = req.execute()
+        for p in resp.get("items", []):
+            if p["snippet"]["title"] == LONG["playlist_title"]:
+                return p["id"]
+        req = yt.playlists().list_next(req, resp)
+    body = {"snippet": {"title": LONG["playlist_title"], "description": LONG["playlist_desc"],
+                        "defaultLanguage": LONG["lang"]},
+            "status": {"privacyStatus": "public"}}
+    pid = yt.playlists().insert(part="snippet,status", body=body).execute()["id"]
+    log("oynatma listesi olusturuldu:", pid)
+    return pid
+
+
+def add_to_sleep_playlist(video_ids):
+    """Uzun videolari listeye ekler (zaten olanlari atlar). Hata yayini durdurmaz."""
+    try:
+        yt = youtube()
+        pid = sleep_playlist(yt)
+        have, req = set(), yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50)
+        while req is not None:
+            resp = req.execute()
+            have |= {i["contentDetails"]["videoId"] for i in resp.get("items", [])}
+            req = yt.playlistItems().list_next(req, resp)
+        for vid in video_ids:
+            if vid in have:
+                continue
+            # en yeni hikaye listenin basinda: izleyici listeyi acinca son bolumden baslasin
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "position": 0,
+                "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            log("listeye eklendi:", vid)
+        return pid
+    except Exception as e:
+        log("oynatma listesi guncellenemedi:", str(e)[:300])
+        return None
+
+
 # ---------------------------------------------------------------- ana akis
 def main():
     state = load_json(STATE_FILE, {"done": [], "uploads": []})
     now = datetime.now(timezone.utc)
     slot = next_slot(now)
     key = week_key(slot)
+    if "--playlist" in sys.argv:
+        # tek seferlik/elle: state'teki tum uzun videolari (eskiden yeniye) listeye ekle
+        ids = [u["id"] for u in state.get("uploads", []) if u.get("id")]
+        pid = add_to_sleep_playlist(ids)
+        if not pid:
+            sys.exit(1)
+        mv.summary("### Uyku listesi\nhttps://www.youtube.com/playlist?list=%s (%d video)" % (pid, len(ids)))
+        return
     if "--check" in sys.argv:
         need = DRY_RUN or key not in [u.get("week") for u in state.get("uploads", [])]
         log("hafta %s, yayin %s, uretim gerekli: %s" % (key, mv.format_slot(slot), need))
@@ -806,6 +861,7 @@ def main():
     state.setdefault("uploads", []).append({"id": vid, "week": key, "article": src["article"],
                                             "title": full_title, "publish_at": mv.format_slot(slot)})
     save_json(STATE_FILE, state)
+    add_to_sleep_playlist([vid])
 
 
 if __name__ == "__main__":
