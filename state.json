@@ -29,9 +29,10 @@
     "Diogenes",
     "Oumuamua",
     "Brine pool",
-    "Theremin"
+    "Theremin",
+    "HD 189733 b"
   ],
-  "last_publish_at": "2026-11-19T18:00:00Z",
+  "last_publish_at": "2026-11-20T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -215,6 +216,16 @@
       "url": "https://en.wikipedia.org/wiki/Theremin",
       "publish_at": "2026-11-19T18:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "1JW8h4ekod4",
+      "topic": "HD 189733 b",
+      "article": "HD 189733 b",
+      "url": "https://en.wikipedia.org/wiki/HD_189733_b",
+      "publish_at": "2026-11-20T01:00:00Z",
+      "engine": "fliki",
+      "format": "mystery",
+      "question": "What kind of alien weather sounds the most terrifying to you?"
     }
   ],
   "oncelikli": [],
@@ -222,73 +233,5 @@
     "month": "2026-11",
     "count": 24
   },
-  "fliki_pending": {
-    "file_id": "6aff43c21e13fc58be2baa55",
-    "story": {
-      "source_index": 0,
-      "hook_text": "The Planet That Rains Glass",
-      "title": "Why Does Exoplanet HD 189733 b Rain Molten Glass?",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#space"
-      ],
-      "scenes": [
-        {
-          "text": "Why would a peaceful deep blue world rain molten glass?",
-          "illustration": "A deep cobalt blue exoplanet glowing softly against the dark expanse of space.",
-          "visual": "blue exoplanet space"
-        },
-        {
-          "text": "Its name is HD 189733 b.",
-          "illustration": "A massive gas giant planet illuminated by a bright, close parent star.",
-          "visual": "gas giant planet"
-        },
-        {
-          "text": "French astronomers discovered the giant planet transiting its host star.",
-          "illustration": "Silhouette of a large round planet crossing across the glowing face of a star.",
-          "visual": "planet transiting star"
-        },
-        {
-          "text": "The massive world races at three hundred forty thousand miles per hour.",
-          "illustration": "A giant celestial sphere streaking at high velocity along an orbital trajectory.",
-          "visual": "planet orbit motion"
-        },
-        {
-          "text": "Light observations confirmed that its vast atmosphere shines deep blue.",
-          "illustration": "Spectroscopic light beams reflecting off a vivid sapphire planetary atmosphere.",
-          "visual": "deep blue atmosphere"
-        },
-        {
-          "text": "A thermal map revealed an inferno orbiting in just two days.",
-          "illustration": "A false-color heat map projection showing extreme red and yellow temperatures on a planet.",
-          "visual": "infrared thermal map"
-        },
-        {
-          "text": "Carbon dioxide fills this furnace where living creatures cannot survive.",
-          "illustration": "Violent swirling vapor clouds of carbon dioxide covering a scorching planetary surface.",
-          "visual": "stormy planet surface"
-        },
-        {
-          "text": "Such harsh realms reveal how fragile our own planetary home is.",
-          "illustration": "The serene, fragile curve of Earth floating quietly in dark space.",
-          "visual": "planet earth view"
-        },
-        {
-          "text": "Evidence finally explains why that deep blue world rains molten glass. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Droplets of glowing liquid glass falling horizontally across an azure alien sky.",
-          "visual": "burning rain drops"
-        }
-      ],
-      "comment_question": "What kind of alien weather sounds the most terrifying to you?",
-      "source": {
-        "topic": "HD 189733 b",
-        "article": "HD 189733 b",
-        "url": "https://en.wikipedia.org/wiki/HD_189733_b"
-      },
-      "format": "mystery"
-    },
-    "priority": null,
-    "created": 1795114651.3614285
-  }
+  "fliki_pending": null
 }
