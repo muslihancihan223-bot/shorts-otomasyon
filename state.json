@@ -220,7 +220,90 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 22
+    "count": 23
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6afee1a8aba8e23e4953c1b2",
+    "story": {
+      "source_index": 1,
+      "hook_text": "This ancient glass changes color magically",
+      "title": "The Roman Glass That Changes Color",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#rome"
+      ],
+      "scenes": [
+        {
+          "text": "This priceless Roman chalice completely changes its color depending on the light.",
+          "illustration": "A glowing ornate glass cup on a dark stone pedestal.",
+          "visual": "glowing ancient glass"
+        },
+        {
+          "text": "It is known worldwide as the Lycurgus Cup.",
+          "illustration": "A close up shot of a detailed glass cup with carved figures.",
+          "visual": "carved ancient cup"
+        },
+        {
+          "text": "When lit from behind, the glass glows a striking red.",
+          "illustration": "An ancient glass vessel illuminated brightly from the rear.",
+          "visual": "red glowing glass"
+        },
+        {
+          "text": "When lit from the front, it shifts to an opaque green.",
+          "illustration": "The same glass cup illuminated from the front showing a green hue.",
+          "visual": "green glass artifact"
+        },
+        {
+          "text": "Roman artisans achieved this by embedding microscopic metal particles into the material.",
+          "illustration": "Microscopic view of tiny metal specks embedded inside a clear material.",
+          "visual": "microscopic metal particles"
+        },
+        {
+          "text": "The outer surface is painstakingly carved into a delicate decorative cage.",
+          "illustration": "An intricate glass cage cut deeply into the outer surface of a chalice.",
+          "visual": "intricate carved cage"
+        },
+        {
+          "text": "Instead of abstract shapes, the cage depicts a violent mythological struggle.",
+          "illustration": "Carved figures of a mythical king entangled in twisting vines.",
+          "visual": "mythological carvings"
+        },
+        {
+          "text": "King Lycurgus is shown being trapped and killed by a transformed follower of Dionysus.",
+          "illustration": "A stone or glass carving of a desperate king wrapped in plant stems.",
+          "visual": "entangled king carving"
+        },
+        {
+          "text": "This is the only complete Roman object ever found made from this dichroic material.",
+          "illustration": "A single unique glass artifact displayed inside a secure museum case.",
+          "visual": "unique museum artifact"
+        },
+        {
+          "text": "It remains the most spectacular surviving piece of glass from that entire era.",
+          "illustration": "An ancient masterwork of glass shining under dramatic gallery spotlights.",
+          "visual": "spectacular ancient glass"
+        },
+        {
+          "text": "Ancient craftsmen often mastered advanced techniques we struggle to fully replicate.",
+          "illustration": "An old artisan workshop filled with ancient tools and glowing glass pieces.",
+          "visual": "ancient craftsmanship workshop"
+        },
+        {
+          "text": "This priceless Roman chalice completely changes its color depending on the light. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "The dichroic glass cup glowing brilliantly against a dark background.",
+          "visual": "dichroic glass cup"
+        }
+      ],
+      "comment_question": "How do you think Roman artisans managed to work with such precise microscopic materials?",
+      "source": {
+        "topic": "Lycurgus Cup",
+        "article": "Lycurgus Cup",
+        "url": "https://en.wikipedia.org/wiki/Lycurgus_Cup"
+      },
+      "format": "mystery"
+    },
+    "priority": null,
+    "created": 1795089533.1000931
+  }
 }
