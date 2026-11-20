@@ -490,7 +490,7 @@ def make_story(sources, fmt="story"):
         + CFG["language"] + ', that invites an opinion or a guess (not yes/no, no emojis)"\n'
         "}"
     )
-    story = _parse_story(ask_ai(prompt), sources)
+    story = _ask_story(prompt, sources)
     if not story:
         return None
     problems = review_story(story)
@@ -498,13 +498,13 @@ def make_story(sources, fmt="story"):
         if not problems:
             break
         print("[kontrol] senaryo duzeltiliyor (%d):" % (attempt + 1), problems)
-        revised = _parse_story(ask_ai(
+        revised = _ask_story(
             prompt + "\n\nYour previous draft was:\n"
             + json.dumps({"source_index": story["source_index"], "hook_text": story.get("hook_text"),
                           "title": story["title"],
                           "hashtags": story.get("hashtags"), "scenes": story["scenes"]})
             + "\n\nFix these problems and return the full JSON again:\n- "
-            + "\n- ".join(problems)), sources)
+            + "\n- ".join(problems), sources)
         if not revised:
             return None
         story = revised
@@ -573,6 +573,17 @@ def review_story(story):
         if not verdict.get("problems"):
             problems.append("Editor rejected the script. Improve accuracy and the angle.")
     return problems
+
+def _ask_story(prompt, sources, tries=2):
+    """Yapay zekadan senaryo ister; yanit bozuk/yarim JSON ise ayni istegi bir kez daha dener.
+    Denetim kurallari degismez, yalnizca okunamayan yanit yeniden istenir."""
+    for i in range(tries):
+        try:
+            return _parse_story(ask_ai(prompt), sources)
+        except (ValueError, KeyError, TypeError, AssertionError) as e:
+            if i == tries - 1:
+                raise
+            print("[ai] senaryo yaniti okunamadi (%s), yeniden isteniyor" % e)
 
 def _parse_story(text, sources):
     story = parse_json_block(text)
