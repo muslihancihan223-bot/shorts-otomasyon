@@ -253,7 +253,75 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 26
+    "count": 27
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b00abf330666b8f866d3053",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Humans can see with their ears",
+      "title": "How Humans Navigate Using Sound",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#echolocation"
+      ],
+      "scenes": [
+        {
+          "text": "Some people can actually see their surroundings entirely through sound waves.",
+          "illustration": "A close-up of a person standing in a quiet hallway with eyes closed.",
+          "visual": "person standing eyes closed"
+        },
+        {
+          "text": "This amazing ability is known as human echolocation.",
+          "illustration": "A dark abstract room glowing with sound waves bouncing off walls.",
+          "visual": "sound waves glowing room"
+        },
+        {
+          "text": "First, individuals actively create sharp noises like finger snaps or mouth clicks.",
+          "illustration": "A person's hand snapping fingers in a quiet empty street.",
+          "visual": "person snapping fingers"
+        },
+        {
+          "text": "Second, they listen carefully to the echoes bouncing back from nearby objects.",
+          "illustration": "An ear close-up silhouette with faint ripples of sound around it.",
+          "visual": "ear listening closely"
+        },
+        {
+          "text": "The reflected sound waves reveal exact locations, dimensions, and even the solidity of obstacles.",
+          "illustration": "A digital 3D wireframe outline of a brick wall and a tree.",
+          "visual": "wireframe object outline"
+        },
+        {
+          "text": "And the strangest part is what trained individuals can achieve with this skill.",
+          "illustration": "A person riding a skateboard down an empty paved path.",
+          "visual": "person riding skateboard"
+        },
+        {
+          "text": "Experts can safely play basketball, go rollerblading, and hike through wilderness areas.",
+          "illustration": "A basketball hoop standing tall against a bright blue sky.",
+          "visual": "basketball hoop outdoors"
+        },
+        {
+          "text": "This incredible adaptation proves the remarkable flexibility of the human brain.",
+          "illustration": "A glowing outline of a human brain surrounded by soft light.",
+          "visual": "glowing brain outline"
+        },
+        {
+          "text": "It turns out you do not always need eyes to map the world. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A person walking down a peaceful sidewalk with a white cane.",
+          "visual": "person walking sidewalk"
+        }
+      ],
+      "comment_question": "What is the most unusual way you think humans could adapt their senses?",
+      "source": {
+        "topic": "Human echolocation",
+        "article": "Human echolocation",
+        "url": "https://en.wikipedia.org/wiki/Human_echolocation"
+      },
+      "format": "three"
+    },
+    "priority": null,
+    "created": 1795206861.0901592
+  }
 }
