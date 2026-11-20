@@ -242,7 +242,81 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 25
+    "count": 26
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b00955d5b79f8e91d9ce81c",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Rocks that move across deserts",
+      "title": "The Desert Rocks That Move All By Themselves",
+      "hashtags": [
+        "#shorts",
+        "#geology",
+        "#deathvalley"
+      ],
+      "scenes": [
+        {
+          "text": "You would think heavy boulders stay firmly planted in the dry dirt forever.",
+          "illustration": "A heavy stone rests still on a cracked desert floor.",
+          "visual": "desert ground stones"
+        },
+        {
+          "text": "These are the sailing stones of Death Valley.",
+          "illustration": "A vast desert valley stretches out under a bright sky.",
+          "visual": "death valley landscape"
+        },
+        {
+          "text": "Each rock carves a long track behind it across the smooth valley floor.",
+          "illustration": "A long trench is gouged into the dirt behind a large rock.",
+          "visual": "rock track trail"
+        },
+        {
+          "text": "No people or animals push these heavy weights.",
+          "illustration": "An empty desert expanse with no living creatures in sight.",
+          "visual": "empty desert expanse"
+        },
+        {
+          "text": "Instead, a rare winter pond forms over the dry flats.",
+          "illustration": "A thin layer of water covers a flat desert basin.",
+          "visual": "desert water pond"
+        },
+        {
+          "text": "Freezing temperatures turn the water into large sheets of floating ice.",
+          "illustration": "Sheets of thin ice float across a shallow pool of water.",
+          "visual": "floating ice sheets"
+        },
+        {
+          "text": "Strong winds catch the ice and push it forward across the mud.",
+          "illustration": "A gust of wind ripples across a shallow desert pool.",
+          "visual": "wind ripples water"
+        },
+        {
+          "text": "The moving ice drags the heavy stones along with it.",
+          "illustration": "A sheet of ice pushes against a large rock in shallow water.",
+          "visual": "ice pushing rock"
+        },
+        {
+          "text": "Ice sheets drift across the desert and move rocks without hands.",
+          "illustration": "A large stone slides slowly across a wet muddy flat.",
+          "visual": "sliding desert rock"
+        },
+        {
+          "text": "Even heavy boulders stay firmly planted until the ice takes them for a ride. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A heavy stone sits at the end of a long carved track.",
+          "visual": "stone trail track"
+        }
+      ],
+      "comment_question": "What other strange natural mysteries do you think science has yet to explain?",
+      "skip": false,
+      "source": {
+        "topic": "Sailing stones",
+        "article": "Sailing stones",
+        "url": "https://en.wikipedia.org/wiki/Sailing_stones"
+      },
+      "format": "assumption"
+    },
+    "priority": null,
+    "created": 1795200350.045731
+  }
 }
