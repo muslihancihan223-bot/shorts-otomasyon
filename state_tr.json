@@ -180,8 +180,87 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 14
+    "count": 15
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b00b158ec2a58e158651c4b",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Tanrılar ve iblisler bu efsanede buluştu",
+      "title": "Türk Mitolojisinin Gizli Katmanları ve Efsanevi Varlıkları",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#tarih",
+        "#türkmitolojisi"
+      ],
+      "scenes": [
+        {
+          "text": "Asya'nın uçsuz bucaksız bozkırlarında eski inançların rüzgârı eserdi.",
+          "illustration": "An ancient vast steppe under a dramatic moody sky with soft mist",
+          "visual": "vast steppe landscape"
+        },
+        {
+          "text": "Buna Türk mitolojisi adını verirlerdi.",
+          "illustration": "An ancient carved stone monument standing alone in the wild grass",
+          "visual": "ancient stone monument"
+        },
+        {
+          "text": "Bu dünyada Tengricilik ve Şamanizm kök salmıştı.",
+          "illustration": "A primitive wooden totem pole marked with old sacred symbols",
+          "visual": "wooden totem pole"
+        },
+        {
+          "text": "Göçebe savaşçıların hayatı bu kadim ruhlarla iç içe geçiyordu.",
+          "illustration": "Silhouette of a nomadic horseman riding across the open horizon",
+          "visual": "nomadic horseman silhouette"
+        },
+        {
+          "text": "Zamanla bu inançlar başka kültürlerin rüzgârıyla da harmanlandı.",
+          "illustration": "An old manuscript page covered in mysterious faded ancient letters",
+          "visual": "ancient manuscript page"
+        },
+        {
+          "text": "Tatar efsanelerinde garip varlıklar ormanlarda gizlenirdi.",
+          "illustration": "A dark mystical forest with twisted trees and eerie shadows",
+          "visual": "dark mystical forest"
+        },
+        {
+          "text": "Şüräle adındaki iblis ağaçların arasında insanları gözetlerdi.",
+          "illustration": "A shadowy mythical forest creature peeking from behind a trunk",
+          "visual": "forest creature shadow"
+        },
+        {
+          "text": "Bazen Tibet'in budizmi bazen de maniheizm bu topraklara uğrardı.",
+          "illustration": "An ancient stone temple structure weathered by time and rain",
+          "visual": "ancient stone temple"
+        },
+        {
+          "text": "Dervişler diyar diyar gezip eski inançları yeni yollarla buluşturdu.",
+          "illustration": "A lone traveler walking along a dusty desert path at dusk",
+          "visual": "lone traveler path"
+        },
+        {
+          "text": "Hepsi tek bir kazanda kaynayıp bozkırın hafızasında yeniden doğdu.",
+          "illustration": "Glowing sparks rising from a campfire in the deep dark night",
+          "visual": "campfire sparks night"
+        },
+        {
+          "text": "İşte Asya'nın uçsuz bucaksız bozkırlarında eski inançların rüzgârı böyle eserdi. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A wide glowing sunset over a quiet ancient horizon line",
+          "visual": "sunset over horizon"
+        }
+      ],
+      "comment_question": "Sizce bu kadim inançlar günümüz hikâyelerini en çok hangi yönüyle etkiledi",
+      "source": {
+        "topic": "Salur Kazan's Seven-Headed Dragon",
+        "article": "Turkic mythology",
+        "url": "https://en.wikipedia.org/wiki/Turkic_mythology"
+      },
+      "format": "story"
+    },
+    "priority": null,
+    "created": 1795208240.017989
+  },
   "oncelikli": []
 }
