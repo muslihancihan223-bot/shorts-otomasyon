@@ -44,9 +44,10 @@
     "Thoth",
     "Pythagoras",
     "Bastet",
-    "Terracotta Army"
+    "Terracotta Army",
+    "Pazuzu"
   ],
-  "last_publish_at": "2026-11-20T17:00:00Z",
+  "last_publish_at": "2026-11-21T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -165,82 +166,22 @@
       "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
       "publish_at": "2026-11-20T17:00:00Z",
       "engine": "fliki"
+    },
+    {
+      "id": "k3ZIskW2z_Y",
+      "topic": "Pazuzu",
+      "article": "Pazuzu",
+      "url": "https://en.wikipedia.org/wiki/Pazuzu",
+      "publish_at": "2026-11-21T17:00:00Z",
+      "engine": "fliki",
+      "format": "mystery",
+      "question": "Sizce korkunç görünen bir varlık koruyucu olabilir mi"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 14
   },
-  "fliki_pending": {
-    "file_id": "6aff6127f72c02ee213ae0e6",
-    "story": {
-      "source_index": 1,
-      "hook_text": "Korkunç yüzlü iblis neden evi korurdu?",
-      "title": "Babil ve Asur'un Korkunç İblisi: Pazuzu",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#antikçağ",
-        "#tarih",
-        "#ezoterik"
-      ],
-      "scenes": [
-        {
-          "text": "Mezopotamya karanlığında insanları dehşete düşüren tuhaf bir varlık yaşardı.",
-          "illustration": "A dark ancient Mesopotamian alley under a starry sky with looming shadows.",
-          "visual": "ancient mesopotamia dark"
-        },
-        {
-          "text": "Onun adı Pazuzu idi.",
-          "illustration": "An ancient stone carving of a terrifying demon face with bulging eyes.",
-          "visual": "stone demon carving"
-        },
-        {
-          "text": "Köpek suratlı yüzü, pullu gövdesi ve devasa kanatları vardı.",
-          "illustration": "A mythical creature with canine features, scales, and large wings standing in ruins.",
-          "visual": "canine demon wings"
-        },
-        {
-          "text": "Göğün yıkıcı rüzgarlarını o getirirdi.",
-          "illustration": "Dark swirling dust storms sweeping across ancient desert ruins.",
-          "visual": "desert dust storm"
-        },
-        {
-          "text": "Ancak insanlar ondan nefret etmek yerine evlerinin başköşesine koyardı.",
-          "illustration": "A small demonic clay amulet resting safely inside an ancient mudbrick home.",
-          "visual": "clay amulet artifact"
-        },
-        {
-          "text": "Çünkü o, diğer kötü ruhları evden kovabilen tek güçtü.",
-          "illustration": "A glowing protective talisman warding off shadowy evil spirits in a dark room.",
-          "visual": "protective talisman glowing"
-        },
-        {
-          "text": "Özellikle hamile kadınları ve yeni doğan bebekleri ölümcül tehlikelerden korurdu.",
-          "illustration": "An ancient clay figurine protecting a sleeping infant on a straw mat.",
-          "visual": "ancient baby protection"
-        },
-        {
-          "text": "Korkunç görünen bir varlık bazen en sadık koruyucu olabilirdi.",
-          "illustration": "A massive stone guardian statue standing resolutely against a stormy horizon.",
-          "visual": "stone guardian statue"
-        },
-        {
-          "text": "İşte bu yüzden Mezopotamya'da dehşet bazen evin tek güvenliğiydi. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "An ancient Mesopotamian doorway lit by a flickering oil lamp at dusk.",
-          "visual": "ancient doorway lamp"
-        }
-      ],
-      "comment_question": "Sizce korkunç görünen bir varlık koruyucu olabilir mi",
-      "source": {
-        "topic": "Pazuzu",
-        "article": "Pazuzu",
-        "url": "https://en.wikipedia.org/wiki/Pazuzu"
-      },
-      "format": "mystery"
-    },
-    "priority": null,
-    "created": 1795122174.1081276
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
