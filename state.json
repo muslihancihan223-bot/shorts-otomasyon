@@ -231,7 +231,81 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 24
+    "count": 25
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6affaf4090ab3e5f7b6d4143",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Drums That Spoke Real Words",
+      "title": "The West African Talking Drum That Sent Spoken Words",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#music"
+      ],
+      "scenes": [
+        {
+          "text": "Across West African forests, distant drumbeats were once understood as spoken sentences.",
+          "illustration": "Lush West African forest canopy at sunrise with soundwaves rippling through morning mist.",
+          "visual": "tropical forest canopy sunrise"
+        },
+        {
+          "text": "This instrument was the talking drum.",
+          "illustration": "An ornate West African hourglass drum resting on red earth in golden light.",
+          "visual": "african talking drum wood"
+        },
+        {
+          "text": "A drummer grips the hourglass-shaped frame tightly under one arm.",
+          "illustration": "A traditional musician holding an hourglass drum securely against his upper arm.",
+          "visual": "drummer playing african drum"
+        },
+        {
+          "text": "Flexible leather cords connect the two drumheads across the middle.",
+          "illustration": "Close up view of taut leather tension cords binding two circular rawhide drum skins.",
+          "visual": "leather cords drumhead close"
+        },
+        {
+          "text": "Squeezing these cords between arm and body alters the pitch instantly.",
+          "illustration": "A drummer pressing his forearm against the tension strings to shift the acoustic resonance.",
+          "visual": "musician hands playing drum"
+        },
+        {
+          "text": "Vibrating drumheads mimic human humming to shape complete spoken phrases.",
+          "illustration": "A curved wooden mallet striking the taut rawhide surface creating subtle vibrations.",
+          "visual": "drum surface vibrating strike"
+        },
+        {
+          "text": "In the eighteenth century, players broadcast ceremony news across five miles.",
+          "illustration": "An eighteenth-century village square where a musician plays beside traditional clay dwellings.",
+          "visual": "ancient african village huts"
+        },
+        {
+          "text": "Relaying drummers on Asante lands carried the messages across twenty miles.",
+          "illustration": "A vista of rolling green hills where distant musicians relay acoustic sound signals.",
+          "visual": "african landscape rolling hills"
+        },
+        {
+          "text": "This tradition shows how human ingenuity turned simple rhythm into profound communication.",
+          "illustration": "A historic West African wooden drum displayed reverently inside a beam of sunlight.",
+          "visual": "carved wooden artifact museum"
+        },
+        {
+          "text": "Across wide valleys, remote listeners heard those beats like living spoken sentences. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Villagers standing beneath an ancient baobab tree listening attentively toward the horizon.",
+          "visual": "baobab tree landscape evening"
+        }
+      ],
+      "comment_question": "Which modern communication technology do you think this acoustic relay network resembles most?",
+      "source": {
+        "topic": "Talking drum",
+        "article": "Talking drum",
+        "url": "https://en.wikipedia.org/wiki/Talking_drum"
+      },
+      "format": "story"
+    },
+    "priority": null,
+    "created": 1795142165.20718
+  }
 }
