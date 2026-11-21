@@ -10,17 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
       - run: |
-          curl -sS -i https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H 'Content-Type: application/json' -H 'Accept: application/vnd.github+json' -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"hi"}],"max_tokens":20}' | head -c 1500; echo
+          B='{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"hi"}],"max_tokens":20}'
+          for u in https://models.github.ai/inference/chat/completions https://models.inference.ai.azure.com/chat/completions; do
+            echo "=== $u"; curl -sS -i "$u" -H "Authorization: Bearer $GITHUB_TOKEN" -H 'Content-Type: application/json' -H 'Accept: application/vnd.github+json' -H 'X-GitHub-Api-Version: 2026-03-10' -d "$B" | head -c 800; echo
+          done
+          echo "=== catalog"; curl -sS -i https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" | head -c 600; echo
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: |
-          python - <<'P'
-          import make_video as mv
-          print(mv.ask_ai('Türkçe tek cümle: Tepegöz kimdir? Sadece cevap.', 200)[:300])
-          print(mv.ask_github('Return ONLY JSON: {"ok": true}', 50))
-          P
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          CHANNEL: tr
