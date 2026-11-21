@@ -328,8 +328,41 @@ def ask_groq(prompt, max_tokens=6000):
             continue
     raise RuntimeError("Groq modelleri yanit vermedi")
 
+GH_MODELS = ["openai/gpt-4.1", "openai/gpt-4o-mini"]
+GH_OFF = False
+
+def ask_github(prompt, max_tokens=4000):
+    """GitHub Models: Actions'taki GITHUB_TOKEN ile ucretsiz (gunluk kotali), ek anahtar gerekmez."""
+    global GH_OFF
+    key = (os.environ.get("GITHUB_TOKEN") or "").strip()
+    if GH_OFF or not key or not isinstance(prompt, str):
+        raise RuntimeError("GitHub Models kullanilamiyor")
+    for model in GH_MODELS:
+        def call():
+            data = _post_json(
+                "https://models.github.ai/inference/chat/completions",
+                {"Authorization": "Bearer " + key},
+                {"model": model, "max_tokens": min(max_tokens, 4000), "temperature": 0.7,
+                 "messages": [{"role": "user", "content": prompt}]})
+            text = data["choices"][0]["message"].get("content") or ""
+            if not text.strip():
+                raise RuntimeError("bos yanit")
+            return text
+        try:
+            text = _with_retry("github " + model, call, quick429=(model != GH_MODELS[-1]))
+            print("[ai] model calisti:", model)
+            return text
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                GH_OFF = True
+                print("[ai] GitHub Models izni yok, devre disi")
+                break
+        except Exception:
+            continue
+    raise RuntimeError("GitHub Models yanit vermedi")
+
 def ask_ai(prompt, max_tokens=5000, prefer=None):
-    """Sira: Claude (bakiye varsa) -> Groq gpt-oss -> Gemini. prefer="gemini" ile denetim gibi
+    """Sira: Claude (bakiye varsa) -> GitHub Models (gpt-4.1) -> Groq gpt-oss -> Gemini. prefer="gemini" ile denetim gibi
     ikinci goz isteyen adimlarda once Gemini denenir; boylece yazan ve denetleyen farkli modeller olur."""
     errors = []
     if os.environ.get("ANTHROPIC_API_KEY") and not CLAUDE_OFF:
@@ -337,9 +370,11 @@ def ask_ai(prompt, max_tokens=5000, prefer=None):
             return ask_claude(prompt, max_tokens)
         except Exception as e:
             errors.append(str(e))
-    order = [("groq", ask_groq, max_tokens), ("gemini", ask_gemini, max(max_tokens, 8192))]
+    order = [("github", ask_github, max_tokens), ("groq", ask_groq, max_tokens),
+             ("gemini", ask_gemini, max(max_tokens, 8192))]
     if prefer == "gemini":
-        order.reverse()
+        # denetim: yazan ile denetleyen farkli model olsun
+        order = [order[2], order[0], order[1]]
     for name, fn, mt in order:
         try:
             return fn(prompt, mt)

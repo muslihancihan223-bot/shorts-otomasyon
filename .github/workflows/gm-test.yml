@@ -1,0 +1,22 @@
+name: GitHub Models test
+on:
+  push:
+    branches: [fix/github-models]
+permissions:
+  contents: read
+  models: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'P'
+          import make_video as mv
+          print(mv.ask_ai('Türkçe tek cümle: Tepegöz kimdir? Sadece cevap.', 200)[:300])
+          print(mv.ask_github('Return ONLY JSON: {"ok": true}', 50))
+          P
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CHANNEL: tr

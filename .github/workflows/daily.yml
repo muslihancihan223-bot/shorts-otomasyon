@@ -28,6 +28,7 @@ concurrency:
 
 permissions:
   contents: write   # state.json'u repoya geri yazabilmek icin
+  models: read     # GitHub Models (ucretsiz yapay zeka)
 
 jobs:
   build-and-upload:
@@ -107,6 +108,7 @@ jobs:
           REFRESH_TOKEN: ${{ matrix.channel == 'tr' && secrets.REFRESH_TOKEN || secrets.REFRESH_TOKEN_EN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FLIKI_API_KEY: ${{ secrets.FLIKI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
