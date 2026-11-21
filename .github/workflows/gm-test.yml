@@ -12,6 +12,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          curl -sS -i https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H 'Content-Type: application/json' -H 'Accept: application/vnd.github+json' -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"hi"}],"max_tokens":20}' | head -c 1500; echo
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
           python - <<'P'
           import make_video as mv
           print(mv.ask_ai('Türkçe tek cümle: Tepegöz kimdir? Sadece cevap.', 200)[:300])
