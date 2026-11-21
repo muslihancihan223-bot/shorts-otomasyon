@@ -390,6 +390,24 @@ def propose_topics(used):
     random.shuffle(topics)
     return topics
 
+_STOP = {"the", "and", "of", "in", "on", "a", "an", "s", "de", "la", "le", "von", "van", "der"}
+
+def _norm_words(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s.lower().replace("ı", "i"))
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return {w for w in re.findall(r"[a-z0-9]+", s) if len(w) >= 3 and w not in _STOP}
+
+def _title_matches(topic, article, text=""):
+    """Bulunan Wikipedia maddesi konuyla eslesmeli: baslik en az bir anlamli kelimeyi paylasir
+    ya da konunun butun anlamli kelimeleri maddenin girisinde gecer (or. corpse wax -> Adipocere)."""
+    a = _norm_words(article)
+    tw = _norm_words(topic)
+    if any(w in a or any(x.startswith(w[:5]) for x in a) for w in tw):
+        return True
+    body = _norm_words(text)
+    return bool(tw) and all(w in body for w in tw)
+
 def collect_sources(topics, used):
     sources = []
     for topic in topics[:15]:
@@ -404,6 +422,11 @@ def collect_sources(topics, used):
         except Exception as e:
             print("[kaynak] hata:", topic, e)
             continue
+        if src and not _title_matches(topic, src["article"], src.get("text", "")):
+            # yapay zeka var olmayan bir baslik uydurmus olabilir; arama genel bir maddeye
+            # (or. "Turkic mythology") duserse video genel ve sikici olur, bu konuyu atla
+            print("[kaynak] madde konuyla eslesmedi, atlandi:", topic, "->", src["article"])
+            src = None
         if src:
             sources.append(src)
         if len(sources) >= 6:
