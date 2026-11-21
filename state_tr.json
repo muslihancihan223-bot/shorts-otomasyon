@@ -191,8 +191,82 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 15
+    "count": 16
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b01f4445034addd110d0c0f",
+    "story": {
+      "source_index": 3,
+      "hook_text": "Yeraltı Dünyasının Kapısı Masal Değildi",
+      "title": "Hierapolis Ploutonion: Hades'in Gerçek Yeraltı Kapısı",
+      "hashtags": [
+        "#hierapolis",
+        "#mitoloji",
+        "#tarih",
+        "#shorts"
+      ],
+      "scenes": [
+        {
+          "text": "Yeraltı dünyasına açılan taş kapının sadece bir masal olduğunu sanabilirsiniz.",
+          "illustration": "An ancient weathered stone portal framed by dark rocky terrain under a dramatic sky.",
+          "visual": "ancient stone gate"
+        },
+        {
+          "text": "Adı Ploutonion.",
+          "illustration": "Carved Greek letters on ancient marble ruins bathed in soft morning light.",
+          "visual": "ancient greek inscription"
+        },
+        {
+          "text": "Denizli Hierapolis kentinde, Pamukkale'nin hemen yanında yükseliyordu.",
+          "illustration": "The ancient stone ruins of Hierapolis overlooking the bright white travertine terraces of Pamukkale.",
+          "visual": "pamukkale hierapolis ruins"
+        },
+        {
+          "text": "İtalyan arkeologlar bu gizemli kutsal alanı kazılarla gün yüzüne çıkardı.",
+          "illustration": "Archaeologists carefully dusting off ancient stone blocks during an excavation at an antique sanctuary.",
+          "visual": "archaeological excavation site"
+        },
+        {
+          "text": "Bir jeolog, tapınağın doğrudan sismik bir fay hattı üstüne kurulduğunu buldu.",
+          "illustration": "A dramatic geological fault line cutting through rocky terrain beneath ancient temple foundations.",
+          "visual": "earthquake fault line"
+        },
+        {
+          "text": "Antik halk, yerdeki bu kırığı Hades’in kapısı olarak görüyordu.",
+          "illustration": "Ancient worshippers standing at a distance looking towards a shadowy fissure emitting mist in the ground.",
+          "visual": "misty rocky cavern"
+        },
+        {
+          "text": "Eşiğinde tanrı Hades ile köpeği Kerberos’un mermer heykeli bekliyordu.",
+          "illustration": "A classical marble statue of the god Hades seated beside the three-headed dog Cerberus.",
+          "visual": "ancient marble statue"
+        },
+        {
+          "text": "Uzmanlar bu mermer heykelin bir kopyasını tapınaktaki yerine geri koydu.",
+          "illustration": "Workers carefully placing a restored marble replica statue back onto an ancient stone pedestal.",
+          "visual": "statue restoration museum"
+        },
+        {
+          "text": "Belli ki insanlar, doğanın sarsıcı gücünü taştan mabetlerle anlamlandırmak istedi.",
+          "illustration": "Silhouettes of ancient people gazing upon monumental stone pillars built along a rocky ridge at twilight.",
+          "visual": "ancient temple ruins sunset"
+        },
+        {
+          "text": "Bu yüzden yeraltı kapısı bir masal değil, yerin gerçek bir çatlağıydı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A stone temple doorway standing directly above a deep cleft in the cracked dry earth.",
+          "visual": "cracked ground stone ruins"
+        }
+      ],
+      "comment_question": "Sizce antik insanlar yer altındaki bu fay kırığına neden ölüm kapısı dedi?",
+      "source": {
+        "topic": "Ploutonion at Hierapolis",
+        "article": "Ploutonion at Hierapolis",
+        "url": "https://en.wikipedia.org/wiki/Ploutonion_at_Hierapolis"
+      },
+      "format": "assumption"
+    },
+    "priority": null,
+    "created": 1795290905.4343014
+  },
   "oncelikli": []
 }
