@@ -275,7 +275,82 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 28
+    "count": 29
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b01ee4d7420656f532a5723",
+    "story": {
+      "source_index": 1,
+      "hook_text": "Carved From One Giant Rock",
+      "title": "How India's Kailasa Temple Was Carved From One Rock",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#architecture",
+        "#ancientindia"
+      ],
+      "scenes": [
+        {
+          "text": "Builders never stacked a single stone block to erect this colossal sanctuary.",
+          "illustration": "A massive ancient temple carved into dark rock under bright sunlight.",
+          "visual": "ancient rock temple"
+        },
+        {
+          "text": "Instead, ancient craftsmen carved directly into a massive cliff face.",
+          "illustration": "Ancient stonecutters holding iron chisels against a sheer dark cliff face.",
+          "visual": "cliff excavation workers"
+        },
+        {
+          "text": "This is the Kailasa temple.",
+          "illustration": "A wide panoramic view of the majestic Kailasa rock temple.",
+          "visual": "ellora caves temple"
+        },
+        {
+          "text": "Eighth-century king Krishna the First ordered this monumental excavation in India.",
+          "illustration": "An ancient Indian king in royal robes reviewing construction plans outdoors.",
+          "visual": "ancient royal court"
+        },
+        {
+          "text": "Workers hollowed out a sloping basalt cliff at the Ellora Caves.",
+          "illustration": "A sloping basalt rock cliff stretching across a dramatic arid landscape.",
+          "visual": "basalt rock cliff"
+        },
+        {
+          "text": "Archaeologists believe the entire sanctuary was sculpted from a single rock.",
+          "illustration": "Archaeologists examining the monolithic carved basalt structure from below.",
+          "visual": "archaeological excavation site"
+        },
+        {
+          "text": "The top over the sanctuary rises thirty-two meters above the courtyard.",
+          "illustration": "A high-angle view looking down into the thirty-meter deep stone temple courtyard.",
+          "visual": "stone temple courtyard"
+        },
+        {
+          "text": "Carvers decorated the stone surfaces with intricate Chalukya and Pallava reliefs.",
+          "illustration": "Intricate historical stone relief carvings covering an ancient temple wall.",
+          "visual": "ancient stone relief"
+        },
+        {
+          "text": "To me, this rock sanctuary proves ancient humans could master raw stone.",
+          "illustration": "A solitary traveler gazing in awe at the monumental rock-cut temple sanctuary.",
+          "visual": "traveler ancient ruins"
+        },
+        {
+          "text": "The entire sanctuary still stands as one continuous, unstacked rock. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "The entire monolithic stone temple complex standing seamlessly within the cliff.",
+          "visual": "monolithic stone sanctuary"
+        }
+      ],
+      "comment_question": "What would be the hardest part of carving a temple from top to bottom?",
+      "source": {
+        "topic": "Kailasa Temple, Ellora",
+        "article": "Kailasa Temple, Ellora",
+        "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+      },
+      "format": "story"
+    },
+    "priority": null,
+    "created": 1795289377.3554912
+  }
 }
