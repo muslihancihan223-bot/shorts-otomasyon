@@ -264,7 +264,81 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 27
+    "count": 28
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b017da545ffba3b690532ea",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Extinct bug found on giant rock",
+      "title": "The Lonely Island Saving an Extinct Insect",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#nature"
+      ],
+      "scenes": [
+        {
+          "text": "Imagine a jagged volcanic spire rising straight out of violent open ocean waters.",
+          "illustration": "A massive steep volcanic rock formation jutting out of turbulent grey ocean waves under a cloudy sky.",
+          "visual": "ocean rock tower"
+        },
+        {
+          "text": "This towering stone monument is called Ball's Pyramid.",
+          "illustration": "A wide shot of the colossal basalt sea stack standing isolated in the middle of vast blue water.",
+          "visual": "volcanic sea stack"
+        },
+        {
+          "text": "At nearly eighteen hundred feet tall, it stands as the tallest volcanic stack on Earth.",
+          "illustration": "An impressive view looking straight up a sheer, weathered basalt cliff face surrounded by deep water.",
+          "visual": "steep rock cliff"
+        },
+        {
+          "text": "Surrounded by treacherous seas, reaching its rocky base is an extreme challenge.",
+          "illustration": "Rough white-capped ocean waves crashing violently against the sheer dark stone walls of a remote islet.",
+          "visual": "rough ocean waves"
+        },
+        {
+          "text": "Yet this impossible fortress hides a stunning biological secret.",
+          "illustration": "A close-up shot of dark volcanic basalt crevices on a remote cliffside bathed in dramatic sunlight.",
+          "visual": "dark rock crevice"
+        },
+        {
+          "text": "For decades, a massive creature was officially considered entirely extinct.",
+          "illustration": "An empty, dusty patch of rough terrain under dim light, evoking a sense of utter absence.",
+          "visual": "empty rocky ground"
+        },
+        {
+          "text": "Then scientists discovered the last wild population of the giant Lord Howe stick insect living right here.",
+          "illustration": "A very large, unusual stick insect resting among sparse green plants on a dark rock surface.",
+          "visual": "giant stick insect"
+        },
+        {
+          "text": "Every single survivor of the species clings to this single lonely rock.",
+          "illustration": "A close-up of a large insect clinging tightly to a weathered rock face in the wild.",
+          "visual": "insect on rock"
+        },
+        {
+          "text": "It reminds us how tenacity can quietly outlast the final verdict of extinction.",
+          "illustration": "A dramatic low-angle shot of a towering volcanic spire pointing toward an open, bright sky.",
+          "visual": "towering stone spire"
+        },
+        {
+          "text": "That is how a forgotten jagged spire became the last sanctuary for the vanished giant. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An isolated volcanic rock outcrop standing proudly in the middle of a vast, rolling sea.",
+          "visual": "isolated ocean rock"
+        }
+      ],
+      "comment_question": "What other hidden species do you think might still be surviving in extreme remote locations?",
+      "skip": false,
+      "source": {
+        "topic": "Ball's Pyramid",
+        "article": "Ball's Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Ball%27s_Pyramid"
+      },
+      "format": "mystery"
+    },
+    "priority": null,
+    "created": 1795260097.749154
+  }
 }
