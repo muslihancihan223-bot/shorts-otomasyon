@@ -253,11 +253,18 @@ def make_outline(src):
         "enough for about 300 words of narration; give every chapter a substantial share of the source events)\n"
         'Return ONLY JSON: {"title": "...", "story_tr": "...", "intro": "...", "outro": "...", '
         '"chapters": [{"heading": "...", "plan": "..."}]}' % (CHAPTERS[0], CHAPTERS[1], LONG["language"], STYLE, LONG["title_example"], LONG["story_example"]))
-    data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
-    chapters = [c for c in data.get("chapters", []) if c.get("heading") and c.get("plan")]
-    assert len(chapters) >= 4 and data.get("title"), "bolum plani eksik"
-    data["chapters"] = chapters[:CHAPTERS[1]]
-    return data
+    # Yedek modeller zaman zaman bozuk yapi donduruyor (bolumler sozluk yerine ic ice liste):
+    # bu durumda cokmek yerine plani yeniden iste.
+    for attempt in range(3):
+        data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
+        if not isinstance(data, dict):
+            data = {}
+        chapters = [c for c in data.get("chapters") or [] if isinstance(c, dict) and c.get("heading") and c.get("plan")]
+        if len(chapters) >= 4 and data.get("title"):
+            data["chapters"] = chapters[:CHAPTERS[1]]
+            return data
+        log("bolum plani eksik/bozuk, yeniden isteniyor (deneme %d)" % (attempt + 1))
+    raise RuntimeError("bolum plani eksik")
 
 
 def chapter_prompt(src, outline, i, problems=None, previous=None):
