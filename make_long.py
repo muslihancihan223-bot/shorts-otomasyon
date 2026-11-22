@@ -225,13 +225,22 @@ def cut_at_sentence(text, limit):
 
 
 # ---------------------------------------------------------------- senaryo
+def SOURCE_BLOCK(src):
+    # Kaynak metni acik sinirlarla ver: sinir yokken denetci, kaynagin son basligini (ornek "Tablet nine")
+    # bolum metninin basligi saniyor ve dogru bolumleri "yanlis tablet" diye reddediyordu.
+    return ("SOURCE TEXT (" + src["article"] + ", may be cut short):\n<<<SOURCE START>>>\n"
+            + src["text"] + "\n<<<SOURCE END>>>")
+
+
 def make_outline(src):
     prompt = (
         "You are planning a calm, long-form bedtime retelling for the YouTube channel "
         + LONG["channel_desc"] + ". "
         "Listeners often fall asleep to these videos, so the story must flow gently in order.\n\n"
-        "SOURCE TEXT (" + src["article"] + "):\n" + src["text"] + "\n\n"
+        + SOURCE_BLOCK(src) + "\n\n"
         "Plan %d to %d chapters that retell the story chronologically, using ONLY facts from the source. "
+        "The source may be cut short: plan only events that actually appear in it and end the story "
+        "where the source text ends, even if you know how it continues elsewhere. "
         "Skip scholarly debates and modern reception unless they are part of the story.\n"
         "Write all text in natural, flawless %s. %s\n"
         "- 'title': a calm, inviting YouTube title naming the story, max 70 characters, no emojis, "
@@ -255,7 +264,7 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
     ch = outline["chapters"][i]
     others = "\n".join("%d. %s: %s" % (k + 1, c["heading"], c["plan"]) for k, c in enumerate(outline["chapters"]))
     p = ("You write chapter %d of a calm %s bedtime retelling of '%s' for the YouTube channel "
-         "%s.\n\nSOURCE TEXT:\n%s\n\nFULL PLAN:\n%s\n\n"
+         "%s.\n\n%s\n\nFULL PLAN:\n%s\n\n"
          "Write ONLY chapter %d: '%s' covering: %s\n\n"
          "RULES:\n"
          "- %s words of narration in natural, grammatically flawless %s, as a warm native storyteller "
@@ -272,7 +281,7 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
          "'misty mountains forest'. Only nature, sky, sea, landscapes, ancient ruins, fire or candles: "
          "no people, no animals in close-up, no modern objects, sports equipment or buildings. Vary them.\n"
          'Return ONLY JSON: {"paragraphs": [{"text": "...", "visual": "..."}]}'
-         % (i + 1, LONG["language"], src["article"], LONG["channel_desc"], src["text"], others, i + 1,
+         % (i + 1, LONG["language"], src["article"], LONG["channel_desc"], SOURCE_BLOCK(src), others, i + 1,
             ch["heading"], ch["plan"], CHAPTER_WORDS, LONG["language"], STYLE))
     if previous:
         p += ("\n\nYour previous draft was:\n" + json.dumps(previous, ensure_ascii=False)
@@ -285,7 +294,9 @@ def review_chapter(src, heading, text):
         return review_chapter_en(src, heading, text)
     verdict = mv.parse_json_block(mv.ask_ai(
         "You are a strict fact checker and Turkish editor for a calm mythology retelling.\n\n"
-        "SOURCE TEXT:\n" + src["text"] + "\n\nCHAPTER '" + heading + "':\n" + text + "\n\n"
+        + SOURCE_BLOCK(src) + "\n\nTEXT TO CHECK (section '" + heading + "' of our retelling; it is NOT part of "
+        "any source section, ignore the source's own headings when judging where it belongs):\n"
+        "<<<TEXT START>>>\n" + text + "\n<<<TEXT END>>>\n\n"
         "Reject only for serious problems: (1) a concrete claim the source contradicts or does not "
         "support (names, events, relationships, numbers); (2) grammar mistakes, misspelled or non-existent "
         "Turkish words, or unnatural Turkish that a native listener would notice; (3) graphic violence; "
@@ -302,7 +313,9 @@ def review_chapter(src, heading, text):
 def review_chapter_en(src, heading, text):
     verdict = mv.parse_json_block(mv.ask_ai(
         "You are a strict fact checker and English editor for a calm bedtime history retelling.\n\n"
-        "SOURCE TEXT:\n" + src["text"] + "\n\nCHAPTER '" + heading + "':\n" + text + "\n\n"
+        + SOURCE_BLOCK(src) + "\n\nTEXT TO CHECK (section '" + heading + "' of our retelling; it is NOT part of "
+        "any source section, ignore the source's own headings when judging where it belongs):\n"
+        "<<<TEXT START>>>\n" + text + "\n<<<TEXT END>>>\n\n"
         "Reject only for serious problems: (1) a concrete claim the source contradicts or does not support "
         "(names, events, dates, numbers); (2) grammar mistakes or awkward English a native listener would "
         "notice; (3) graphic violence; (4) a dry encyclopedic or lecture tone instead of a warm storyteller's voice.\n"
