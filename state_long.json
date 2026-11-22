@@ -2,7 +2,8 @@
   "done": [
     "Odyssey",
     "Hattusa",
-    "Anubis"
+    "Anubis",
+    "Epic of Gilgamesh"
   ],
   "uploads": [
     {
@@ -25,6 +26,13 @@
       "article": "Anubis",
       "title": "Anubis: Mısır'ın Sessiz Çakal Tanrısı ve Ölüler Diyarı | Uyumadan Önce Dinle",
       "publish_at": "2026-11-21T18:00:00Z"
+    },
+    {
+      "id": "cRFO4jD5A74",
+      "week": "2026-W48",
+      "article": "Epic of Gilgamesh",
+      "title": "Gılgamış Destanı: Uruk'un Kralı ve Yabani Enkidu | Uyumadan Önce Dinle",
+      "publish_at": "2026-11-28T18:00:00Z"
     }
   ],
   "retired": [
