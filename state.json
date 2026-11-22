@@ -283,7 +283,9 @@
       "question": "What would be the hardest part of carving a temple from top to bottom?"
     }
   ],
-  "oncelikli": [],
+  "oncelikli": [
+    "Osiris"
+  ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 29
