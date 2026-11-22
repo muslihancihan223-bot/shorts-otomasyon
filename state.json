@@ -35,9 +35,10 @@
     "Sailing stones",
     "Human echolocation",
     "Ball's Pyramid",
-    "Kailasa Temple, Ellora"
+    "Kailasa Temple, Ellora",
+    "Osiris"
   ],
-  "last_publish_at": "2026-11-22T18:00:00Z",
+  "last_publish_at": "2026-11-23T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -281,87 +282,22 @@
       "engine": "fliki",
       "format": "story",
       "question": "What would be the hardest part of carving a temple from top to bottom?"
+    },
+    {
+      "id": "RQIoTKwDZBs",
+      "topic": "Osiris",
+      "article": "Osiris",
+      "url": "https://en.wikipedia.org/wiki/Osiris",
+      "publish_at": "2026-11-23T01:00:00Z",
+      "engine": "fliki",
+      "format": "assumption",
+      "question": "What is the most surprising artifact or tradition you have ever learned about in ancient history?"
     }
   ],
-  "oncelikli": [
-    "Osiris"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
     "count": 30
   },
-  "fliki_pending": {
-    "file_id": "6b02d2c936d834804df05479",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Missing pieces built a god",
-      "title": "The Strange Truth About The Egyptian God Osiris",
-      "hashtags": [
-        "#shorts",
-        "#history",
-        "#egypt"
-      ],
-      "scenes": [
-        {
-          "text": "You would think an ancient god of the underworld was born complete.",
-          "illustration": "A dark stone altar under a starry night sky.",
-          "visual": "dark stone altar"
-        },
-        {
-          "text": "The reality of Osiris is far stranger.",
-          "illustration": "An ancient Egyptian hieroglyph carved deeply into a temple wall.",
-          "visual": "hieroglyph temple wall"
-        },
-        {
-          "text": "His own brother brutally chopped him into scattered pieces.",
-          "illustration": "A jagged bronze blade resting on a dusty desert sand dune.",
-          "visual": "bronze blade sand"
-        },
-        {
-          "text": "His grieving sister searched the entire desert kingdom to gather the fragments.",
-          "illustration": "A robed figure holding a glowing golden artifact in a vast canyon.",
-          "visual": "robed figure canyon"
-        },
-        {
-          "text": "She successfully recovered every single part except one.",
-          "illustration": "An empty carved stone box glowing with soft amber light.",
-          "visual": "empty stone box"
-        },
-        {
-          "text": "Missing his fleshly base, she cleverly wrapped him up like a mummy.",
-          "illustration": "A tight linen shroud wrapped around a tall standing stone pillar.",
-          "visual": "linen wrapped pillar"
-        },
-        {
-          "text": "That brilliant patchwork fix sparked the very first mummy wrap in history.",
-          "illustration": "Detailed white cloth bindings on an old wooden mannequin.",
-          "visual": "cloth bindings mannequin"
-        },
-        {
-          "text": "This desperate act brought him back to life as lord of the dead.",
-          "illustration": "A tall pharaoh figure wearing a distinctive horned crown in a tomb.",
-          "visual": "pharaoh horned crown"
-        },
-        {
-          "text": "History shows that even divine perfection can be pieced together from what remains.",
-          "illustration": "A glowing mosaic tile pattern forming a broken crown.",
-          "visual": "mosaic tile pattern"
-        },
-        {
-          "text": "Even missing pieces built a god. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A dark stone altar glowing softly under the moon.",
-          "visual": "stone altar moon"
-        }
-      ],
-      "comment_question": "What is the most surprising artifact or tradition you have ever learned about in ancient history?",
-      "source": {
-        "topic": "Osiris",
-        "article": "Osiris",
-        "url": "https://en.wikipedia.org/wiki/Osiris"
-      },
-      "format": "assumption"
-    },
-    "priority": "Osiris",
-    "created": 1795347632.0022416
-  }
+  "fliki_pending": null
 }
