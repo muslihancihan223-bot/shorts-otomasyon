@@ -134,4 +134,4 @@ jobs:
           git add -f onizleme.jpg kapak.jpg ornek_ses.mp3 metin.txt 2>/dev/null || git add -f onizleme.jpg kapak.jpg ornek_ses.mp3
           git commit -m "uzun video onizleme [skip ci]"
           git push -f origin onizleme-long-${{ matrix.channel }}
-          git checkout -q -f main
+          git checkout -q -f "${{ github.ref_name }}"
