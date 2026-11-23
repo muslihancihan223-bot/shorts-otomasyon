@@ -36,9 +36,10 @@
     "Human echolocation",
     "Ball's Pyramid",
     "Kailasa Temple, Ellora",
-    "Osiris"
+    "Osiris",
+    "Door to Hell"
   ],
-  "last_publish_at": "2026-11-23T01:00:00Z",
+  "last_publish_at": "2026-11-23T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -292,6 +293,16 @@
       "engine": "fliki",
       "format": "assumption",
       "question": "What is the most surprising artifact or tradition you have ever learned about in ancient history?"
+    },
+    {
+      "id": "G9FyxLYH_m4",
+      "topic": "Door to Hell",
+      "article": "Darvaza gas crater",
+      "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+      "publish_at": "2026-11-23T18:00:00Z",
+      "engine": "fliki",
+      "format": "three",
+      "question": "What would you do if you stumbled upon a burning pit in the middle of the desert?"
     }
   ],
   "oncelikli": [
@@ -301,73 +312,5 @@
     "month": "2026-11",
     "count": 32
   },
-  "fliki_pending": {
-    "file_id": "6b039b272a6c437ca47100f3",
-    "story": {
-      "source_index": 1,
-      "hook_text": "A desert pit has burned for decades",
-      "title": "The Desert Crater That Has Burned Since 1971",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#turkmenistan"
-      ],
-      "scenes": [
-        {
-          "text": "A massive crater in the desert has been on fire for over fifty years.",
-          "illustration": "A massive glowing crater in the middle of a dark desert at night.",
-          "visual": "desert crater fire"
-        },
-        {
-          "text": "This fiery abyss is officially known as the Darvaza gas crater.",
-          "illustration": "A deep sinkhole filled with hundreds of burning natural gas fires.",
-          "visual": "burning gas crater"
-        },
-        {
-          "text": "Locals call it the Door to Hell.",
-          "illustration": "A wide view of a glowing subterranean fiery pit surrounded by flat sand.",
-          "visual": "door to hell"
-        },
-        {
-          "text": "First, the disaster started when drilling punctured a hidden natural gas cavern.",
-          "illustration": "An old drilling rig standing in a vast remote desert landscape.",
-          "visual": "desert drilling rig"
-        },
-        {
-          "text": "Second, the roof of the cavern suddenly collapsed into a massive void.",
-          "illustration": "A giant circular hole opening up in the dry desert ground.",
-          "visual": "collapsed sinkhole ground"
-        },
-        {
-          "text": "And the strangest part is that engineers intentionally set the pit ablaze.",
-          "illustration": "Flames erupting from the floor and rocky rim of a deep subterranean pit.",
-          "visual": "flames erupting pit"
-        },
-        {
-          "text": "They ignited the gas to stop poisonous fumes from spreading across the area.",
-          "illustration": "Smoke and intense fire rising from a deep crater in the Karakum Desert.",
-          "visual": "desert smoke fire"
-        },
-        {
-          "text": "Now, hundreds of individual fires continuously illuminate the deep floor and rim.",
-          "illustration": "Close up of bright natural gas flames dancing inside a dark crater.",
-          "visual": "gas flames dancing"
-        },
-        {
-          "text": "This fiery pit keeps burning brighter in the dark desert every single night. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A glowing fiery crater casting light on the surrounding dark desert dunes.",
-          "visual": "glowing crater night"
-        }
-      ],
-      "comment_question": "What would you do if you stumbled upon a burning pit in the middle of the desert?",
-      "source": {
-        "topic": "Door to Hell",
-        "article": "Darvaza gas crater",
-        "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
-      },
-      "format": "three"
-    },
-    "priority": null,
-    "created": 1795399163.0035334
-  }
+  "fliki_pending": null
 }
