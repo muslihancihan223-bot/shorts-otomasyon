@@ -95,6 +95,9 @@ CHANNELS = {
             "origins of everyday objects", "mathematics in daily life",
             "physics in daily life", "architecture wonders", "origins of words and languages",
             "history of food", "music history", "oceans and earth science", "explorers and discoveries",
+            # 23 Kasim 2026, Cihan istegi: "inanilmaz ama gercek" konsepti (or. tum gezegenler Dunya ile Ay
+            # arasina sigar). Iki kez agirlik: digerlerinin 2 kati sik secilir. Etki 30 Kasim olcumunde.
+            "unbelievable but true facts", "mind-blowing scale comparisons in nature and space",
         ],
     },
     "tr": {

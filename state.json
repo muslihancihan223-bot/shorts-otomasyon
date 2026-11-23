@@ -294,7 +294,9 @@
       "question": "What is the most surprising artifact or tradition you have ever learned about in ancient history?"
     }
   ],
-  "oncelikli": [],
+  "oncelikli": [
+    "Lunar distance"
+  ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 32
