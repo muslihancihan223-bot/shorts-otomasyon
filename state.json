@@ -37,9 +37,10 @@
     "Ball's Pyramid",
     "Kailasa Temple, Ellora",
     "Osiris",
-    "Door to Hell"
+    "Door to Hell",
+    "Lunar distance"
   ],
-  "last_publish_at": "2026-11-23T18:00:00Z",
+  "last_publish_at": "2026-11-24T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -303,92 +304,22 @@
       "engine": "fliki",
       "format": "three",
       "question": "What would you do if you stumbled upon a burning pit in the middle of the desert?"
+    },
+    {
+      "id": "Bp5spwT3XGU",
+      "topic": "Lunar distance",
+      "article": "Lunar distance",
+      "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+      "publish_at": "2026-11-24T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "mystery",
+      "question": "What other celestial measurement do you find most surprising in astronomy"
     }
   ],
-  "oncelikli": [
-    "Lunar distance"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
     "count": 33
   },
-  "fliki_pending": {
-    "file_id": "6b04368d912a4c477914b4d6",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Fly an airplane for two weeks",
-      "title": "The True Scale Of Lunar Distance",
-      "hashtags": [
-        "#shorts",
-        "#astronomy",
-        "#spacefacts"
-      ],
-      "scenes": [
-        {
-          "text": "Fly a non-stop commercial airplane for over two weeks to cover this cosmic gap.",
-          "illustration": "A passenger airplane flying high above white clouds in a blue sky.",
-          "visual": "airplane flying clouds"
-        },
-        {
-          "text": "Astronomers call this specific measurement the lunar distance.",
-          "illustration": "A glowing celestial chart showing Earth and its moon connected by a measuring line.",
-          "visual": "celestial chart map"
-        },
-        {
-          "text": "It measures the average separation between the center of Earth and the center of the moon.",
-          "illustration": "A diagram of planet Earth and the moon with dotted lines connecting their centers.",
-          "visual": "earth moon diagram"
-        },
-        {
-          "text": "This characteristic distance spans approximately two hundred thirty-nine thousand miles.",
-          "illustration": "A long glowing ruler floating through a dark starry galaxy.",
-          "visual": "galaxy stars space"
-        },
-        {
-          "text": "That empty void is roughly thirty times the total diameter of our home planet.",
-          "illustration": "Thirty glowing blue planet Earths lined up in a row against a black background.",
-          "visual": "planet earth row"
-        },
-        {
-          "text": "Laser light requires more than a full second to travel this entire path.",
-          "illustration": "A sharp red laser beam shooting through a dark observatory dome.",
-          "visual": "laser beam dark"
-        },
-        {
-          "text": "Stacking nearly four hundred of these gaps together reaches all the way to our sun.",
-          "illustration": "A bright yellow sun shining brightly at the far end of a starry path.",
-          "visual": "bright sun space"
-        },
-        {
-          "text": "Researchers use these millimeter-precise calculations to test theories of general relativity.",
-          "illustration": "A glowing golden mathematical formula floating in front of an old brass telescope.",
-          "visual": "brass telescope stars"
-        },
-        {
-          "text": "This fundamental data even helps refine the measured mass and rotation of Earth.",
-          "illustration": "A glowing digital scale weighing a glowing blue planet.",
-          "visual": "digital scale planet"
-        },
-        {
-          "text": "This measurement reveals how we use distant cosmic markers to understand our own world.",
-          "illustration": "An ancient stone astronomical clock glowing under a starry night sky.",
-          "visual": "astronomical clock night"
-        },
-        {
-          "text": "That is why a two-week airplane journey is needed to match this scale. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "An airplane cockpit view showing endless dark space and bright stars ahead.",
-          "visual": "airplane cockpit view"
-        }
-      ],
-      "comment_question": "What other celestial measurement do you find most surprising in astronomy",
-      "source": {
-        "topic": "Lunar distance",
-        "article": "Lunar distance",
-        "url": "https://en.wikipedia.org/wiki/Lunar_distance"
-      },
-      "format": "mystery"
-    },
-    "priority": "Lunar distance",
-    "created": 1795438322.2264502
-  }
+  "fliki_pending": null
 }
