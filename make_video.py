@@ -83,7 +83,7 @@ CHANNELS = {
                   "subtitlePresetId": "builtin-bold-outline",
                   "bgMusicVolume": 15, "generateSfx": True, "addPauses": True,
                   "monthly_cap": 62,
-                  "words": "80 to 115", "scenes": "9 to 12"},
+                  "words": "80 to 110", "scenes": "9 to 12"},   # 115 kelimede Fliki 59-64 sn verebiliyordu
         "state": "state.json", "tz": "America/New_York", "hours": (13, 20),
         "blocked": ["dead", "death", "dies", "died", "killed", "kill", "murder", "war"] + _MODERN_SENSITIVE,
         "styles": _STYLES_COMMON,
@@ -1182,9 +1182,40 @@ def produce_free(story, mp4):
         stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(story["scenes"])))
     render(video, mp3, ass, mp4, dur)
 
+FLIKI_MAX_SPEEDUP = 1.10   # sinirdan biraz uzun Fliki videosu en fazla %10 hizlandirilip sigdirilir
+
+def _fliki_fit(mp4, dur):
+    """Sinirdan biraz uzun (or. 59 sn) Fliki videosunu goruntu+sesi birlikte hafifce hizlandirarak
+    MAX_SECONDS altina indirir; boylece harcanan kredi bosa gitmez ve ucretsiz yeniden uretim gerekmez.
+    Altyazilar videoya gomulu oldugu icin senkron bozulmaz. Basarisizsa False."""
+    target = MAX_SECONDS - 0.5
+    factor = dur / target
+    if factor > FLIKI_MAX_SPEEDUP:
+        return False
+    tmp = mp4 + ".fit.mp4"
+    try:
+        subprocess.run([
+            "ffmpeg", "-y", "-v", "error", "-i", mp4,
+            "-filter_complex", "[0:v]setpts=PTS/%.5f[v];[0:a]atempo=%.5f[a]" % (factor, factor),
+            "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp],
+            check=True)
+        new = media_duration(tmp)
+    except Exception as e:
+        print("[fliki] hizlandirma basarisiz:", e)
+        return False
+    if not MIN_SECONDS <= new <= MAX_SECONDS:
+        print("[fliki] hizlandirma sonrasi sure yine uygun degil: %.1f sn" % new)
+        return False
+    os.replace(tmp, mp4)
+    print("[fliki] %.1f sn -> %.1f sn (x%.3f hizlandirildi)" % (dur, new, factor))
+    return True
+
 def fliki_ok(mp4):
     dur = media_duration(mp4)
     print("[fliki] video suresi: %.1f sn" % dur)
+    if MAX_SECONDS < dur and _fliki_fit(mp4, dur):
+        return True
     if not MIN_SECONDS <= dur <= MAX_SECONDS:
         print("[fliki] sure uygun degil, kullanilmayacak")
         return False
