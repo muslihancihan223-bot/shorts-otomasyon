@@ -47,9 +47,10 @@
     "Terracotta Army",
     "Pazuzu",
     "Salur Kazan's Seven-Headed Dragon",
-    "Ploutonion at Hierapolis"
+    "Ploutonion at Hierapolis",
+    "Laocoön"
   ],
-  "last_publish_at": "2026-11-23T17:00:00Z",
+  "last_publish_at": "2026-11-24T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -198,97 +199,22 @@
       "engine": "fliki",
       "format": "assumption",
       "question": "Sizce antik insanlar yer altındaki bu fay kırığına neden ölüm kapısı dedi?"
+    },
+    {
+      "id": "txdGarfrgJo",
+      "topic": "Laocoön",
+      "article": "Laocoön",
+      "url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n",
+      "publish_at": "2026-11-24T17:00:00Z",
+      "engine": "fliki",
+      "format": "three",
+      "question": "Sizce Laocoön gizli gerçeği halka anlatmakla haklı mıydı yoksa sessiz kalmalı mıydı"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 17
   },
-  "fliki_pending": {
-    "file_id": "6b0349192a6c437ca466c734",
-    "story": {
-      "source_index": 3,
-      "hook_text": "Ölümcül yılanlar bir rahibi neden boğdu",
-      "title": "Truva Atı'nı Deşifre Eden Rahibin Korkunç Sonu",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#tarih",
-        "#antikdunya",
-        "#efsaneler"
-      ],
-      "scenes": [
-        {
-          "text": "Antik bir şehirde surların önünde devasa tahta bir at duruyordu.",
-          "illustration": "A giant wooden horse standing outside massive ancient stone walls at dusk.",
-          "visual": "wooden horse ancient walls"
-        },
-        {
-          "text": "O sırada tapınakta görevli bir rahip dehşetle ileri atıldı.",
-          "illustration": "An ancient priest rushing forward with a worried expression in front of a stone temple.",
-          "visual": "ancient Greek priest"
-        },
-        {
-          "text": "Adı Laocoön idi ve büyük bir tehlike sezmişti.",
-          "illustration": "A thoughtful ancient priest staring intensely at a colossal wooden structure.",
-          "visual": "ancient man statue"
-        },
-        {
-          "text": "Önce halkı uyarmak için elindeki uzun mızrağı tahta gövdeye sapladı.",
-          "illustration": "A priest thrusting a long spear into the side of a huge wooden horse.",
-          "visual": "spear hitting wood"
-        },
-        {
-          "text": "İşte ilk şaşırtıcı detay o an ortaya çıktı.",
-          "illustration": "A dramatic close-up of a wooden surface cracking with mysterious tension.",
-          "visual": "mysterious wood texture"
-        },
-        {
-          "text": "Homer'ın erken dönem kaynaklarında o sadece Apollon'un kuralını çiğnemişti.",
-          "illustration": "An old scroll with ancient Greek letters glowing under faint candlelight.",
-          "visual": "ancient greek scroll"
-        },
-        {
-          "text": "İkinci ve daha acımasız gerçek ise Virgil'in destanında saklıydı.",
-          "illustration": "An imposing stone archway casting long shadows in an ancient city.",
-          "visual": "ancient stone arch"
-        },
-        {
-          "text": "Atı mızraklayıp sırrı deşifre ettiği için tanrıların gazabına uğradı.",
-          "illustration": "Dark stormy clouds swirling ominously above an ancient Greek citadel.",
-          "visual": "stormy sky ancient"
-        },
-        {
-          "text": "Ve en garibi derin sulardan gelen devasa deniz yılanlarıydı.",
-          "illustration": "Massive sea serpents emerging from dark ocean waves with glowing eyes.",
-          "visual": "sea serpent ocean"
-        },
-        {
-          "text": "Bu dev yaratıklar rahibi ve masum oğullarını tahta atın gölgesinde boğdu.",
-          "illustration": "Giant sea serpents coiling around figures near a massive wooden structure.",
-          "visual": "serpents wrapping statue"
-        },
-        {
-          "text": "Bazen hakikati haykırmak en büyük felaketi davet ediyordu.",
-          "illustration": "A solitary ancient stone column standing tall against a fading twilight sky.",
-          "visual": "ancient stone column"
-        },
-        {
-          "text": "Ölümcül yılanlar bir rahibi böylece sessizliğe gömdü. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "Dark ocean waves crashing silently against the shore under a starry night.",
-          "visual": "dark ocean waves"
-        }
-      ],
-      "comment_question": "Sizce Laocoön gizli gerçeği halka anlatmakla haklı mıydı yoksa sessiz kalmalı mıydı",
-      "source": {
-        "topic": "Laocoön",
-        "article": "Laocoön",
-        "url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n"
-      },
-      "format": "three"
-    },
-    "priority": null,
-    "created": 1795378162.6922824
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
