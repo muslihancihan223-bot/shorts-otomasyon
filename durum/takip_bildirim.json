@@ -1,11 +1,23 @@
 {
-  "guncelleme": "2026-11-23T13:10:00Z",
+  "guncelleme": "2026-11-23T18:30:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
       "tarih": "2026-11-23",
       "durum": "cozuldu: elle tetiklemeyle telafi edildi, kalici duzeltme PR #1 ile main'e alindi",
       "telafi": "https://youtube.com/shorts/G9FyxLYH_m4"
+    },
+    {
+      "anahtar": "fliki-sure-asimi-kredi-kaybi",
+      "tarih": "2026-11-23",
+      "durum": "cozuldu: 58 sn'yi en fazla %10 asan Fliki videosu hizlandirilip kullaniliyor (fdb3e68), en senaryo ust siniri 110 kelime",
+      "not": "13:04 isi bu yuzden 30 dk zaman asimina dustu; video Bp5spwT3XGU yine de yuklendi, yayin kacmadi"
     }
-  ]
+  ],
+  "gunluk_kontrol": {
+    "2026-11-23": {
+      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, API kapali); depo kosu sureleri ~2380 dk/23 gun, tahmini ay sonu ~3100 dk",
+      "fliki": "kredi/kota hatasi yok; aylik sayac en 33/62, tr 17/40"
+    }
+  }
 }
