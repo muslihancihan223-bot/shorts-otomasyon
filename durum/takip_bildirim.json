@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-11-23T12:50:00Z",
+  "guncelleme": "2026-11-23T13:10:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
       "tarih": "2026-11-23",
-      "durum": "telafi edildi (elle tetikleme); kalici duzeltme fix/en-kuyruk-ikinci-video dalinda, main'e alinmayi bekliyor (otomasyon oturumunun main'e push izni yok)",
+      "durum": "cozuldu: elle tetiklemeyle telafi edildi, kalici duzeltme PR #1 ile main'e alindi",
       "telafi": "https://youtube.com/shorts/G9FyxLYH_m4"
     }
   ]
