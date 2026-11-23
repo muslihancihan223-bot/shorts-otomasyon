@@ -1139,10 +1139,26 @@ def summary(text):
         with open(path, "a", encoding="utf-8") as f:
             f.write(text + "\n")
 
+# Bekleyen Fliki siparisi teslim alinip yuklendikten sonra kuyruk hala bos kaliyorsa ayni
+# calisma bir sonraki videoyu da baslatir. GitHub cron'u gunde ~3 kez calistigi ve Fliki
+# videosu cogu zaman iki calismada tamamlandigi icin, aksi halde en kanalinin gunde 2 yayini
+# yetismiyor ve tampon eriyordu (23 Kasim: en kuyrugu 0'a indi).
+IKINCI_VIDEO = False
+
+def _devam_et():
+    global IKINCI_VIDEO
+    if DRY_RUN or _budget_over():
+        return False
+    IKINCI_VIDEO = True
+    print("[main] bekleyen video yuklendi, kuyruk icin ikinci video deneniyor")
+    return True
+
 def stop(reason):
     print("[main] VIDEO YUKLENMEDI:", reason)
     summary("### Video yuklenmedi\n" + reason)
-    sys.exit(1)
+    # ilk video yuklendiyse is kirmizi bitmesin: yoksa state commit adimi atlanir ve
+    # yuklenen videonun yayin saati kaydi kaybolur.
+    sys.exit(0 if IKINCI_VIDEO else 1)
 
 class SureHatasi(Exception):
     """Ucretsiz yontemle uretilen ses/video Shorts sure sinirinin disinda kaldi."""
@@ -1280,24 +1296,27 @@ def main():
         if res == "ready" and fliki_ok(mp4):
             state["fliki_pending"] = None
             publish(pend["story"], mp4, "fliki", state, pend.get("priority"))
-            return
-        if res == "wait" and age < FLIKI_MAX_AGE:
+            if not _devam_et():
+                return
+        elif res == "wait" and age < FLIKI_MAX_AGE:
             print("[fliki] siparis hala hazirlaniyor (%d dk), sonraki calismada tekrar bakilacak" % (age // 60))
             summary("### Fliki siparisi bekleniyor\n%s" % pend["file_id"])
             return
-        print("[fliki] siparis kullanilamadi (%s), ayni senaryo ucretsiz yontemle uretiliyor" % res)
-        state["fliki_pending"] = None
-        try:
-            produce_free(pend["story"], mp4)
-        except SureHatasi as e:
-            # Senaryo iki yontemde de sure sinirina sigmadi. Kaydi silmezsek her calisma ayni
-            # senaryoyu tekrar dener ve kanal kilitlenir; kaydi birakip yeni senaryo uretilir.
-            print("[fliki] bekleyen senaryo kullanilamadi (%s), kayit silinip yeni senaryo uretiliyor" % e)
-            summary("### Bekleyen senaryo atlandi\n%s" % e)
-            save_state(state)
         else:
-            publish(pend["story"], mp4, "ucretsiz", state, pend.get("priority"))
-            return
+            print("[fliki] siparis kullanilamadi (%s), ayni senaryo ucretsiz yontemle uretiliyor" % res)
+            state["fliki_pending"] = None
+            try:
+                produce_free(pend["story"], mp4)
+            except SureHatasi as e:
+                # Senaryo iki yontemde de sure sinirina sigmadi. Kaydi silmezsek her calisma ayni
+                # senaryoyu tekrar dener ve kanal kilitlenir; kaydi birakip yeni senaryo uretilir.
+                print("[fliki] bekleyen senaryo kullanilamadi (%s), kayit silinip yeni senaryo uretiliyor" % e)
+                summary("### Bekleyen senaryo atlandi\n%s" % e)
+                save_state(state)
+            else:
+                publish(pend["story"], mp4, "ucretsiz", state, pend.get("priority"))
+                if not _devam_et():
+                    return
 
     if not DRY_RUN:
         now = datetime.now(timezone.utc)
@@ -1371,6 +1390,11 @@ def main():
             print("[fliki] HATA, ucretsiz yonteme geciliyor:", e)
             summary("### Fliki kullanilamadi\n%s" % e)
 
+    if IKINCI_VIDEO:
+        # Bu calisma zaten bir video yukledi; ucretsiz uretim 30 dk is sinirini asip
+        # state commit'ini (ve ilk yuklemenin kaydini) riske atmasin. Sonraki calisma uretir.
+        print("[main] ikinci video Fliki ile hazirlanamadi, sonraki calismaya birakildi")
+        return
     try:
         produce_free(story, mp4)
     except SureHatasi as e:
@@ -1396,4 +1420,9 @@ if __name__ == "__main__":
             with open(out, "a") as f:
                 f.write("need=%s\n" % ("true" if need or DRY_RUN else "false"))
         sys.exit(0)
-    main()
+    try:
+        main()
+    except Exception as e:
+        if not IKINCI_VIDEO:
+            raise
+        print("[main] ikinci video uretilemedi, ilk yukleme korunuyor:", e)
