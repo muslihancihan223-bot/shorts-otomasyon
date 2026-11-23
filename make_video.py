@@ -1002,6 +1002,8 @@ def fliki_submit(scenes, prof, title):
     job = {"workflowType": "script", "workflowFormat": "video", "content": script,
            "voiceId": prof["voiceId"], "aspectRatio": "9:16", "resolution": "1080p",
            "visuals": "ai", "artStyle": prof["artStyle"], "sceneBreakdown": "lineBreak",
+           # 23 Kas 2026: slayt gorunumu yerine hareketli gorseller (Cihan istegi). Ek kredi yok.
+           "imageAnimationPreset": prof.get("animation", "Mix"),
            "subtitlePresetId": prof["subtitlePresetId"], "highlightSubtitles": True,
            "bgMusicVolume": prof["bgMusicVolume"], "generateSfx": prof["generateSfx"],
            "addPauses": prof["addPauses"], "fileName": title[:80], "shouldExport": True}
