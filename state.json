@@ -38,9 +38,10 @@
     "Kailasa Temple, Ellora",
     "Osiris",
     "Door to Hell",
-    "Lunar distance"
+    "Lunar distance",
+    "Pando (tree)"
   ],
-  "last_publish_at": "2026-11-24T01:00:00Z",
+  "last_publish_at": "2026-11-24T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -314,76 +315,95 @@
       "engine": "ucretsiz",
       "format": "mystery",
       "question": "What other celestial measurement do you find most surprising in astronomy"
+    },
+    {
+      "id": "P-9BguKaJ8A",
+      "topic": "Pando (tree)",
+      "article": "Pando (tree)",
+      "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+      "publish_at": "2026-11-24T18:00:00Z",
+      "engine": "fliki",
+      "format": "story",
+      "question": "How long do you think ancient clonal organisms can survive in the wild"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 34
+    "count": 35
   },
   "fliki_pending": {
-    "file_id": "6b0488b1c9105431ed22fd95",
+    "file_id": "6b04da57e981427608169996",
     "story": {
-      "source_index": 5,
-      "hook_text": "One tree spans a hundred acres",
-      "title": "The Hidden Giant Forest That Is Just One Tree",
+      "source_index": 2,
+      "hook_text": "Built Entirely By One Man",
+      "title": "The Mystery Of The Coral Castle",
       "hashtags": [
         "#shorts",
-        "#facts",
-        "#nature"
+        "#history",
+        "#mystery"
       ],
       "scenes": [
         {
-          "text": "An entire American forest looks like a dense cluster of countless individual timber trunks.",
-          "illustration": "A wide angle view of a dense forest with tall slender trees growing closely together in a misty mountain setting.",
-          "visual": "dense forest trees"
+          "text": "A massive stone monument stands completely alone in the Florida sunshine.",
+          "illustration": "A huge oolite limestone structure under a bright blue sky.",
+          "visual": "stone monument sunny"
         },
         {
-          "text": "Meet Pando, a colossal single organism hidden in plain sight.",
-          "illustration": "A close up view of quaking aspen tree bark and trembling green leaves against a bright blue sky.",
-          "visual": "aspen leaves tree"
+          "text": "This massive retreat is called Coral Castle.",
+          "illustration": "A wide shot of heavy limestone slab walls and structures.",
+          "visual": "limestone structure architecture"
         },
         {
-          "text": "Every single stem in this vast woodland shares an identical genetic code.",
-          "illustration": "A detailed digital graphic showing multiple tree roots glowing underground and connecting to a central system.",
-          "visual": "underground tree roots"
+          "text": "You would think a massive crew took decades to erect these heavy blocks.",
+          "illustration": "Workers struggling to lift a giant stone block in the past.",
+          "visual": "heavy stone blocks"
         },
         {
-          "text": "Thousands of ramets emerge above ground while remaining linked by one massive root network.",
-          "illustration": "A cross section diagram of soil revealing a sprawling network of thick roots anchoring multiple tree trunks above.",
-          "visual": "tree root system"
+          "text": "Instead, one eccentric immigrant built every single piece by himself.",
+          "illustration": "A lone man standing next to a massive carved stone furniture piece.",
+          "visual": "man standing stones"
         },
         {
-          "text": "Spanning over forty hectares of landmass, it outweights every other living plant on Earth.",
-          "illustration": "An aerial drone view looking straight down at a massive green patch of forest canopy covering a steep hillside.",
-          "visual": "aerial forest view"
+          "text": "Edward Leedskalnin shaped massive multi-ton stones into tables and chairs.",
+          "illustration": "A heavy stone table and chairs sculpted out of oolite limestone.",
+          "visual": "stone table chairs"
         },
         {
-          "text": "This ancient clone relies entirely on its underground connections to survive as a whole.",
-          "illustration": "A gnarled wooden root system exposed on a forest floor covered in dry autumn leaves.",
-          "visual": "exposed tree roots"
+          "text": "Rumors claimed he used reverse magnetism or strange supernatural abilities.",
+          "illustration": "An artistic depiction of mysterious energy around a giant rock.",
+          "visual": "mysterious energy rock"
         },
         {
-          "text": "It proves that true magnitude often hides beneath the surface, waiting for us to look closer.",
-          "illustration": "Sunlight filtering through the dense green canopy of a quiet mountain forest illuminating the damp ground.",
-          "visual": "sunlight forest canopy"
+          "text": "Photographs and eyewitnesses prove he actually relied on simple pulleys.",
+          "illustration": "Old wooden pulleys and ropes hanging near a heavy stone slab.",
+          "visual": "wooden pulleys ropes"
         },
         {
-          "text": "Thousands of individual stems create just one giant forest. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A wide panoramic shot of a vibrant quaking aspen grove showing autumn foliage changing from green to gold.",
-          "visual": "autumn aspen grove"
+          "text": "He moved tons of rock using basic tools instead of magic.",
+          "illustration": "Simple mechanical tools resting on a rough limestone wall.",
+          "visual": "simple mechanical tools"
+        },
+        {
+          "text": "Human patience and clever mechanics achieved what seemed impossible.",
+          "illustration": "A close up view of weathered limestone texture showing fine carvings.",
+          "visual": "limestone texture carvings"
+        },
+        {
+          "text": "A massive stone monument still stands alone under the Florida sun. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A stone crescent moon sculpture outdoors with bright daylight.",
+          "visual": "stone crescent moon"
         }
       ],
-      "comment_question": "How long do you think ancient clonal organisms can survive in the wild",
-      "skip": false,
+      "comment_question": "What is the most impressive feat of human engineering you have ever visited in person?",
       "source": {
-        "topic": "Pando (tree)",
-        "article": "Pando (tree)",
-        "url": "https://en.wikipedia.org/wiki/Pando_(tree)"
+        "topic": "Coral Castle",
+        "article": "Coral Castle",
+        "url": "https://en.wikipedia.org/wiki/Coral_Castle"
       },
-      "format": "story"
+      "format": "assumption"
     },
     "priority": null,
-    "created": 1795459979.1985133
+    "created": 1795480877.7972288
   }
 }
