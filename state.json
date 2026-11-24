@@ -40,9 +40,10 @@
     "Door to Hell",
     "Lunar distance",
     "Pando (tree)",
-    "Coral Castle"
+    "Coral Castle",
+    "10199 Chariklo"
   ],
-  "last_publish_at": "2026-11-25T01:00:00Z",
+  "last_publish_at": "2026-11-25T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -336,6 +337,16 @@
       "engine": "fliki",
       "format": "assumption",
       "question": "What is the most impressive feat of human engineering you have ever visited in person?"
+    },
+    {
+      "id": "FWfUtypoPZg",
+      "topic": "10199 Chariklo",
+      "article": "10199 Chariklo",
+      "url": "https://en.wikipedia.org/wiki/10199_Chariklo",
+      "publish_at": "2026-11-25T18:00:00Z",
+      "engine": "fliki",
+      "format": "three",
+      "question": "What do you think is keeping Chariklo's rings together out in deep space?"
     }
   ],
   "oncelikli": [],
@@ -343,79 +354,5 @@
     "month": "2026-11",
     "count": 36
   },
-  "fliki_pending": {
-    "file_id": "6b04f2d2c9105431ed3c2895",
-    "story": {
-      "source_index": 1,
-      "hook_text": "The Asteroid With Impossible Rings",
-      "title": "How Did Asteroid Chariklo Get Its Rings?",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#astronomy",
-        "#space"
-      ],
-      "scenes": [
-        {
-          "text": "A tiny frozen world drifts between giant gas planets hiding an impossible secret.",
-          "illustration": "A dark rocky asteroid floating in deep space between the distant glowing spheres of Saturn and Uranus.",
-          "visual": "asteroid floating space"
-        },
-        {
-          "text": "Astronomers call this distant minor planet Chariklo.",
-          "illustration": "A solitary celestial asteroid illuminated by distant sunlight against a backdrop of deep space.",
-          "visual": "deep space asteroid"
-        },
-        {
-          "text": "First, this small body carries two narrow rings of icy particles.",
-          "illustration": "A close view of a dark asteroid circled by two sharp, luminous rings made of ice.",
-          "visual": "ringed planet space"
-        },
-        {
-          "text": "It was the very first minor planet ever discovered with rings.",
-          "illustration": "A small celestial body casting a silhouette as it crosses directly in front of a bright star.",
-          "visual": "star occultation telescope"
-        },
-        {
-          "text": "Second, its reddish surface contains complex organic compounds and amorphous carbon.",
-          "illustration": "A detailed surface view of a reddish asteroid showing rugged terrain and dark organic material.",
-          "visual": "rocky planet surface"
-        },
-        {
-          "text": "Silicate minerals and water ice also coat the dark rocky surface.",
-          "illustration": "Glistening patches of exposed water ice embedded within rough mineral rock formations on an asteroid.",
-          "visual": "frozen ice terrain"
-        },
-        {
-          "text": "And the strangest surprise, scientists predicted the rings should decay quickly.",
-          "illustration": "Cosmic ice rings around an asteroid slowly scattering and thinning into the black void.",
-          "visual": "cosmic dust rings"
-        },
-        {
-          "text": "Undiscovered shepherd moons might be gravitationally keeping those rings stable.",
-          "illustration": "A tiny unseen moonlet orbiting just outside a bright ring, herding frozen particles into line.",
-          "visual": "orbiting space moon"
-        },
-        {
-          "text": "It reveals how nature can craft delicate ringed systems in unexpected places.",
-          "illustration": "A wide cinematic view of the ringed asteroid glowing softly against a field of distant stars.",
-          "visual": "galaxy stars nebula"
-        },
-        {
-          "text": "That mystery surrounds this frozen world drifting between distant planets. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "The icy ringed asteroid continuing its long solitary voyage between distant gas giants.",
-          "visual": "outer solar system"
-        }
-      ],
-      "comment_question": "What do you think is keeping Chariklo's rings together out in deep space?",
-      "source": {
-        "topic": "10199 Chariklo",
-        "article": "10199 Chariklo",
-        "url": "https://en.wikipedia.org/wiki/10199_Chariklo"
-      },
-      "format": "three"
-    },
-    "priority": null,
-    "created": 1795487146.9294915
-  }
+  "fliki_pending": null
 }
