@@ -213,8 +213,82 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 17
+    "count": 18
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b04f651e9814276081d85cf",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Dev tahta at niçin içeri alındı",
+      "title": "Truva Atı Gerçeği",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#tarih",
+        "#truvaatı"
+      ],
+      "scenes": [
+        {
+          "text": "Yunan ordusu on yıllık kuşatmanın ardından sessizce ortadan kayboldu.",
+          "illustration": "An empty ancient battlefield at dusk with smoking campfires and abandoned tents.",
+          "visual": "empty ancient battlefield"
+        },
+        {
+          "text": "Surların dışında geride devasa bir nesne kalmıştı.",
+          "illustration": "A massive mysterious wooden structure standing alone in a misty field.",
+          "visual": "giant wooden structure"
+        },
+        {
+          "text": "Bu dev bir tahta attı.",
+          "illustration": "A huge wooden horse statue standing tall against a cloudy sky.",
+          "visual": "giant wooden horse"
+        },
+        {
+          "text": "Odysseus bu kurnaz tuzağın mimarıydı.",
+          "illustration": "A cunning ancient Greek commander looking out from a hill.",
+          "visual": "ancient Greek commander"
+        },
+        {
+          "text": "Truvalılar zafer ganimeti sanıp heykeli şehre çekti.",
+          "illustration": "Citizens of an ancient walled city pulling a massive cart through giant gates.",
+          "visual": "ancient city gates"
+        },
+        {
+          "text": "Gece çöktüğünde düşman askerleri karnından dışarı çıktı.",
+          "illustration": "Armed warriors silently creeping out from a secret hatch in the dark.",
+          "visual": "warriors creeping out"
+        },
+        {
+          "text": "Devasa kapılar açıldı ve ordu içeri girdi.",
+          "illustration": "Massive ancient wooden fortress doors swinging open at night.",
+          "visual": "ancient fortress doors"
+        },
+        {
+          "text": "Güvenli sanılan o surlar bu hileyle tamamen yıkıldı.",
+          "illustration": "An ancient city burning under the night sky with glowing embers.",
+          "visual": "burning ancient city"
+        },
+        {
+          "text": "İşte bu hikâye bize düşmanın bazen en büyük hediye gibi geldiğini gösterir.",
+          "illustration": "A solitary golden apple resting on ancient dark stone steps.",
+          "visual": "ancient stone steps"
+        },
+        {
+          "text": "Çünkü dev tahta at hep o kapıdan içeri alındı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A massive wooden horse silhouette against a fading twilight horizon.",
+          "visual": "wooden horse silhouette"
+        }
+      ],
+      "comment_question": "SizTruva kalesini koruyan surların yerinde olsaydınız bu hediyeyi içeri alır mıydınız",
+      "source": {
+        "topic": "Trojan Horse",
+        "article": "Trojan Horse",
+        "url": "https://en.wikipedia.org/wiki/Trojan_Horse"
+      },
+      "format": "mystery"
+    },
+    "priority": null,
+    "created": 1795488037.8862162
+  },
   "oncelikli": []
 }
