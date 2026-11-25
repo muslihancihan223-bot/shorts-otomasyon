@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-24T18:25:00Z",
+  "guncelleme": "2026-11-25T00:45:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -24,5 +24,16 @@
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 36/62, tr 18/40; bekleyen siparis yok",
       "not": "13:37 isinde en ikinci video Gemini 503 nedeniyle uretilemedi (gecici); en kuyrugu 2026-11-25T18:00Z'ye kadar dolu, sonraki bos slot 2026-11-26T01:00Z. en W48 uzun video Persembe'den itibaren long.yml ile uretilecek."
     }
+  },
+  "bekleyen_fliki": {
+    "en": {
+      "siparis": "6b0628fd3aeb3ba988d0b24f",
+      "ilk_gorulme": "2026-11-25T00:19Z"
+    },
+    "tr": {
+      "siparis": "6b062af6d836978f73081d99",
+      "ilk_gorulme": "2026-11-25T00:37Z"
+    },
+    "not": "2 turdan uzun beklerse sorun say"
   }
 }
