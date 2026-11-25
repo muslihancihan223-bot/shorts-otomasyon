@@ -385,7 +385,66 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 39
+    "count": 40
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0735778bb7c2dab526e6af",
+    "story": {
+      "source_index": 2,
+      "hook_text": "An island born from fire.",
+      "title": "How a Brand New Island Appeared Out of Nowhere",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#geology",
+        "#island"
+      ],
+      "scenes": [
+        {
+          "text": "Deep beneath the freezing waves of the Atlantic, an explosion shattered the ocean floor.",
+          "illustration": "A dark underwater volcanic eruption shooting glowing red magma into the dark sea.",
+          "visual": "underwater volcanic eruption"
+        },
+        {
+          "text": "This sudden fiery birth created Surtsey.",
+          "illustration": "A newly formed volcanic island rising sharply out of the choppy ocean waves.",
+          "visual": "volcanic island ocean"
+        },
+        {
+          "text": "First, scientists watched in amazement as this completely barren rock was slowly colonized by living creatures.",
+          "illustration": "A tiny green plant sprout growing out of cracked black volcanic rock.",
+          "visual": "plant sprout rock"
+        },
+        {
+          "text": "Second, the new landmass was named after a terrifying fire giant from Norse mythology.",
+          "illustration": "An ancient stone carving of a fiery mythological giant holding a glowing sword.",
+          "visual": "mythological fire giant"
+        },
+        {
+          "text": "And the strangest part of all is that the island has been steadily shrinking ever since it reached its maximum size.",
+          "illustration": "Crashing ocean waves eroding a steep cliffside of a dark volcanic island.",
+          "visual": "ocean waves erosion"
+        },
+        {
+          "text": "It makes you realize how fragile a newborn piece of our planet really is.",
+          "illustration": "A wide aerial view of a small isolated volcanic island surrounded by vast blue water.",
+          "visual": "aerial island view"
+        },
+        {
+          "text": "An island born from fire. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Bright orange lava glowing intensely against dark cooled volcanic rock.",
+          "visual": "cooling lava rock"
+        }
+      ],
+      "comment_question": "What kind of creature do you think was the very first to colonize Surtsey",
+      "source": {
+        "topic": "Surtsey",
+        "article": "Surtsey",
+        "url": "https://en.wikipedia.org/wiki/Surtsey"
+      },
+      "format": "three"
+    },
+    "priority": null,
+    "created": 1795635280.1091452
+  }
 }
