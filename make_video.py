@@ -455,8 +455,9 @@ FORMAT_ORDER = ["story", "assumption", "three", "mystery"]
 
 
 def pick_format(state):
-    n = len((state or {}).get("uploads", []))
-    return FORMAT_ORDER[n % len(FORMAT_ORDER)]
+    # 25 Kas: rotasyon kapatildi. 20-23 Kas formatli Short'larda izlenme ~900 -> ~200, izlenme orani
+    # ~%77 -> ~%55 dustu; 19 Kas oncesi tek kalip (hikaye) ve yorum cumlesi olmayan senaryoya donuldu.
+    return "classic"
 
 
 def make_story(sources, fmt="story"):
@@ -478,10 +479,9 @@ def make_story(sources, fmt="story"):
         "- Each scene must move that idea forward and connect to the previous one.\n"
         "- Use your own wording and interpretation. Never copy a phrase from the source.\n"
         "- Avoid generic openers and formulas; the structure should fit this particular story.\n"
-        "- Add ONE line of your own perspective near the end: what this story reveals about people, "
-        "ingenuity or history. Frame it clearly as a reflection, not as a new fact, and add no new facts.\n\n"
-        "FORMAT FOR THIS SHORT: " + FORMATS.get(fmt, FORMATS["story"]) + "\n\n"
-        "ACCURACY RULES (most important):\n"
+        "\n"
+        + (("FORMAT FOR THIS SHORT: " + FORMATS[fmt] + "\n\n") if fmt in FORMATS else "")
+        + "ACCURACY RULES (most important):\n"
         "- State only facts supported by its SOURCE TEXT. Do not add outside facts, "
         "dates, numbers or quotes.\n"
         "- If the article is not clearly about the topic, do not choose it.\n"
