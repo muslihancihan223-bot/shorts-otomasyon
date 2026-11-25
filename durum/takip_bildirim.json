@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-25T00:45:00Z",
+  "guncelleme": "2026-11-25T06:55:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -27,13 +27,9 @@
   },
   "bekleyen_fliki": {
     "en": {
-      "siparis": "6b0628fd3aeb3ba988d0b24f",
-      "ilk_gorulme": "2026-11-25T00:19Z"
+      "siparis": "6b067fc28dd511722073fb65",
+      "ilk_gorulme": "2026-11-25T06:39Z"
     },
-    "tr": {
-      "siparis": "6b062af6d836978f73081d99",
-      "ilk_gorulme": "2026-11-25T00:37Z"
-    },
-    "not": "2 turdan uzun beklerse sorun say"
+    "not": "2 turdan uzun beklerse sorun say; onceki en/tr siparisleri 06:2x'te elle tetiklenen isle yuklendi (_KPndBJ0j1Y, vgnV-I3X-iY)"
   }
 }
