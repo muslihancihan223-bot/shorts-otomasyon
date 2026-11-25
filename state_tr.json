@@ -235,8 +235,77 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 19
+    "count": 20
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b073927e52e0fbabf28e450",
+    "story": {
+      "source_index": 5,
+      "hook_text": "Öküz derisiyle koca şehir kurdular",
+      "title": "Öküz Derisiyle Kurulan Antik Şehir Kartaca",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#antikçağ",
+        "#mitoloji"
+      ],
+      "scenes": [
+        {
+          "text": "Sürgüne gönderilen bir kadının elinde sadece bir öküz derisi vardı.",
+          "illustration": "A solitary ancient queen holding a large animal hide in a vast coastal landscape.",
+          "visual": "ancient queen holding hide"
+        },
+        {
+          "text": "Onun adı Elissa idi.",
+          "illustration": "Close up of an ancient queen looking determined.",
+          "visual": "queen face close up"
+        },
+        {
+          "text": "Zalim kardeşinden kaçıp Akdeniz kıyılarına sığınmıştı.",
+          "illustration": "An ancient Phoenician ship sailing on choppy blue sea waves.",
+          "visual": "ancient phoenician ship"
+        },
+        {
+          "text": "Yerli halkın kralı ona sadece bir öküz derisinin kaplayacağı kadar toprak verdi.",
+          "illustration": "An ancient tribal king offering a piece of land to a newcomer.",
+          "visual": "ancient king offering land"
+        },
+        {
+          "text": "Zeki kadın o deriyi mikroskobik incelikte şeritler halinde kesti.",
+          "illustration": "Hands carefully cutting a leather hide into thin long strips.",
+          "visual": "cutting leather strips"
+        },
+        {
+          "text": "Sonra o incecik şeritleri uç uca ekleyip kocaman bir tepeyi çevreledi.",
+          "illustration": "Long thin leather strips laid out on the ground forming a large circular boundary.",
+          "visual": "leather strips boundary"
+        },
+        {
+          "text": "İşte böylece Akdeniz'in kaderini değiştiren Kartaca şehri doğdu.",
+          "illustration": "A grand ancient Phoenician city rising near the Mediterranean sea.",
+          "visual": "ancient carthage city"
+        },
+        {
+          "text": "Tarih bazen kaba kuvvetin değil akıl oyunlarının kazandığını gösterir.",
+          "illustration": "An ancient parchment scroll resting on a stone table.",
+          "visual": "ancient stone scroll"
+        },
+        {
+          "text": "Öküz derisiyle başlayan bu hikaye bir imparatorluğun temeli oldu. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Large ancient stone fortress walls overlooking the sea at sunset.",
+          "visual": "ancient stone fortress"
+        }
+      ],
+      "comment_question": "Sizce bir öküz derisiyle koca bir şehir kurmak zeka ürünü mü yoksa sadece kurnazlık mı",
+      "source": {
+        "topic": "Dido (mythology)",
+        "article": "Dido",
+        "url": "https://en.wikipedia.org/wiki/Dido"
+      },
+      "format": "assumption"
+    },
+    "priority": null,
+    "created": 1795636219.8764184
+  },
   "oncelikli": []
 }
