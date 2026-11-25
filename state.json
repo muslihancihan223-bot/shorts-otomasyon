@@ -352,7 +352,75 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 36
+    "count": 37
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0628fd3aeb3ba988d0b24f",
+    "story": {
+      "source_index": 3,
+      "hook_text": "Thirteen stories carved straight down.",
+      "title": "The Upside Down Palace of Steps",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#architecture"
+      ],
+      "scenes": [
+        {
+          "text": "An enormous geometric maze of sharp steps plunges deep into the arid earth.",
+          "illustration": "A massive stone stepwell descending deeply into the ground with geometric symmetry.",
+          "visual": "ancient stone stepwell"
+        },
+        {
+          "text": "This impossible maze of descending corridors is known as Chand Baori.",
+          "illustration": "A sign or entrance view of an ancient Indian stepwell structure.",
+          "visual": "indian stepwell architecture"
+        },
+        {
+          "text": "It plunges roughly thirty meters into the dry Rajasthan ground.",
+          "illustration": "A deep subterranean water tank surrounded by thousands of stone steps.",
+          "visual": "deep underground reservoir"
+        },
+        {
+          "text": "A local ruler from the ancient Nikumbh dynasty ordered its creation long ago.",
+          "illustration": "An ancient stone carving depicting a medieval Indian ruler.",
+          "visual": "ancient Indian ruler"
+        },
+        {
+          "text": "Builders constructed the entire massive structure in an upside-down pyramid style.",
+          "illustration": "An architectural cross-section drawing of an inverted pyramid structure.",
+          "visual": "inverted pyramid drawing"
+        },
+        {
+          "text": "Precisely three thousand five hundred narrow steps cascade down the rocky walls.",
+          "illustration": "Endless rows of identical stone stairs crisscrossing in a triangular pattern.",
+          "visual": "zigzag stone stairs"
+        },
+        {
+          "text": "Thirteen dizzying stories lead all the way to a massive water tank.",
+          "illustration": "A dark green pool of water resting at the very bottom of deep stone terraces.",
+          "visual": "water tank bottom"
+        },
+        {
+          "text": "This subterranean marvel proves human ingenuity can turn a harsh desert scarcity into art.",
+          "illustration": "A wide-angle view of intricate stone balconies overlooking a dry subterranean pit.",
+          "visual": "desert stone monument"
+        },
+        {
+          "text": "An enormous geometric maze of sharp steps plunges deep into the arid earth. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A massive stone stepwell descending deeply into the ground with geometric symmetry.",
+          "visual": "ancient stone stepwell"
+        }
+      ],
+      "comment_question": "Would you dare to walk all the way down these thirty-five hundred steps?",
+      "source": {
+        "topic": "Chand Baori",
+        "article": "Chand Baori",
+        "url": "https://en.wikipedia.org/wiki/Chand_Baori"
+      },
+      "format": "mystery"
+    },
+    "priority": null,
+    "created": 1795565942.2761078
+  }
 }
