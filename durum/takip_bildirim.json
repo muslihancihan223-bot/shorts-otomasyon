@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-25T12:20:00Z",
+  "guncelleme": "2026-11-25T18:40:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -23,13 +23,16 @@
       "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, billing API kapsam disi); depo is sureleri ~2680 dk/24 gun, tahmini ay sonu ~3350 dk (20 $ sinirinin cok altinda)",
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 36/62, tr 18/40; bekleyen siparis yok",
       "not": "13:37 isinde en ikinci video Gemini 503 nedeniyle uretilemedi (gecici); en kuyrugu 2026-11-25T18:00Z'ye kadar dolu, sonraki bos slot 2026-11-26T01:00Z. en W48 uzun video Persembe'den itibaren long.yml ile uretilecek."
+    },
+    "2026-11-25": {
+      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); onceki olcume gore ~2800 dk/25 gun, tahmini ay sonu ~3400 dk (ozel depo, 20 $ sinirinin altinda)",
+      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 39/62, tr 19/40",
+      "not": "GitHub zamanlayicisi 08:25Z'den sonra ~10 saat daily.yml calistirmadi; 18:19Z'de elle tetiklendi, bekleyen en siparisi 6b06a10 yuklendi (g3EXnkjwEUU, yayin 2026-11-27T01:00Z). Ikinci video Gemini/Groq yanit vermedigi icin uretilemedi (gecici). Yayin kacmadi."
     }
   },
   "bekleyen_fliki": {
-    "en": {
-      "siparis": "6b06a10be04c85a77b239f38",
-      "ilk_gorulme": "2026-11-25T08:51Z"
-    },
-    "not": "2 turdan uzun beklerse sorun say; onceki en siparisi 6b067fc 08:26Z'de yuklendi (eye0nNn1oy0)"
+    "en": null,
+    "tr": null,
+    "not": "6b06a10 18:21Z'de yuklendi (g3EXnkjwEUU); bekleyen siparis yok"
   }
 }
