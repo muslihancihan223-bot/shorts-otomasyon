@@ -41,9 +41,10 @@
     "Lunar distance",
     "Pando (tree)",
     "Coral Castle",
-    "10199 Chariklo"
+    "10199 Chariklo",
+    "Chand Baori"
   ],
-  "last_publish_at": "2026-11-25T18:00:00Z",
+  "last_publish_at": "2026-11-26T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -347,80 +348,95 @@
       "engine": "fliki",
       "format": "three",
       "question": "What do you think is keeping Chariklo's rings together out in deep space?"
+    },
+    {
+      "id": "_KPndBJ0j1Y",
+      "topic": "Chand Baori",
+      "article": "Chand Baori",
+      "url": "https://en.wikipedia.org/wiki/Chand_Baori",
+      "publish_at": "2026-11-26T01:00:00Z",
+      "engine": "fliki",
+      "format": "mystery",
+      "question": "Would you dare to walk all the way down these thirty-five hundred steps?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 37
+    "count": 38
   },
   "fliki_pending": {
-    "file_id": "6b0628fd3aeb3ba988d0b24f",
+    "file_id": "6b067fc28dd511722073fb65",
     "story": {
-      "source_index": 3,
-      "hook_text": "Thirteen stories carved straight down.",
-      "title": "The Upside Down Palace of Steps",
+      "source_index": 2,
+      "hook_text": "Spiky sounds make spiky shapes",
+      "title": "The Strange Sound and Shape Link Shared With Animals",
       "hashtags": [
         "#shorts",
-        "#history",
-        "#architecture"
+        "#facts",
+        "#psychology"
       ],
       "scenes": [
         {
-          "text": "An enormous geometric maze of sharp steps plunges deep into the arid earth.",
-          "illustration": "A massive stone stepwell descending deeply into the ground with geometric symmetry.",
-          "visual": "ancient stone stepwell"
+          "text": "People everywhere instinctively match sharp nonsense words with spiky visual shapes.",
+          "illustration": "A spiky geometric star shape drawn next to sharp letters on a dark background.",
+          "visual": "spiky abstract shape"
         },
         {
-          "text": "This impossible maze of descending corridors is known as Chand Baori.",
-          "illustration": "A sign or entrance view of an ancient Indian stepwell structure.",
-          "visual": "indian stepwell architecture"
+          "text": "This uncanny mental association is called the bouba kiki effect.",
+          "illustration": "Two contrasting abstract shapes floating side by side in a minimalist studio.",
+          "visual": "geometric shapes contrast"
         },
         {
-          "text": "It plunges roughly thirty meters into the dry Rajasthan ground.",
-          "illustration": "A deep subterranean water tank surrounded by thousands of stone steps.",
-          "visual": "deep underground reservoir"
+          "text": "Researchers first documented this unexpected speech pattern back in the nineteen twenties.",
+          "illustration": "A vintage wooden desk with old scientific papers and ink sketches.",
+          "visual": "vintage research desk"
         },
         {
-          "text": "A local ruler from the ancient Nikumbh dynasty ordered its creation long ago.",
-          "illustration": "An ancient stone carving depicting a medieval Indian ruler.",
-          "visual": "ancient Indian ruler"
+          "text": "Listeners consistently connect soft flowing sounds with smooth rounded blobs.",
+          "illustration": "A soft organic curved blob rendered in smooth pastel clay.",
+          "visual": "smooth rounded blob"
         },
         {
-          "text": "Builders constructed the entire massive structure in an upside-down pyramid style.",
-          "illustration": "An architectural cross-section drawing of an inverted pyramid structure.",
-          "visual": "inverted pyramid drawing"
+          "text": "Hard spoken syllables get instantly paired with jagged spiky objects instead.",
+          "illustration": "A sharp crystalline star object glowing faintly under studio lights.",
+          "visual": "sharp crystalline star"
         },
         {
-          "text": "Precisely three thousand five hundred narrow steps cascade down the rocky walls.",
-          "illustration": "Endless rows of identical stone stairs crisscrossing in a triangular pattern.",
-          "visual": "zigzag stone stairs"
+          "text": "This tendency appears across a majority of tested cultures and languages.",
+          "illustration": "A world map glowing with subtle connection lines between continents.",
+          "visual": "global map network"
         },
         {
-          "text": "Thirteen dizzying stories lead all the way to a massive water tank.",
-          "illustration": "A dark green pool of water resting at the very bottom of deep stone terraces.",
-          "visual": "water tank bottom"
+          "text": "Even infants and young children show this exact same automatic preference.",
+          "illustration": "A colorful wooden toy block sitting on a neutral textured floor.",
+          "visual": "colorful wooden block"
         },
         {
-          "text": "This subterranean marvel proves human ingenuity can turn a harsh desert scarcity into art.",
-          "illustration": "A wide-angle view of intricate stone balconies overlooking a dry subterranean pit.",
-          "visual": "desert stone monument"
+          "text": "Astonishingly, experiments show this phenomenon also extends to chickens and dogs.",
+          "illustration": "A curious domestic dog looking intently at a simple toy on the ground.",
+          "visual": "curious domestic dog"
         },
         {
-          "text": "An enormous geometric maze of sharp steps plunges deep into the arid earth. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A massive stone stepwell descending deeply into the ground with geometric symmetry.",
-          "visual": "ancient stone stepwell"
+          "text": "This strange connection reveals how deeply perception ties auditory cues to visual forms.",
+          "illustration": "A glowing neural network pattern pulsing softly against a dark background.",
+          "visual": "neural network glowing"
+        },
+        {
+          "text": "That is why spiky sounds make spiky shapes across species. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A sharp geometric star matching with abstract typography on screen.",
+          "visual": "jagged geometric shape"
         }
       ],
-      "comment_question": "Would you dare to walk all the way down these thirty-five hundred steps?",
+      "comment_question": "Which nonsense word feels more natural to you for a rounded shape",
       "source": {
-        "topic": "Chand Baori",
-        "article": "Chand Baori",
-        "url": "https://en.wikipedia.org/wiki/Chand_Baori"
+        "topic": "Kiki and Bouba effect",
+        "article": "Bouba/kiki effect",
+        "url": "https://en.wikipedia.org/wiki/Bouba/kiki_effect"
       },
-      "format": "mystery"
+      "format": "story"
     },
     "priority": null,
-    "created": 1795565942.2761078
+    "created": 1795588760.5846603
   }
 }
