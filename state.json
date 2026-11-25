@@ -43,9 +43,10 @@
     "Coral Castle",
     "10199 Chariklo",
     "Chand Baori",
-    "Kiki and Bouba effect"
+    "Kiki and Bouba effect",
+    "Vestibulo-ocular reflex"
   ],
-  "last_publish_at": "2026-11-26T18:00:00Z",
+  "last_publish_at": "2026-11-27T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -369,6 +370,16 @@
       "engine": "fliki",
       "format": "story",
       "question": "Which nonsense word feels more natural to you for a rounded shape"
+    },
+    {
+      "id": "g3EXnkjwEUU",
+      "topic": "Vestibulo-ocular reflex",
+      "article": "Vestibulo-ocular reflex",
+      "url": "https://en.wikipedia.org/wiki/Vestibulo-ocular_reflex",
+      "publish_at": "2026-11-27T01:00:00Z",
+      "engine": "fliki",
+      "format": "assumption",
+      "question": "What other automatic bodily reflexes do you find most surprising?"
     }
   ],
   "oncelikli": [],
@@ -376,83 +387,5 @@
     "month": "2026-11",
     "count": 39
   },
-  "fliki_pending": {
-    "file_id": "6b06a10be04c85a77b239f38",
-    "story": {
-      "source_index": 4,
-      "hook_text": "Why your vision never blurs",
-      "title": "The Hidden Reflex That Keeps Vision Steady",
-      "hashtags": [
-        "#shorts",
-        "#humanbody",
-        "#sciencefacts"
-      ],
-      "scenes": [
-        {
-          "text": "You would think turning your head would blur your view of a room.",
-          "illustration": "A person quickly turning their head inside a sunlit room as the background blurs.",
-          "visual": "person turning head"
-        },
-        {
-          "text": "Instead, your inner ear immediately pulls your eyes the opposite way.",
-          "illustration": "A detailed cross section of a human inner ear with nerves branching toward the eye.",
-          "visual": "inner ear anatomy"
-        },
-        {
-          "text": "This phenomenon is the vestibulo-ocular reflex.",
-          "illustration": "A stylized 3D medical render of eye muscles attached to the human skull.",
-          "visual": "human eye anatomy"
-        },
-        {
-          "text": "When your face rotates right, your pupils shift instantly left.",
-          "illustration": "A close-up view of eyes gliding to the left while the face turns right.",
-          "visual": "eyes looking left"
-        },
-        {
-          "text": "This swift counter-movement keeps pictures perfectly still on your retina.",
-          "illustration": "An eyeball diagram showing light rays landing sharply onto a glowing retina.",
-          "visual": "retina light reflection"
-        },
-        {
-          "text": "The system functions even inside total darkness or behind closed eyelids.",
-          "illustration": "A serene human face resting with tightly closed eyes against a black background.",
-          "visual": "sleeping person face"
-        },
-        {
-          "text": "Newborn kittens raised in pitch-black rooms display this exact steadying action.",
-          "illustration": "A small striped kitten sitting inside a shadowy, dark cardboard box.",
-          "visual": "kitten in darkness"
-        },
-        {
-          "text": "Temperature changes inside an ear canal can trigger the motion too.",
-          "illustration": "A medical glass dropper applying a drop of liquid into an ear canal.",
-          "visual": "ear drops application"
-        },
-        {
-          "text": "Without it, tiny head vibrations make reading printed paper impossible.",
-          "illustration": "A person holding an open printed book while page lines tremble.",
-          "visual": "reading printed book"
-        },
-        {
-          "text": "Our eyes depend on silent body mechanics to balance the world.",
-          "illustration": "A bronze anatomical sculpture of a human head poised in quiet contemplation.",
-          "visual": "bronze head sculpture"
-        },
-        {
-          "text": "That is why turning your head never blurs your sight. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A clear view of a bustling city street remaining steady as a camera pans.",
-          "visual": "steady camera pan"
-        }
-      ],
-      "comment_question": "What other automatic bodily reflexes do you find most surprising?",
-      "source": {
-        "topic": "Vestibulo-ocular reflex",
-        "article": "Vestibulo-ocular reflex",
-        "url": "https://en.wikipedia.org/wiki/Vestibulo-ocular_reflex"
-      },
-      "format": "assumption"
-    },
-    "priority": null,
-    "created": 1795596677.784463
-  }
+  "fliki_pending": null
 }
