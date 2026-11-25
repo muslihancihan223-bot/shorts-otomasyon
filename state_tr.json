@@ -49,9 +49,10 @@
     "Salur Kazan's Seven-Headed Dragon",
     "Ploutonion at Hierapolis",
     "Laocoön",
-    "Trojan Horse"
+    "Trojan Horse",
+    "Siren (mythology)"
   ],
-  "last_publish_at": "2026-11-25T17:00:00Z",
+  "last_publish_at": "2026-11-26T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -220,81 +221,22 @@
       "engine": "fliki",
       "format": "mystery",
       "question": "SizTruva kalesini koruyan surların yerinde olsaydınız bu hediyeyi içeri alır mıydınız"
+    },
+    {
+      "id": "vgnV-I3X-iY",
+      "topic": "Siren (mythology)",
+      "article": "Siren (mythology)",
+      "url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+      "publish_at": "2026-11-26T17:00:00Z",
+      "engine": "fliki",
+      "format": "story",
+      "question": "Sizce Sirenlerin sesini duysaydınız Odysseus gibi direğe bağlanmak zorunda kalır mıydınız"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 19
   },
-  "fliki_pending": {
-    "file_id": "6b062af6d836978f73081d99",
-    "story": {
-      "source_index": 5,
-      "hook_text": "Ölümcül Sesin Saklandığı Kayalık",
-      "title": "Mitolojinin En Tehlikeli Kadınları: Sirenler",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#efsane",
-        "#tarih"
-      ],
-      "scenes": [
-        {
-          "text": "Denizin ortasında kayalıklarla çevrili ıssız bir ada uzanıyordu.",
-          "illustration": "A lonely rocky island surrounded by dark and turbulent sea waves.",
-          "visual": "rocky ocean island"
-        },
-        {
-          "text": "Dalgaların arasından yavaşça tatlı bir nağme yükseldi.",
-          "illustration": "Ethereal sound waves glowing softly over misty water.",
-          "visual": "misty ocean waves"
-        },
-        {
-          "text": "Onlara sirenler diyorlardı.",
-          "illustration": "Mysterious mythical female figures watching from a jagged sea cliff.",
-          "visual": "mythical sea creatures"
-        },
-        {
-          "text": "Kimileri onları kadim zamanlardan kalma kuş gövdeli varlıklar olarak tasvir ediyordu.",
-          "illustration": "An ancient painting style depiction of winged mythical bird women.",
-          "visual": "ancient bird painting"
-        },
-        {
-          "text": "Bazı efsaneler ise onların sularda yaşayan deniz kızları olduğunu söylüyordu.",
-          "illustration": "A dark mystical mermaid silhouette emerging near jagged coastal rocks.",
-          "visual": "dark mermaid cliff"
-        },
-        {
-          "text": "Yolunu kaybeden denizciler o sesin cazibesine kapılıp kayalara çarparak yok oluyordu.",
-          "illustration": "An ancient wooden ship crashing dangerously against sharp sea rocks in a storm.",
-          "visual": "shipwreck rocky shore"
-        },
-        {
-          "text": "Yüzyıllar sonra sanatçılar o tehlikeli cazibeyi kiliselerin duvarlarına taşıdı.",
-          "illustration": "A medieval stone wall carving showing ornate mythical motifs in shadows.",
-          "visual": "medieval stone carving"
-        },
-        {
-          "text": "Böylece o büyüleyici ses, zamansız bir tehlikenin simgesine dönüştü.",
-          "illustration": "An old stone pillar standing alone under a dramatic grey twilight sky.",
-          "visual": "ancient stone pillar"
-        },
-        {
-          "text": "İşte bu yüzden denizin ortasında kayalıklarla çevrili ıssız bir ada uzanıyordu. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A dark lonely cliff emerging silently from the cold misty sea.",
-          "visual": "lonely sea cliff"
-        }
-      ],
-      "comment_question": "Sizce Sirenlerin sesini duysaydınız Odysseus gibi direğe bağlanmak zorunda kalır mıydınız",
-      "source": {
-        "topic": "Siren (mythology)",
-        "article": "Siren (mythology)",
-        "url": "https://en.wikipedia.org/wiki/Siren_(mythology)"
-      },
-      "format": "story"
-    },
-    "priority": null,
-    "created": 1795567053.882458
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
