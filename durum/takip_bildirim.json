@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-25T18:40:00Z",
+  "guncelleme": "2026-11-26T00:55:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -28,11 +28,14 @@
       "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); onceki olcume gore ~2800 dk/25 gun, tahmini ay sonu ~3400 dk (ozel depo, 20 $ sinirinin altinda)",
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 39/62, tr 19/40",
       "not": "GitHub zamanlayicisi 08:25Z'den sonra ~10 saat daily.yml calistirmadi; 18:19Z'de elle tetiklendi, bekleyen en siparisi 6b06a10 yuklendi (g3EXnkjwEUU, yayin 2026-11-27T01:00Z). Ikinci video Gemini/Groq yanit vermedigi icin uretilemedi (gecici). Yayin kacmadi."
+    },
+    "2026-11-26": {
+      "not": "03:17 TR kontrolu: zamanlayici 19:13Z'den sonra daily.yml calistirmadi (21:17Z ve 00:17Z atlandi); 00:19Z'de elle tetiklendi (45727869717, yesil). Bekleyen siparisler yuklendi: en Pnq55VtDM4k (yayin 2026-11-27T18:00Z), tr Md-lOusp-OQ. Yeni en siparisi 6b077b5ffed523d553a456e7 kaydedildi. Yayin kacmadi. en W48 uzun video henuz yok; long.yml Persembe 00:41Z zamanlamasi henuz calismadi, sonraki turda kontrol edilecek."
     }
   },
   "bekleyen_fliki": {
-    "en": null,
+    "en": "6b077b5ffed523d553a456e7 (2026-11-26T00:32Z kaydedildi)",
     "tr": null,
-    "not": "6b06a10 18:21Z'de yuklendi (g3EXnkjwEUU); bekleyen siparis yok"
+    "not": "6b07357 ve 6b07392 00:19-00:33Z'de yuklendi"
   }
 }
