@@ -407,7 +407,75 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 41
+    "count": 42
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0866dca3e1e06a0dfbfb19",
+    "story": {
+      "source_index": 4,
+      "hook_text": "He brought zombies to popular culture.",
+      "title": "The Explorer Who Wrote The First Zombie Book",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history"
+      ],
+      "scenes": [
+        {
+          "text": "An American traveler once documented strange mystical rituals in Haiti.",
+          "illustration": "An old leatherbound journal resting on a dark wooden table in a dimly lit room.",
+          "visual": "old journal book"
+        },
+        {
+          "text": "His name was William Seabrook.",
+          "illustration": "A vintage portrait of a rugged man with a fedora hat looking out a window.",
+          "visual": "vintage explorer portrait"
+        },
+        {
+          "text": "He worked as a journalist and investigator during his adventurous career.",
+          "illustration": "A stack of old yellowed newspapers under a glowing green desk lamp.",
+          "visual": "old newspaper desk"
+        },
+        {
+          "text": "In nineteen twenty nine, he published a famous book called The Magic Island.",
+          "illustration": "An open antique book displaying faded black and white pages.",
+          "visual": "open antique book"
+        },
+        {
+          "text": "This remarkable work recorded his personal experiences with Haitian Vodou.",
+          "illustration": "A mystical stone altar surrounded by flickering candles in a dark room.",
+          "visual": "mystical stone altar"
+        },
+        {
+          "text": "Crucially, it introduced a terrifying creature to English readers.",
+          "illustration": "A hazy silhouette of a mysterious figure standing in thick fog at night.",
+          "visual": "foggy silhouette figure"
+        },
+        {
+          "text": "His writing became the very first popular source to describe zombies.",
+          "illustration": "A gnarled human hand reaching out from the dark earth.",
+          "visual": "hand rising earth"
+        },
+        {
+          "text": "Before modern horror movies, this explorer brought the undead into books.",
+          "illustration": "An old typewriter resting on a rustic wooden desk with scattered papers.",
+          "visual": "vintage typewriter desk"
+        },
+        {
+          "text": "He truly brought zombies to popular culture. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A vintage book cover featuring mysterious dark artwork.",
+          "visual": "mysterious book cover"
+        }
+      ],
+      "comment_question": "What is your favorite classic monster movie from cinema history?",
+      "source": {
+        "topic": "Seabrook's witchcraft",
+        "article": "William Seabrook",
+        "url": "https://en.wikipedia.org/wiki/William_Seabrook"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1795713296.085984
+  }
 }
