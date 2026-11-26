@@ -45,9 +45,10 @@
     "Chand Baori",
     "Kiki and Bouba effect",
     "Vestibulo-ocular reflex",
-    "Surtsey"
+    "Surtsey",
+    "Lençóis Maranhenses National Park"
   ],
-  "last_publish_at": "2026-11-27T18:00:00Z",
+  "last_publish_at": "2026-11-28T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -391,6 +392,16 @@
       "engine": "fliki",
       "format": "three",
       "question": "What kind of creature do you think was the very first to colonize Surtsey"
+    },
+    {
+      "id": "0EJIzbvJbKA",
+      "topic": "Lençóis Maranhenses National Park",
+      "article": "Lençóis Maranhenses National Park",
+      "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+      "publish_at": "2026-11-28T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What is the most surprising landscape you have ever visited in person?"
     }
   ],
   "oncelikli": [],
@@ -398,78 +409,5 @@
     "month": "2026-11",
     "count": 41
   },
-  "fliki_pending": {
-    "file_id": "6b077b5ffed523d553a456e7",
-    "story": {
-      "source_index": 5,
-      "hook_text": "A desert full of blue lakes",
-      "title": "The Desert That Fills With Water",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#brazil"
-      ],
-      "scenes": [
-        {
-          "text": "Imagine a vast expanse of rolling white sand dunes in Brazil.",
-          "illustration": "A vast expanse of rolling white sand dunes stretching across a sunny landscape.",
-          "visual": "white sand dunes"
-        },
-        {
-          "text": "This breathtaking landscape is known as Lençóis Maranhenses National Park.",
-          "illustration": "A wide aerial view of a unique national park with endless white sand hills.",
-          "visual": "national park aerial"
-        },
-        {
-          "text": "At first glance, it looks like a completely dry and empty desert.",
-          "illustration": "A dry desert landscape under a bright blue sky with no visible water.",
-          "visual": "dry desert landscape"
-        },
-        {
-          "text": "Yet during the rainy season, a massive transformation takes place here.",
-          "illustration": "Heavy rain clouds gathering above a wide sandy terrain.",
-          "visual": "rainy season clouds"
-        },
-        {
-          "text": "Millions of liters of rainwater begin to pool in the valleys.",
-          "illustration": "Freshwater gathering in the deep valleys between rolling sand hills.",
-          "visual": "water in valleys"
-        },
-        {
-          "text": "An impermeable layer of rock beneath the sand prevents the water from draining away.",
-          "illustration": "A close up view of solid rock hidden underneath a layer of sand.",
-          "visual": "rock layer underground"
-        },
-        {
-          "text": "This geological quirk turns the barren landscape into a paradise of freshwater lagoons.",
-          "illustration": "Crystal clear blue lagoons nestled between bright white sand dunes.",
-          "visual": "freshwater lagoons desert"
-        },
-        {
-          "text": "These hidden pools stretch across seventy kilometers of protected coastline.",
-          "illustration": "A long shoreline featuring brilliant blue water pools next to the ocean.",
-          "visual": "coastline and pools"
-        },
-        {
-          "text": "Surviving fish and turtles manage to reappear in the pools each year.",
-          "illustration": "Small aquatic animals swimming inside a clear desert lagoon.",
-          "visual": "aquatic life lagoon"
-        },
-        {
-          "text": "It is truly a desert full of blue lakes. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A stunning sunset reflecting off calm waters surrounded by white sand dunes.",
-          "visual": "desert with lakes"
-        }
-      ],
-      "comment_question": "What is the most surprising landscape you have ever visited in person?",
-      "source": {
-        "topic": "Lençóis Maranhenses National Park",
-        "article": "Lençóis Maranhenses National Park",
-        "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1795653175.1694932
-  }
+  "fliki_pending": null
 }
