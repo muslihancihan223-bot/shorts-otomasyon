@@ -246,8 +246,77 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 20
+    "count": 21
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b0869c7eb82c7b160a6bd13",
+    "story": {
+      "source_index": 1,
+      "hook_text": "Güneşe çok yaklaşınca eriyen balmumu kanatlar",
+      "title": "Girit Labirentinin ve Uçma Hayalinin Ustası",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#yunanmitolojisi",
+        "#antikçağ"
+      ],
+      "scenes": [
+        {
+          "text": "Antik dünyada öyle bir usta vardı ki yaptığı eserler canlı gibi görünüyordu.",
+          "illustration": "An ancient stone workshop filled with intricate marble statues and bronze tools under soft sunlight.",
+          "visual": "ancient stone workshop"
+        },
+        {
+          "text": "Bu zeki mimarın adı Daidalos idi.",
+          "illustration": "A close-up of a focused craftsman carving a detailed wooden bird sculpture with intense concentration.",
+          "visual": "craftsman carving wood"
+        },
+        {
+          "text": "Kral Minos onu Girit adasındaki sarayına kapattı.",
+          "illustration": "A massive stone labyrinthine palace towering under a dramatic and cloudy sky.",
+          "visual": "massive stone labyrinth"
+        },
+        {
+          "text": "Usta buradan kaçmak için tüy ve balmumundan devasa kanatlar tasarladı.",
+          "illustration": "Large handmade wings made of white feathers and golden wax laid out on a wooden table.",
+          "visual": "feathers and wax"
+        },
+        {
+          "text": "Oğlu İkarus ile birlikte gökyüzüne doğru süzülerek özgürlüğe uçtular.",
+          "illustration": "Two figures with giant feathered wings flying high above the deep blue sea.",
+          "visual": "flying over sea"
+        },
+        {
+          "text": "Fakat genç İkarus babasının uyarısını tamamen unuttu.",
+          "illustration": "A young man flying upward with a joyful and reckless expression on his face.",
+          "visual": "young man flying"
+        },
+        {
+          "text": "Güneşin kavurucu sıcaklığına fazla yaklaşınca balmumu hızla erimeye başladı.",
+          "illustration": "Bright golden sunlight melting wax drips off white feathers in mid-air.",
+          "visual": "melting golden wax"
+        },
+        {
+          "text": "Kanatları paramparça olan İkarus dalgaların arasına düşerek kayboldu.",
+          "illustration": "A single white feather slowly drifting down toward dark blue ocean waves.",
+          "visual": "feather falling ocean"
+        },
+        {
+          "text": "İşte bu yüzden usta eller bile doğanın sınırlarını bazen aşamaz. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "An old craftsman looking up at the sky with a sorrowful expression on the shore.",
+          "visual": "sorrowful craftsman shore"
+        }
+      ],
+      "comment_question": "Sizce İkarus babasının sözünü dinleyip orta seviyeden uçsaydı kurtulabilir miydi",
+      "source": {
+        "topic": "Daedalus",
+        "article": "Daedalus",
+        "url": "https://en.wikipedia.org/wiki/Daedalus"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1795714204.905867
+  },
   "oncelikli": []
 }
