@@ -47,9 +47,10 @@
     "Vestibulo-ocular reflex",
     "Surtsey",
     "Lençóis Maranhenses National Park",
-    "Seabrook's witchcraft"
+    "Seabrook's witchcraft",
+    "Deep scattering layer"
   ],
-  "last_publish_at": "2026-11-28T18:00:00Z",
+  "last_publish_at": "2026-11-29T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -413,6 +414,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What is your favorite classic monster movie from cinema history?"
+    },
+    {
+      "id": "cYXiAt9pT5Y",
+      "topic": "Deep scattering layer",
+      "article": "Deep scattering layer",
+      "url": "https://en.wikipedia.org/wiki/Deep_scattering_layer",
+      "publish_at": "2026-11-29T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What would you have guessed was moving beneath the ships?"
     }
   ],
   "oncelikli": [],
@@ -420,73 +431,5 @@
     "month": "2026-11",
     "count": 43
   },
-  "fliki_pending": {
-    "file_id": "6b08cd41eb82c7b160bea526",
-    "story": {
-      "source_index": 2,
-      "hook_text": "The Ocean Floor Was Moving",
-      "title": "Why the Ocean Floor Moved: The Deep Scattering Layer",
-      "hashtags": [
-        "#shorts",
-        "#ocean",
-        "#deepsea"
-      ],
-      "scenes": [
-        {
-          "text": "During World War Two, naval ships detected an ocean floor that moved.",
-          "illustration": "A vintage naval warship floating on dark ocean waters emitting green sonar waves downward.",
-          "visual": "warship ocean sonar"
-        },
-        {
-          "text": "They had discovered the deep scattering layer.",
-          "illustration": "A deep underwater cross section showing a mysterious glowing false seabed suspended above the real ocean floor.",
-          "visual": "deep ocean depths"
-        },
-        {
-          "text": "During daylight, sonar showed a solid seabed hundreds of meters deep.",
-          "illustration": "An old glowing sonar monitor inside a ship cabin showing a strong signal at mid depth.",
-          "visual": "sonar radar screen"
-        },
-        {
-          "text": "Yet every night, that false bottom drifted upward toward the surface.",
-          "illustration": "A wide band of glowing particles ascending through deep dark ocean water at twilight.",
-          "visual": "underwater particles rising"
-        },
-        {
-          "text": "This moving seabed was actually a colossal gathering of marine life.",
-          "illustration": "A massive, dense cloud of tiny aquatic creatures swimming together in the dark ocean.",
-          "visual": "massive fish school"
-        },
-        {
-          "text": "Small mesopelagic fish possessed swim bladders that reflected the sonar pulses.",
-          "illustration": "A close up of a small deep-sea fish with sound waves bouncing off its internal swim bladder.",
-          "visual": "deep sea fish"
-        },
-        {
-          "text": "Vast numbers of lanternfish swam upward at dusk to feed on plankton.",
-          "illustration": "A swarm of bioluminescent lanternfish ascending through the blue ocean to feed on microscopic plankton.",
-          "visual": "lanternfish glowing ocean"
-        },
-        {
-          "text": "Even clouds passing over the moon caused the layer to become shallower.",
-          "illustration": "A bright full moon in the night sky partially obscured by dark passing storm clouds over the sea.",
-          "visual": "moonlight ocean clouds"
-        },
-        {
-          "text": "Millions of swimming fish created the illusion of an ocean floor that moved. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "An endless horizontal swarm of small fish stretching across the dark sea like a moving seabed.",
-          "visual": "deep sea wildlife"
-        }
-      ],
-      "comment_question": "What would you have guessed was moving beneath the ships?",
-      "source": {
-        "topic": "Deep scattering layer",
-        "article": "Deep scattering layer",
-        "url": "https://en.wikipedia.org/wiki/Deep_scattering_layer"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1795739668.8612592
-  }
+  "fliki_pending": null
 }
