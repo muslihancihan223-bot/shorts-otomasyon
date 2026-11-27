@@ -46,9 +46,10 @@
     "Kiki and Bouba effect",
     "Vestibulo-ocular reflex",
     "Surtsey",
-    "Lençóis Maranhenses National Park"
+    "Lençóis Maranhenses National Park",
+    "Seabrook's witchcraft"
   ],
-  "last_publish_at": "2026-11-28T01:00:00Z",
+  "last_publish_at": "2026-11-28T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -402,80 +403,90 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What is the most surprising landscape you have ever visited in person?"
+    },
+    {
+      "id": "1oQxkxDu2Cg",
+      "topic": "Seabrook's witchcraft",
+      "article": "William Seabrook",
+      "url": "https://en.wikipedia.org/wiki/William_Seabrook",
+      "publish_at": "2026-11-28T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What is your favorite classic monster movie from cinema history?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 42
+    "count": 43
   },
   "fliki_pending": {
-    "file_id": "6b0866dca3e1e06a0dfbfb19",
+    "file_id": "6b08cd41eb82c7b160bea526",
     "story": {
-      "source_index": 4,
-      "hook_text": "He brought zombies to popular culture.",
-      "title": "The Explorer Who Wrote The First Zombie Book",
+      "source_index": 2,
+      "hook_text": "The Ocean Floor Was Moving",
+      "title": "Why the Ocean Floor Moved: The Deep Scattering Layer",
       "hashtags": [
         "#shorts",
-        "#facts",
-        "#history"
+        "#ocean",
+        "#deepsea"
       ],
       "scenes": [
         {
-          "text": "An American traveler once documented strange mystical rituals in Haiti.",
-          "illustration": "An old leatherbound journal resting on a dark wooden table in a dimly lit room.",
-          "visual": "old journal book"
+          "text": "During World War Two, naval ships detected an ocean floor that moved.",
+          "illustration": "A vintage naval warship floating on dark ocean waters emitting green sonar waves downward.",
+          "visual": "warship ocean sonar"
         },
         {
-          "text": "His name was William Seabrook.",
-          "illustration": "A vintage portrait of a rugged man with a fedora hat looking out a window.",
-          "visual": "vintage explorer portrait"
+          "text": "They had discovered the deep scattering layer.",
+          "illustration": "A deep underwater cross section showing a mysterious glowing false seabed suspended above the real ocean floor.",
+          "visual": "deep ocean depths"
         },
         {
-          "text": "He worked as a journalist and investigator during his adventurous career.",
-          "illustration": "A stack of old yellowed newspapers under a glowing green desk lamp.",
-          "visual": "old newspaper desk"
+          "text": "During daylight, sonar showed a solid seabed hundreds of meters deep.",
+          "illustration": "An old glowing sonar monitor inside a ship cabin showing a strong signal at mid depth.",
+          "visual": "sonar radar screen"
         },
         {
-          "text": "In nineteen twenty nine, he published a famous book called The Magic Island.",
-          "illustration": "An open antique book displaying faded black and white pages.",
-          "visual": "open antique book"
+          "text": "Yet every night, that false bottom drifted upward toward the surface.",
+          "illustration": "A wide band of glowing particles ascending through deep dark ocean water at twilight.",
+          "visual": "underwater particles rising"
         },
         {
-          "text": "This remarkable work recorded his personal experiences with Haitian Vodou.",
-          "illustration": "A mystical stone altar surrounded by flickering candles in a dark room.",
-          "visual": "mystical stone altar"
+          "text": "This moving seabed was actually a colossal gathering of marine life.",
+          "illustration": "A massive, dense cloud of tiny aquatic creatures swimming together in the dark ocean.",
+          "visual": "massive fish school"
         },
         {
-          "text": "Crucially, it introduced a terrifying creature to English readers.",
-          "illustration": "A hazy silhouette of a mysterious figure standing in thick fog at night.",
-          "visual": "foggy silhouette figure"
+          "text": "Small mesopelagic fish possessed swim bladders that reflected the sonar pulses.",
+          "illustration": "A close up of a small deep-sea fish with sound waves bouncing off its internal swim bladder.",
+          "visual": "deep sea fish"
         },
         {
-          "text": "His writing became the very first popular source to describe zombies.",
-          "illustration": "A gnarled human hand reaching out from the dark earth.",
-          "visual": "hand rising earth"
+          "text": "Vast numbers of lanternfish swam upward at dusk to feed on plankton.",
+          "illustration": "A swarm of bioluminescent lanternfish ascending through the blue ocean to feed on microscopic plankton.",
+          "visual": "lanternfish glowing ocean"
         },
         {
-          "text": "Before modern horror movies, this explorer brought the undead into books.",
-          "illustration": "An old typewriter resting on a rustic wooden desk with scattered papers.",
-          "visual": "vintage typewriter desk"
+          "text": "Even clouds passing over the moon caused the layer to become shallower.",
+          "illustration": "A bright full moon in the night sky partially obscured by dark passing storm clouds over the sea.",
+          "visual": "moonlight ocean clouds"
         },
         {
-          "text": "He truly brought zombies to popular culture. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A vintage book cover featuring mysterious dark artwork.",
-          "visual": "mysterious book cover"
+          "text": "Millions of swimming fish created the illusion of an ocean floor that moved. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "An endless horizontal swarm of small fish stretching across the dark sea like a moving seabed.",
+          "visual": "deep sea wildlife"
         }
       ],
-      "comment_question": "What is your favorite classic monster movie from cinema history?",
+      "comment_question": "What would you have guessed was moving beneath the ships?",
       "source": {
-        "topic": "Seabrook's witchcraft",
-        "article": "William Seabrook",
-        "url": "https://en.wikipedia.org/wiki/William_Seabrook"
+        "topic": "Deep scattering layer",
+        "article": "Deep scattering layer",
+        "url": "https://en.wikipedia.org/wiki/Deep_scattering_layer"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1795713296.085984
+    "created": 1795739668.8612592
   }
 }
