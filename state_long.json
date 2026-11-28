@@ -3,7 +3,8 @@
     "Odyssey",
     "Hattusa",
     "Anubis",
-    "Epic of Gilgamesh"
+    "Epic of Gilgamesh",
+    "Book of Dede Korkut"
   ],
   "uploads": [
     {
@@ -33,6 +34,13 @@
       "article": "Epic of Gilgamesh",
       "title": "Gılgamış Destanı: Uruk'un Kralı ve Yabani Enkidu | Uyumadan Önce Dinle",
       "publish_at": "2026-11-28T18:00:00Z"
+    },
+    {
+      "id": "QXH8svoVpfY",
+      "week": "2026-W49",
+      "article": "Book of Dede Korkut",
+      "title": "Dede Korkut Masalları: Oğuz Boylarının Kadim Destanı | Uyumadan Önce Dinle",
+      "publish_at": "2026-12-05T18:00:00Z"
     }
   ],
   "retired": [
