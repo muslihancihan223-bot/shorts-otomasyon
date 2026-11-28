@@ -52,9 +52,10 @@
     "Trojan Horse",
     "Siren (mythology)",
     "Dido (mythology)",
-    "Daedalus"
+    "Daedalus",
+    "Kraken"
   ],
-  "last_publish_at": "2026-11-28T17:00:00Z",
+  "last_publish_at": "2026-11-29T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -253,76 +254,22 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Sizce İkarus babasının sözünü dinleyip orta seviyeden uçsaydı kurtulabilir miydi"
+    },
+    {
+      "id": "sweKfVd1s0w",
+      "topic": "Kraken",
+      "article": "Kraken",
+      "url": "https://en.wikipedia.org/wiki/Kraken",
+      "publish_at": "2026-11-29T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Sizce okyanusun derinliklerinde henüz keşfedilmemiş başka hangi efsanevi yaratıklar yaşıyor"
     }
   ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 22
   },
-  "fliki_pending": {
-    "file_id": "6b09f8c13fe3d5f34069efb2",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Kuzeyin denizlerinden gelen devasa dehşet",
-      "title": "Denizlerin Efsanevi Canavarı Kraken'in Asıl Kökeni",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#efsane",
-        "#tarih"
-      ],
-      "scenes": [
-        {
-          "text": "Norveç'in karanlık sularında devasa bir gölge derinliklerden yavaşça yukarı süzülüyordu.",
-          "illustration": "A massive dark shadow lurking beneath the deep, cold, dark ocean water off the coast of Norway.",
-          "visual": "deep dark ocean"
-        },
-        {
-          "text": "Gemicilerin korkulu rüyası olan bu devasa yaratığın adı Kraken'di.",
-          "illustration": "A giant monstrous octopus-like creature emerging from the dark sea beside an old sailing ship.",
-          "visual": "sea monster ship"
-        },
-        {
-          "text": "Denizciler bu korkunç canavarın gemileri okyanusun dibine çektiğine inanıyordu.",
-          "illustration": "A wooden sailing ship being pulled down into the dark swirling ocean water by giant tentacles.",
-          "visual": "ship sinking ocean"
-        },
-        {
-          "text": "On altıncı yüzyılda Norveçli yazarlar bu deniz devini ilk kez kaleme aldı.",
-          "illustration": "An old scholar writing with a feather quill on a weathered parchment document by candlelight.",
-          "visual": "writing old parchment"
-        },
-        {
-          "text": "Sekiz kollu bu devasa kâbus aslında dev kalamarlardan başka bir şey değildi.",
-          "illustration": "A giant squid swimming through the dark ocean depths with long tentacles.",
-          "visual": "giant squid swimming"
-        },
-        {
-          "text": "Okyanusun on buçuk metre uzunluğa ulaşabilen bu gizemli canlıları masalları doğurdu.",
-          "illustration": "A colossal squid lurking in the murky blue ocean depths near rocks.",
-          "visual": "ocean depths creature"
-        },
-        {
-          "text": "Denizcilerin batıl inançları zamanla gerçeğin ta kendisiyle birleşti.",
-          "illustration": "An ancient antique map of the ocean covered in mysterious monster illustrations.",
-          "visual": "vintage sea map"
-        },
-        {
-          "text": "Norveç'in derin sularından gelen bu efsane gölgelerde saklanmaya devam ediyor. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A massive dark shadow lurking beneath the deep, cold, dark ocean water off the coast of Norway.",
-          "visual": "deep dark ocean"
-        }
-      ],
-      "comment_question": "Sizce okyanusun derinliklerinde henüz keşfedilmemiş başka hangi efsanevi yaratıklar yaşıyor",
-      "source": {
-        "topic": "Kraken",
-        "article": "Kraken",
-        "url": "https://en.wikipedia.org/wiki/Kraken"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1795816342.2323797
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
