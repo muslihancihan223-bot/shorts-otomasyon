@@ -451,7 +451,81 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 45
+    "count": 46
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0b35a4306c78bc2cdd3036",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Looking Through Its Own Skull",
+      "title": "The Pacific Barreleye: Fish With a Transparent Skull",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#deepsea",
+        "#marinelife"
+      ],
+      "scenes": [
+        {
+          "text": "A deep ocean creature looks directly through its own transparent skull.",
+          "illustration": "A strange deep-sea fish swims in pitch black water with a glowing transparent dome on its head.",
+          "visual": "deep ocean creature"
+        },
+        {
+          "text": "Meet the Pacific barreleye fish.",
+          "illustration": "A close-up view of the Pacific barreleye fish showing its dark scaled body and translucent head.",
+          "visual": "deep sea fish"
+        },
+        {
+          "text": "A delicate, fluid-filled shield completely covers its head.",
+          "illustration": "A macro view of a glass-like fluid dome resting on the head of an ocean fish.",
+          "visual": "underwater transparent dome"
+        },
+        {
+          "text": "Inside this glassy dome, two vivid green tubular eyes point upward.",
+          "illustration": "Two bright green glowing spheres resting inside a transparent chamber on a fish head.",
+          "visual": "glowing green sphere"
+        },
+        {
+          "text": "Scientists originally believed these unusual eyes were locked in one direction.",
+          "illustration": "A marine biologist looking at deep-sea underwater footage on a research monitor.",
+          "visual": "marine research monitor"
+        },
+        {
+          "text": "Researchers later discovered the green eyes can rotate completely forward.",
+          "illustration": "A deep sea fish turning its bright emerald lenses forward inside its clear forehead.",
+          "visual": "underwater robotic camera"
+        },
+        {
+          "text": "The clear shield protects its eyes from stinging jellyfish tentacles.",
+          "illustration": "A glowing jellyfish with long stinging tentacles floating past a fish head.",
+          "visual": "jellyfish tentacles underwater"
+        },
+        {
+          "text": "Drifting motionless in low light, its wide fins maintain steady balance.",
+          "illustration": "A solitary deep-sea fish hovering stationary in dark blue mesopelagic ocean water.",
+          "visual": "deep sea darkness"
+        },
+        {
+          "text": "Dark silhouettes of prey drift above its tiny mouth.",
+          "illustration": "Silhouettes of tiny marine organisms floating in faint light above a small fish mouth.",
+          "visual": "ocean silhouette surface"
+        },
+        {
+          "text": "Nothing escapes the hunter that sees right through its own skull. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A Pacific barreleye fish floating in deep dark ocean water looking upward through its head.",
+          "visual": "deep underwater fish"
+        }
+      ],
+      "comment_question": "How would your daily life change if your skull was completely transparent?",
+      "source": {
+        "topic": "Macropinna microstoma",
+        "article": "Macropinna",
+        "url": "https://en.wikipedia.org/wiki/Macropinna"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1795897404.7611046
+  }
 }
