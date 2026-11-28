@@ -48,9 +48,10 @@
     "Surtsey",
     "Lençóis Maranhenses National Park",
     "Seabrook's witchcraft",
-    "Deep scattering layer"
+    "Deep scattering layer",
+    "Pigeon photography"
   ],
-  "last_publish_at": "2026-11-29T01:00:00Z",
+  "last_publish_at": "2026-11-29T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -424,91 +425,95 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What would you have guessed was moving beneath the ships?"
+    },
+    {
+      "id": "YC7Gc3mecQg",
+      "topic": "Pigeon photography",
+      "article": "Pigeon photography",
+      "url": "https://en.wikipedia.org/wiki/Pigeon_photography",
+      "publish_at": "2026-11-29T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Which modern task would look funniest if carried out by pigeons?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 44
+    "count": 45
   },
   "fliki_pending": {
-    "file_id": "6b09f419dc5d3cf502490c86",
+    "file_id": "6b0a1fe7ce7536d1c58ac4df",
     "story": {
       "source_index": 0,
-      "hook_text": "History's Strangest Winged Cameras",
-      "title": "The Bizarre History of Pigeon Photography",
+      "hook_text": "High heels were originally for men",
+      "title": "The Surprising History of High Heels",
       "hashtags": [
         "#shorts",
         "#facts",
-        "#history",
-        "#photography"
+        "#fashionhistory"
       ],
       "scenes": [
         {
-          "text": "Long before modern drones, winged messengers carried tiny cameras into the sky.",
-          "illustration": "A homing pigeon in flight high over rolling green hills carrying a small metallic harness.",
-          "visual": "pigeon flying sky"
+          "text": "These trendy footwear items were once worn exclusively by tough warriors.",
+          "illustration": "A close up of stylish high-heeled shoes on a cobblestone street.",
+          "visual": "high heeled shoes"
         },
         {
-          "text": "This bizarre technique was pigeon photography.",
-          "illustration": "An antique sepia photograph showing rooftops seen from the bird's-eye perspective.",
-          "visual": "vintage aerial view"
+          "text": "We call them high heels today.",
+          "illustration": "A pair of modern high heels displayed on a wooden shelf.",
+          "visual": "high heel shoes"
         },
         {
-          "text": "In 1907, an apothecary named Julius Neubronner created the system.",
-          "illustration": "An early twentieth-century apothecary workshop with medicine bottles and a wooden pigeon crate.",
-          "visual": "antique apothecary jars"
+          "text": "Centuries ago, riders used an angled sole to lock their boots into stirrups.",
+          "illustration": "An ancient equestrian boot with a raised heel resting in a metal stirrup.",
+          "visual": "riding boot stirrup"
         },
         {
-          "text": "He fitted homing pigeons with lightweight aluminum breast harnesses.",
-          "illustration": "A pigeon calmly standing on a wooden table wearing a custom-fitted aluminum chest rig.",
-          "visual": "carrier pigeon harness"
+          "text": "Persian horsemen brought this clever design over to Europe.",
+          "illustration": "A historical Persian horseman wearing traditional riding gear and heeled footwear.",
+          "visual": "historical persian horseman"
         },
         {
-          "text": "Small time-delayed miniature cameras clicked away mid-flight.",
-          "illustration": "A tiny brass miniature camera box attached securely to the breast of a pigeon.",
-          "visual": "antique miniature camera"
+          "text": "Soon, wealthy European men adopted the style to show off their elite status.",
+          "illustration": "A wealthy 17th century European nobleman wearing tall heeled shoes indoors.",
+          "visual": "aristocratic man portrait"
         },
         {
-          "text": "Officials initially rejected his patent application in disbelief.",
-          "illustration": "A vintage German patent document stamped with an official red rejection seal.",
-          "visual": "vintage patent documents"
+          "text": "Back then, towering soles were a definitive symbol of pure masculinity.",
+          "illustration": "A regal portrait of a man standing proudly in thick-heeled royal boots.",
+          "visual": "man royal boots"
         },
         {
-          "text": "Neubronner won his patent after showing authenticated aerial snapshots.",
-          "illustration": "A vintage aerial snapshot showing the blurred edge of a flapping pigeon wing.",
-          "visual": "old aerial photography"
+          "text": "Eventually, women began wearing them too, shifting the fashion entirely.",
+          "illustration": "An elegant historical dress shoe with a narrow feminine heel on a velvet table.",
+          "visual": "vintage dress shoe"
         },
         {
-          "text": "Crowds even bought his bird-captured photos as novelty postcards.",
-          "illustration": "A sunny 1909 exhibition stall lined with black-and-white postcard racks.",
-          "visual": "vintage exhibition postcards"
+          "text": "By the eighteenth century, men completely abandoned the slender look for chunky boots.",
+          "illustration": "A pair of heavy leather square-heeled boots resting on a rustic wooden floor.",
+          "visual": "leather riding boots"
         },
         {
-          "text": "Soldiers tested the feathered photographers for wartime reconnaissance.",
-          "illustration": "Soldiers in First World War uniforms holding a messenger pigeon fitted with a camera.",
-          "visual": "world war soldiers"
+          "text": "Meanwhile, women kept the pointed design for formal evening slippers.",
+          "illustration": "A delicate pair of pointy high-heeled slippers resting on a satin fabric.",
+          "visual": "pointed high heels"
         },
         {
-          "text": "Rapid aviation advances soon replaced these winged messengers.",
-          "illustration": "An early military biplane soaring above the clouds during wartime.",
-          "visual": "vintage biplane flight"
-        },
-        {
-          "text": "Yet these birds once ruled the sky as living aerial cameras. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A solitary pigeon perched on a high stone ledge looking out over an open city.",
-          "visual": "pigeon perched rooftop"
+          "text": "Today, these famous shoes are worn by tough warriors of a totally different kind. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A modern fashion model walking confidently on a bright runway in stylish heels.",
+          "visual": "fashion runway model"
         }
       ],
-      "comment_question": "Which modern task would look funniest if carried out by pigeons?",
+      "comment_question": "Would you ever wear high heels if they became trendy for men again?",
       "source": {
-        "topic": "Pigeon photography",
-        "article": "Pigeon photography",
-        "url": "https://en.wikipedia.org/wiki/Pigeon_photography"
+        "topic": "High-heeled shoe",
+        "article": "High-heeled shoe",
+        "url": "https://en.wikipedia.org/wiki/High-heeled_shoe"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1795815151.2150974
+    "created": 1795826364.8610554
   }
 }
