@@ -268,8 +268,83 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 22
+    "count": 23
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b0b3ad81e876408308105cd",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Hiç Tükenmeyen Altın Yüzük",
+      "title": "Odin'in Kendini Çoğaltan Altın Yüzüğü: Draupnir",
+      "hashtags": [
+        "#mitoloji",
+        "#iskandinavmitolojisi",
+        "#draupnir",
+        "#odin",
+        "#shorts"
+      ],
+      "scenes": [
+        {
+          "text": "Tanrılar kralı parmağında hiç tükenmeyen bir servet taşıyordu.",
+          "illustration": "The Norse god Odin seated on a high throne gazing at a radiant gold ring on his hand.",
+          "visual": "gold ring finger"
+        },
+        {
+          "text": "Bu sihirli halkanın adı Draupnir'di.",
+          "illustration": "A close-up of an ornate Norse gold arm ring resting on rough dark volcanic rock.",
+          "visual": "ancient gold ring"
+        },
+        {
+          "text": "İki usta cüce onu kızgın ocakta dövdü.",
+          "illustration": "Two muscular dwarven blacksmiths hammering glowing molten gold over an anvil in a fiery forge.",
+          "visual": "blacksmith hammering anvil"
+        },
+        {
+          "text": "Kurnaz Loki kendi kellesi üzerine demircilerle iddiaya girdi.",
+          "illustration": "Loki grinning slyly while pointing a finger at his own neck inside a dark stone forge.",
+          "visual": "ancient carved face"
+        },
+        {
+          "text": "Demircilerin hediyeleri karşısında Loki girdiği iddiayı kaybetti.",
+          "illustration": "A dwarven craftsman displaying magical forged treasures before a shocked Loki.",
+          "visual": "glowing gold metal"
+        },
+        {
+          "text": "Boynunu koruyan Loki'nin dudaklarını bir cüce telle dikti.",
+          "illustration": "A stern dwarf binding Loki's mouth shut with thick iron wire.",
+          "visual": "wire tying metal"
+        },
+        {
+          "text": "Draupnir her dokuzuncu gecede sekiz altın halka damlatıyordu.",
+          "illustration": "A central gold ring magically shedding eight identical glowing gold rings beneath it.",
+          "visual": "falling gold rings"
+        },
+        {
+          "text": "Odin bu yüzüğü ölen oğlu Baldr'ın cenaze ateşine bıraktı.",
+          "illustration": "Odin solemnly placing the gleaming ring onto a funeral pyre engulfed in high orange flames.",
+          "visual": "burning funeral pyre"
+        },
+        {
+          "text": "Hermóðr bu yüzüğü sonradan geri getirdi.",
+          "illustration": "A lone Norse rider holding up the shining golden ring on a misty path.",
+          "visual": "lone horse rider"
+        },
+        {
+          "text": "Ve yüzük yine sahibine hiç tükenmeyen servet damlattı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "The mythical ring Draupnir gleaming brightly amidst a growing pile of identical gold rings.",
+          "visual": "shining gold jewelry"
+        }
+      ],
+      "comment_question": "Loki'nin kellesini kurtarmak için öne sürdüğü boyun bahanesi sizce adil bir kurnazlık mıydı?",
+      "source": {
+        "topic": "Draupnir",
+        "article": "Draupnir",
+        "url": "https://en.wikipedia.org/wiki/Draupnir"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1795898798.1775713
+  },
   "oncelikli": []
 }
