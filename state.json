@@ -49,9 +49,10 @@
     "Lençóis Maranhenses National Park",
     "Seabrook's witchcraft",
     "Deep scattering layer",
-    "Pigeon photography"
+    "Pigeon photography",
+    "High-heeled shoe"
   ],
-  "last_publish_at": "2026-11-29T18:00:00Z",
+  "last_publish_at": "2026-11-30T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -435,6 +436,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Which modern task would look funniest if carried out by pigeons?"
+    },
+    {
+      "id": "TRq8TnTNeY0",
+      "topic": "High-heeled shoe",
+      "article": "High-heeled shoe",
+      "url": "https://en.wikipedia.org/wiki/High-heeled_shoe",
+      "publish_at": "2026-11-30T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Would you ever wear high heels if they became trendy for men again?"
     }
   ],
   "oncelikli": [],
@@ -442,78 +453,5 @@
     "month": "2026-11",
     "count": 45
   },
-  "fliki_pending": {
-    "file_id": "6b0a1fe7ce7536d1c58ac4df",
-    "story": {
-      "source_index": 0,
-      "hook_text": "High heels were originally for men",
-      "title": "The Surprising History of High Heels",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#fashionhistory"
-      ],
-      "scenes": [
-        {
-          "text": "These trendy footwear items were once worn exclusively by tough warriors.",
-          "illustration": "A close up of stylish high-heeled shoes on a cobblestone street.",
-          "visual": "high heeled shoes"
-        },
-        {
-          "text": "We call them high heels today.",
-          "illustration": "A pair of modern high heels displayed on a wooden shelf.",
-          "visual": "high heel shoes"
-        },
-        {
-          "text": "Centuries ago, riders used an angled sole to lock their boots into stirrups.",
-          "illustration": "An ancient equestrian boot with a raised heel resting in a metal stirrup.",
-          "visual": "riding boot stirrup"
-        },
-        {
-          "text": "Persian horsemen brought this clever design over to Europe.",
-          "illustration": "A historical Persian horseman wearing traditional riding gear and heeled footwear.",
-          "visual": "historical persian horseman"
-        },
-        {
-          "text": "Soon, wealthy European men adopted the style to show off their elite status.",
-          "illustration": "A wealthy 17th century European nobleman wearing tall heeled shoes indoors.",
-          "visual": "aristocratic man portrait"
-        },
-        {
-          "text": "Back then, towering soles were a definitive symbol of pure masculinity.",
-          "illustration": "A regal portrait of a man standing proudly in thick-heeled royal boots.",
-          "visual": "man royal boots"
-        },
-        {
-          "text": "Eventually, women began wearing them too, shifting the fashion entirely.",
-          "illustration": "An elegant historical dress shoe with a narrow feminine heel on a velvet table.",
-          "visual": "vintage dress shoe"
-        },
-        {
-          "text": "By the eighteenth century, men completely abandoned the slender look for chunky boots.",
-          "illustration": "A pair of heavy leather square-heeled boots resting on a rustic wooden floor.",
-          "visual": "leather riding boots"
-        },
-        {
-          "text": "Meanwhile, women kept the pointed design for formal evening slippers.",
-          "illustration": "A delicate pair of pointy high-heeled slippers resting on a satin fabric.",
-          "visual": "pointed high heels"
-        },
-        {
-          "text": "Today, these famous shoes are worn by tough warriors of a totally different kind. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A modern fashion model walking confidently on a bright runway in stylish heels.",
-          "visual": "fashion runway model"
-        }
-      ],
-      "comment_question": "Would you ever wear high heels if they became trendy for men again?",
-      "source": {
-        "topic": "High-heeled shoe",
-        "article": "High-heeled shoe",
-        "url": "https://en.wikipedia.org/wiki/High-heeled_shoe"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1795826364.8610554
-  }
+  "fliki_pending": null
 }
