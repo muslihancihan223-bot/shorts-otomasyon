@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28T06:20:00Z",
+  "guncelleme": "2026-11-28T12:20:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -43,7 +43,8 @@
     },
     "2026-11-28": {
       "not_0317": "03:17 TR kontrolu: zamanlayici 21:11Z'den sonra daily.yml calistirmadi (00:17Z atlandi); bekleyen iki Fliki siparisi icin 00:18Z'de elle tetiklendi (46087162025, yesil). Yuklendi: en YC7Gc3mecQg (yayin 2026-11-29T18:00Z), tr sweKfVd1s0w (yayin 2026-11-29T17:00Z). Yeni en siparisi 6b0a1fe7 kaydedildi. W48 uzun videolar kayitli (long.yml 21:37Z yesil). Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 03:16Z daily.yml yesil; bekleyen en siparisi 6b0a1fe7 yuklendi TRq8TnTNeY0 (yayin 2026-11-30T01:00Z). Kuyruk en 2026-11-30T01:00Z, tr 2026-11-29T17:00Z'ye kadar dolu. W48 uzun videolar kayitli (tr cRFO4jD5A74, en Vl--Mh49eKg). Kirmizi is yok, bekleyen Fliki siparisi yok."
+      "not_0917": "09:17 TR kontrolu: 03:16Z daily.yml yesil; bekleyen en siparisi 6b0a1fe7 yuklendi TRq8TnTNeY0 (yayin 2026-11-30T01:00Z). Kuyruk en 2026-11-30T01:00Z, tr 2026-11-29T17:00Z'ye kadar dolu. W48 uzun videolar kayitli (tr cRFO4jD5A74, en Vl--Mh49eKg). Kirmizi is yok, bekleyen Fliki siparisi yok.",
+      "not_1517": "15:17 TR kontrolu: 11:52Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-11-30T18:00Z, tr 2026-11-30T17:00Z); 08:25Z long.yml yesil, W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok."
     }
   },
   "bekleyen_fliki": {
