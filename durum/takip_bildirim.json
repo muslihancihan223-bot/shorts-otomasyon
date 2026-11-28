@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-27T18:25:00Z",
+  "guncelleme": "2026-11-28T00:45:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -40,11 +40,14 @@
       "not_2117": "21:17 TR kontrolu: son 8 saatte 12:09Z daily.yml yesil (kuyruk dolu), 15:17Z zamanlamasi calismadi ama kuyruk en 2026-11-29T01:00Z, tr 2026-11-28T17:00Z'ye kadar dolu (sonraki bos slot en 29T18:00Z, tr 29T17:00Z), elle tetiklenmedi. W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok.",
       "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2730 dk/27 gun (271 kosu), tahmini ay sonu ~3030 dk, onceki olcumlerle uyumlu, sinira yakin degil",
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 43/62, tr 21/40; bekleyen siparis yok"
+    },
+    "2026-11-28": {
+      "not_0317": "03:17 TR kontrolu: zamanlayici 21:11Z'den sonra daily.yml calistirmadi (00:17Z atlandi); bekleyen iki Fliki siparisi icin 00:18Z'de elle tetiklendi (46087162025, yesil). Yuklendi: en YC7Gc3mecQg (yayin 2026-11-29T18:00Z), tr sweKfVd1s0w (yayin 2026-11-29T17:00Z). Yeni en siparisi 6b0a1fe7 kaydedildi. W48 uzun videolar kayitli (long.yml 21:37Z yesil). Kirmizi is yok, yayin kacmadi."
     }
   },
   "bekleyen_fliki": {
-    "en": null,
+    "en": "6b0a1fe7ce7536d1c58ac4df (2026-11-28T00:39Z)",
     "tr": null,
-    "not": "en siparisi 6b08cd41 01:41Z isinde yuklendi (cYXiAt9pT5Y)"
+    "not": "en 6b09f419 -> YC7Gc3mecQg, tr 6b09f8c1 -> sweKfVd1s0w"
   }
 }
