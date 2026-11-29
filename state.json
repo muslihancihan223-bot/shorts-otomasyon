@@ -475,7 +475,85 @@
   ],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 47
+    "count": 48
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0c8e953ecaf99d3151998b",
+    "story": {
+      "source_index": 0,
+      "hook_text": "A royal refugee built an empire",
+      "title": "How Queen Dido Built Ancient Carthage",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#mythology"
+      ],
+      "scenes": [
+        {
+          "text": "A desperate royal fled across the sea to escape a ruthless brother.",
+          "illustration": "An ancient Phoenician woman standing at the bow of a wooden ship sailing choppy seas.",
+          "visual": "wooden sailing ship storm"
+        },
+        {
+          "text": "Her name was Dido.",
+          "illustration": "A close-up portrait of a determined ancient queen wearing an ornate gold headdress.",
+          "visual": "ancient queen crown"
+        },
+        {
+          "text": "She had shared the throne of Tyre before that cruel family betrayal.",
+          "illustration": "A majestic ancient stone throne room adorned with carved Phoenician pillars.",
+          "visual": "ancient stone throne room"
+        },
+        {
+          "text": "The exiled queen landed on the rugged shores of North Africa.",
+          "illustration": "A fleet of ancient wooden vessels moored beside a windswept sandy coastline.",
+          "visual": "rocky mediterranean coast"
+        },
+        {
+          "text": "There, this enterprising woman founded the Phoenician stronghold of Carthage.",
+          "illustration": "Ancient workers raising massive limestone blocks to build high city ramparts.",
+          "visual": "ancient stone masonry construction"
+        },
+        {
+          "text": "Under her ambitious command, the coastal city blossomed into power.",
+          "illustration": "A thriving ancient harbor bustling with merchant galleys and white stone palaces.",
+          "visual": "ancient harbor city port"
+        },
+        {
+          "text": "Then two powerful goddesses forced her into love with the traveler Aeneas.",
+          "illustration": "Two divine Roman goddesses watching over a coastal palace from golden clouds.",
+          "visual": "marble statues ancient goddesses"
+        },
+        {
+          "text": "When that Trojan warrior sailed away, agony struck the abandoned ruler.",
+          "illustration": "A solitary war galley sailing out to the open sea into a crimson sunset.",
+          "visual": "ancient ship sailing sea"
+        },
+        {
+          "text": "She climbed atop a blazing wooden pyre upon the harbor shore.",
+          "illustration": "A towering wooden funeral pyre burning brightly on a dark seaside cliff.",
+          "visual": "wooden bonfire night ocean"
+        },
+        {
+          "text": "Virgil immortalized her epic triumph and heartbreak inside his famous poem.",
+          "illustration": "An ancient Latin parchment scroll resting on an oak scholar desk beside an oil lamp.",
+          "visual": "ancient papyrus scroll desk"
+        },
+        {
+          "text": "Centuries later, memory honors the royal who escaped cruelty to raise an empire. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A monumental marble sculpture of a seated queen gazing out over the Mediterranean.",
+          "visual": "carved classical stone statue"
+        }
+      ],
+      "comment_question": "Do you see Dido primarily as a brilliant ruler or a tragic romantic figure?",
+      "source": {
+        "topic": "Dido",
+        "article": "Dido",
+        "url": "https://en.wikipedia.org/wiki/Dido"
+      },
+      "format": "classic"
+    },
+    "priority": "Dido",
+    "created": 1795985570.7042966
+  }
 }
