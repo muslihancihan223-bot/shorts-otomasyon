@@ -50,9 +50,10 @@
     "Seabrook's witchcraft",
     "Deep scattering layer",
     "Pigeon photography",
-    "High-heeled shoe"
+    "High-heeled shoe",
+    "Macropinna microstoma"
   ],
-  "last_publish_at": "2026-11-30T01:00:00Z",
+  "last_publish_at": "2026-11-30T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -446,86 +447,95 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Would you ever wear high heels if they became trendy for men again?"
+    },
+    {
+      "id": "kpCvui_9r6Y",
+      "topic": "Macropinna microstoma",
+      "article": "Macropinna",
+      "url": "https://en.wikipedia.org/wiki/Macropinna",
+      "publish_at": "2026-11-30T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "How would your daily life change if your skull was completely transparent?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-11",
-    "count": 46
+    "count": 47
   },
   "fliki_pending": {
-    "file_id": "6b0b35a4306c78bc2cdd3036",
+    "file_id": "6b0b7256777d69f4e1c44b8a",
     "story": {
-      "source_index": 2,
-      "hook_text": "Looking Through Its Own Skull",
-      "title": "The Pacific Barreleye: Fish With a Transparent Skull",
+      "source_index": 0,
+      "hook_text": "This paper loop only has one side",
+      "title": "The Strange Loop With Only One Side",
       "hashtags": [
         "#shorts",
-        "#facts",
-        "#deepsea",
-        "#marinelife"
+        "#math",
+        "#geometry"
       ],
       "scenes": [
         {
-          "text": "A deep ocean creature looks directly through its own transparent skull.",
-          "illustration": "A strange deep-sea fish swims in pitch black water with a glowing transparent dome on its head.",
-          "visual": "deep ocean creature"
+          "text": "Imagine a flat band of paper twisted once before its ends are glued together.",
+          "illustration": "A single white paper strip with a half twist floats against a dark background.",
+          "visual": "paper strip loop"
         },
         {
-          "text": "Meet the Pacific barreleye fish.",
-          "illustration": "A close-up view of the Pacific barreleye fish showing its dark scaled body and translucent head.",
-          "visual": "deep sea fish"
+          "text": "This mathematical oddity is known as the Möbius strip.",
+          "illustration": "A glowing mathematical loop rotates in a dark digital space.",
+          "visual": "mobius strip animation"
         },
         {
-          "text": "A delicate, fluid-filled shield completely covers its head.",
-          "illustration": "A macro view of a glass-like fluid dome resting on the head of an ocean fish.",
-          "visual": "underwater transparent dome"
+          "text": "It was formally discovered in eighteen fifty eight by two German mathematicians.",
+          "illustration": "An old brass drafting compass rests on top of a vintage math manuscript.",
+          "visual": "antique math tools"
         },
         {
-          "text": "Inside this glassy dome, two vivid green tubular eyes point upward.",
-          "illustration": "Two bright green glowing spheres resting inside a transparent chamber on a fish head.",
-          "visual": "glowing green sphere"
+          "text": "Yet this bizarre shape actually appeared much earlier in ancient Roman mosaics.",
+          "illustration": "A detailed stone mosaic floor shows geometric patterns inside an ancient roman villa.",
+          "visual": "ancient roman mosaic"
         },
         {
-          "text": "Scientists originally believed these unusual eyes were locked in one direction.",
-          "illustration": "A marine biologist looking at deep-sea underwater footage on a research monitor.",
-          "visual": "marine research monitor"
+          "text": "The most mind bending part is that this surface possesses only a single side.",
+          "illustration": "A small toy ant crawls along a continuous twisting loop without ever crossing an edge.",
+          "visual": "ant walking loop"
         },
         {
-          "text": "Researchers later discovered the green eyes can rotate completely forward.",
-          "illustration": "A deep sea fish turning its bright emerald lenses forward inside its clear forehead.",
-          "visual": "underwater robotic camera"
+          "text": "If you draw a line along the center, you end up back where you started.",
+          "illustration": "A red marker traces a continuous line wrapping around both sides of a twisted paper band.",
+          "visual": "drawing paper line"
         },
         {
-          "text": "The clear shield protects its eyes from stinging jellyfish tentacles.",
-          "illustration": "A glowing jellyfish with long stinging tentacles floating past a fish head.",
-          "visual": "jellyfish tentacles underwater"
+          "text": "It also features just one single boundary curve running along its entire edge.",
+          "illustration": "A bright glowing outline traces the single continuous border of a twisting ribbon shape.",
+          "visual": "glowing border line"
         },
         {
-          "text": "Drifting motionless in low light, its wide fins maintain steady balance.",
-          "illustration": "A solitary deep-sea fish hovering stationary in dark blue mesopelagic ocean water.",
-          "visual": "deep sea darkness"
+          "text": "Because it is non orientable, you cannot tell a left turn from a right turn.",
+          "illustration": "A dizzying abstract maze curves endlessly into itself with no clear direction.",
+          "visual": "confusing maze path"
         },
         {
-          "text": "Dark silhouettes of prey drift above its tiny mouth.",
-          "illustration": "Silhouettes of tiny marine organisms floating in faint light above a small fish mouth.",
-          "visual": "ocean silhouette surface"
+          "text": "You can even build these loops with a knotted centerline or extra twists.",
+          "illustration": "A complex knotted ribbon floats in mid air displaying multiple geometric curves.",
+          "visual": "knotted ribbon shape"
         },
         {
-          "text": "Nothing escapes the hunter that sees right through its own skull. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A Pacific barreleye fish floating in deep dark ocean water looking upward through its head.",
-          "visual": "deep underwater fish"
+          "text": "No matter how you twist it, this paper loop only has one side. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A simple paper loop with a half twist rests on a wooden desk surface.",
+          "visual": "paper loop desk"
         }
       ],
-      "comment_question": "How would your daily life change if your skull was completely transparent?",
+      "comment_question": "Where else have you noticed shapes like this in everyday life?",
       "source": {
-        "topic": "Macropinna microstoma",
-        "article": "Macropinna",
-        "url": "https://en.wikipedia.org/wiki/Macropinna"
+        "topic": "Möbius strip",
+        "article": "Möbius strip",
+        "url": "https://en.wikipedia.org/wiki/M%C3%B6bius_strip"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1795897404.7611046
+    "created": 1795913004.501034
   }
 }
