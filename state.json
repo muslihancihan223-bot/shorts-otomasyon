@@ -470,7 +470,9 @@
       "question": "Where else have you noticed shapes like this in everyday life?"
     }
   ],
-  "oncelikli": [],
+  "oncelikli": [
+    "Dido"
+  ],
   "fliki_usage": {
     "month": "2026-11",
     "count": 47
