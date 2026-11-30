@@ -10,6 +10,10 @@ on:
         description: "Deneme: video uret, yukleme"
         type: boolean
         default: false
+      kanal_ayarla:
+        description: "Sadece kanal aciklamasi ve banner'i ayarla"
+        type: boolean
+        default: false
 concurrency:
   group: games-shorts
   cancel-in-progress: false
@@ -41,7 +45,7 @@ jobs:
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
           CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
-        run: python make_play_short.py
+        run: python make_play_short.py ${{ inputs.kanal_ayarla && '--kanal' || '' }}
       - name: Durumu kaydet
         if: ${{ !inputs.dry_run }}
         run: |

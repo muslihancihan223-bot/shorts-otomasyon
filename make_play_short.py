@@ -267,5 +267,31 @@ def main():
     save_state(state)
 
 
+def setup_channel():
+    """Kanal aciklamasi, anahtar kelimeleri ve banner'i (profil resmi API ile degistirilemiyor)."""
+    from googleapiclient.http import MediaFileUpload
+    yt = yt_client()
+    ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+    url = yt.channelBanners().insert(media_body=MediaFileUpload(
+        os.path.join(ROOT, "assets", "games_banner.png"), mimetype="image/png")).execute()["url"]
+    bs = ch.get("brandingSettings", {})
+    bs.setdefault("channel", {})
+    bs["channel"]["description"] = (
+        "A new free browser game every day! 🎮\n\n"
+        "Short gameplay clips of the best free online games: arcade, puzzle, racing, action, io and more. "
+        "No download, no sign-up - every game opens instantly on phone, tablet or PC.\n\n"
+        "▶ Play 3,000+ free games: https://hemen-oyna.com/en/?src=yt-games-kanal")
+    bs["channel"]["keywords"] = ('"free games" "browser games" "online games" "no download games" '
+                                 '"mobile games" "io games" HemenOyna')
+    bs["channel"]["defaultLanguage"] = "en"
+    bs["channel"]["country"] = "TR"
+    bs.setdefault("image", {})["bannerExternalUrl"] = url
+    yt.channels().update(part="brandingSettings", body={"id": ch["id"], "brandingSettings": bs}).execute()
+    log("kanal ayarlandi:", ch["id"])
+
+
 if __name__ == "__main__":
-    main()
+    if "--kanal" in sys.argv:
+        setup_channel()
+    else:
+        main()

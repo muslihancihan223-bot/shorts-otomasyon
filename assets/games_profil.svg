@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#2c2f5e"/><stop offset="1" stop-color="#0b0c1d"/>
+    </radialGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41f0ff"/><stop offset="1" stop-color="#ff4fc8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g transform="translate(400 430) scale(0.98) translate(-400 -465)">
+  <!-- gamepad -->
+  <path d="M230 290 h340 c90 0 150 70 150 160 c0 110 -40 190 -110 190 c-55 0 -80 -60 -125 -90 h-170
+           c-45 30 -70 90 -125 90 c-70 0 -110 -80 -110 -190 c0 -90 60 -160 150 -160 z" fill="url(#pad)"/>
+  <!-- d-pad -->
+  <rect x="215" y="395" width="110" height="36" rx="10" fill="#0b0c1d"/>
+  <rect x="252" y="358" width="36" height="110" rx="10" fill="#0b0c1d"/>
+  <!-- play button -->
+  <circle cx="545" cy="413" r="62" fill="#0b0c1d"/>
+  <path d="M525 378 L585 413 L525 448 Z" fill="#ffd23f"/>
+</g>
+</svg>
