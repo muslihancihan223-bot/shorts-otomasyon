@@ -49,6 +49,9 @@ jobs:
       - name: Projeyi uret ve derle
         run: |
           set -e
+          echo "SDK: $ANDROID_HOME"; ls "$ANDROID_HOME"
+          [ -e "$ANDROID_HOME/tools" ] || sudo ln -s "$ANDROID_HOME/cmdline-tools/latest" "$ANDROID_HOME/tools"
+          [ -e "$ANDROID_HOME/tools/bin/sdkmanager" ] && echo "sdkmanager ok"
           mkdir -p ~/.bubblewrap
           echo "{\"jdkPath\":\"$JAVA_HOME\",\"androidSdkPath\":\"$ANDROID_HOME\"}" > ~/.bubblewrap/config.json
           python3 - <<PY
