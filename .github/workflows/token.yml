@@ -30,7 +30,8 @@ jobs:
         if: inputs.komut == 'kimlik'
         env:
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
-        run: echo "istemci basi: ${CLIENT_ID:0:17}"
+        run: |
+          echo "istemci basi - ${CLIENT_ID:0:17}"
       - name: Kodu token'a cevir ve sifreli kaydet
         if: inputs.komut == 'kod'
         env:
