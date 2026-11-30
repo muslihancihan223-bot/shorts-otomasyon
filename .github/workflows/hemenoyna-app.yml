@@ -66,7 +66,7 @@ jobs:
         run: |
           rm -f pw.txt upload.keystore
           git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
-          if [ "${YENI_ANAHTAR}" = "1" ]; then git add ../tokens/hemenoyna-imza.enc; git commit -m "HemenOyna imza anahtari (sifreli) [skip ci]"; git pull --rebase -q; git push -q; fi
+          if [ "${YENI_ANAHTAR}" = "1" ]; then git add ../tokens/hemenoyna-imza.enc; git commit -m "HemenOyna imza anahtari (sifreli) [skip ci]"; git pull --rebase --autostash -q; git push -q; fi
           mkdir -p /tmp/out && cp app-release-bundle.aab /tmp/out/hemenoyna.aab && cp app-release-signed.apk /tmp/out/hemenoyna.apk
           cd $GITHUB_WORKSPACE && git fetch -q origin main && git checkout -q -B hemenoyna-app-cikti
           git rm -rq --cached . >/dev/null; mkdir -p cikti && cp /tmp/out/hemenoyna.* cikti/
