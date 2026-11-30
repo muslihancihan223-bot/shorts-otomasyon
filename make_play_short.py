@@ -28,7 +28,7 @@ STATE = os.path.join(ROOT, "state_games.json")
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 SITE = "https://hemen-oyna.com"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
-VOICE = "en-US-AndrewNeural"
+VOICE = "en-US-ChristopherNeural"
 PUBLISH_HOUR_UTC = 18          # 13:00 New York, 21:00 Istanbul
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
@@ -107,7 +107,7 @@ def build_video(info, src, out):
     dur = probe_duration(src)
     length = max(15.0, min(30.0, dur if dur > 0 else 20.0))
     mp3 = os.path.join(WORK, "voice.mp3")
-    line = f"{info['title']}. Play it free in your browser, no download. Link in the description!"
+    line = f"{info['title'].replace('&', 'and')}. Play it free in your browser, no download. Link in the description!"
     try:
         asyncio.run(_tts(line, mp3))
         has_voice = True

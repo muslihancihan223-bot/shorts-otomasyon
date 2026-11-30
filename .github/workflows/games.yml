@@ -51,9 +51,11 @@ jobs:
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Deneme onizleme
         if: ${{ inputs.dry_run }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: oyun-short-deneme
-          path: |
-            out_games/short.mp4
-            out_games/onizleme.jpg
+        run: |
+          for s in 2 7 12; do ffmpeg -y -loglevel error -ss $s -i out_games/short.mp4 -frames:v 1 -vf scale=360:-2 /tmp/k$s.jpg; done
+          ffmpeg -y -loglevel error -i /tmp/k2.jpg -i /tmp/k7.jpg -i /tmp/k12.jpg -filter_complex hstack=3 onizleme_oyun.jpg
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git checkout -B onizleme-games
+          git add -f onizleme_oyun.jpg
+          git commit -qm "oyun kanali deneme kareleri [skip ci]"
+          git push -qf origin onizleme-games
