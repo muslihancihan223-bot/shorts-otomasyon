@@ -53,9 +53,10 @@
     "High-heeled shoe",
     "Macropinna microstoma",
     "Möbius strip",
-    "Dido"
+    "Dido",
+    "Reuleaux triangle"
   ],
-  "last_publish_at": "2026-12-01T18:00:00Z",
+  "last_publish_at": "2026-12-02T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -479,6 +480,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Do you see Dido primarily as a brilliant ruler or a tragic romantic figure?"
+    },
+    {
+      "id": "fh0nQTA4bww",
+      "topic": "Reuleaux triangle",
+      "article": "Reuleaux triangle",
+      "url": "https://en.wikipedia.org/wiki/Reuleaux_triangle",
+      "publish_at": "2026-12-02T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Where else do you think a constant-width shape could be useful in everyday design?"
     }
   ],
   "oncelikli": [],
@@ -486,55 +497,5 @@
     "month": "2026-11",
     "count": 49
   },
-  "fliki_pending": {
-    "file_id": "6b0cc4f4105a84107e96e98c",
-    "story": {
-      "source_index": 2,
-      "hook_text": "The Triangle That Never Falls",
-      "title": "Why the Reuleaux Triangle Cannot Fall Down a Hole",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#geometry",
-        "#math",
-        "#oddorigins"
-      ],
-      "scenes": [
-        {
-          "text": "A three-cornered manhole cover cannot drop through its own hole.",
-          "illustration": "A heavy cast-iron triangular manhole cover set into a cobblestone street.",
-          "visual": "cast iron manhole cover"
-        },
-        {
-          "text": "This curved marvel is the Reuleaux triangle.",
-          "illustration": "A glowing geometric diagram showing a three-curved triangular shape against a dark background.",
-          "visual": "geometric shape diagram"
-        },
-        {
-          "text": "Three overlapping circular disks intersect to form its curved boundary.",
-          "illustration": "Three equal circular glass disks overlapping on a drafting table to form a curved triangle in the center.",
-          "visual": "geometry compass drawing"
-        },
-        {
-          "text": "Constant width means every parallel measuring line stays exactly equal.",
-          "illustration": "Two parallel metal measuring bars clamping a curved wooden triangle from opposite sides.",
-          "visual": "measuring caliper tool"
-        },
-        {
-          "text": "Because its width never changes in any direction, the shape cannot slip through. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A curved triangular metal plate resting securely over an opening without falling in.",
-          "visual": "street drainage grate"
-        }
-      ],
-      "comment_question": "Where else do you think a constant-width shape could be useful in everyday design?",
-      "source": {
-        "topic": "Reuleaux triangle",
-        "article": "Reuleaux triangle",
-        "url": "https://en.wikipedia.org/wiki/Reuleaux_triangle"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1795999491.6140594
-  }
+  "fliki_pending": null
 }
