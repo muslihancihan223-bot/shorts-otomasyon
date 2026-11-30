@@ -130,10 +130,15 @@ def build_video(info, src, out):
                 f"borderw=8:bordercolor=black:x=(w-text_w)/2:y=1580")
     draw.append(f"drawtext=fontfile={FONT}:text='▼ link in description ▼':fontsize=48:fontcolor=white:"
                 f"borderw=5:bordercolor=black:x=(w-text_w)/2:y=1710")
+    wh = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                  "stream=width,height", "-of", "csv=p=0", src]).decode().strip().split(",")
+    landscape = int(wh[0]) > int(wh[1])
+    fg = ("scale=-2:1000,crop='min(iw,1080)':ih" if landscape
+          else "scale=1080:1240:force_original_aspect_ratio=decrease")
     vf = ("[0:v]split=2[a][b];"
           "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,"
           "eq=brightness=-0.18[bg];"
-          "[b]scale=1080:1240:force_original_aspect_ratio=decrease[fg];"
+          "[b]" + fg + "[fg];"
           "[bg][fg]overlay=(W-w)/2:(H-h)/2," + ",".join(draw) + ",format=yuv420p[v]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", src]
     if has_voice:
