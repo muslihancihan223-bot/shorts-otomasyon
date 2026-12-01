@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T00:20:00Z",
+  "guncelleme": "2026-12-01T06:40:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -66,7 +66,8 @@
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 49/62, tr 24/40 (1 Aralik'ta sifirlanir); bekleyen siparis yok"
     },
     "2026-12-01": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (18:17Z, 21:17Z zamanlamalari baslamadi); son is 13:29Z daily.yml yesil. Kuyruk dolu: en 2026-12-02T01:00Z (EV9iZPera_M 01T18:00Z, fh0nQTA4bww 02T01:00Z), tr 2026-12-01T17:00Z (HcmLc6Irf3Q); bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. HemenOyna TWA kirmizilari oyun kanali isi, son calisma yesil. Kirmizi Shorts isi yok."
+      "not_0317": "03:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (18:17Z, 21:17Z zamanlamalari baslamadi); son is 13:29Z daily.yml yesil. Kuyruk dolu: en 2026-12-02T01:00Z (EV9iZPera_M 01T18:00Z, fh0nQTA4bww 02T01:00Z), tr 2026-12-01T17:00Z (HcmLc6Irf3Q); bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. HemenOyna TWA kirmizilari oyun kanali isi, son calisma yesil. Kirmizi Shorts isi yok.",
+      "not_0917": "09:17 TR kontrolu: 05:45Z daily.yml (46585352900) yesil; Fliki siparisleri kaydedildi: en 6b0e6388 (Phineas Gage), tr 6b0e677c. Kuyruk dolu: en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar; siparisler sonraki turda yuklenecek (siradaki slot en 02T18:00Z, tr 02T17:00Z). Gemini 503 gecici, is yesil. Kirmizi is yok, yayin kacmadi."
     }
   },
   "bekleyen_fliki": {
