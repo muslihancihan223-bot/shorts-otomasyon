@@ -494,8 +494,87 @@
   ],
   "oncelikli": [],
   "fliki_usage": {
-    "month": "2026-11",
-    "count": 49
+    "month": "2026-12",
+    "count": 1
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b0e63882b44bb6aa58f5ceb",
+    "story": {
+      "source_index": 2,
+      "hook_text": "An iron rod shot through his head",
+      "title": "The Man Who Survived an Iron Rod Through His Brain",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#neurology",
+        "#history"
+      ],
+      "scenes": [
+        {
+          "text": "An iron rod shot straight through his head.",
+          "illustration": "A heavy metal rod piercing a dark medical diagram of a skull.",
+          "visual": "metal iron rod"
+        },
+        {
+          "text": "His name was Phineas Gage.",
+          "illustration": "An old sepia portrait of a rugged 19th-century railway worker holding a tamping iron.",
+          "visual": "historical portrait man"
+        },
+        {
+          "text": "He worked as a railway construction foreman.",
+          "illustration": "Workers laying railway tracks through a rugged mountain landscape.",
+          "visual": "railway construction workers"
+        },
+        {
+          "text": "An accidental explosion launched the heavy metal bar.",
+          "illustration": "A sudden bright burst of dynamite smoke on a rocky hillside.",
+          "visual": "rock explosion smoke"
+        },
+        {
+          "text": "The tool destroyed much of his left frontal lobe.",
+          "illustration": "An anatomical model highlighting the front section of the brain.",
+          "visual": "brain frontal lobe"
+        },
+        {
+          "text": "Miraculously, he survived the catastrophic injury.",
+          "illustration": "A solitary figure walking away down an old dirt path.",
+          "visual": "man walking path"
+        },
+        {
+          "text": "Yet his personality shifted in profound ways.",
+          "illustration": "A shifting shadow cast against a rustic wooden wall.",
+          "visual": "shadow on wall"
+        },
+        {
+          "text": "Friends remarked that he was no longer the same man.",
+          "illustration": "Two silhouette figures standing apart under a grey sky.",
+          "visual": "silhouettes standing apart"
+        },
+        {
+          "text": "The case sparked intense debate about the human mind.",
+          "illustration": "Old medical books opened on a dark wooden desk.",
+          "visual": "vintage medical books"
+        },
+        {
+          "text": "It revealed how specific brain regions shape our identity.",
+          "illustration": "A glowing neural network mapped across a dark background.",
+          "visual": "neural network brain"
+        },
+        {
+          "text": "An iron rod completely altered who he was. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A rusty metal rod lying abandoned on rocky soil.",
+          "visual": "rusty iron rod"
+        }
+      ],
+      "comment_question": "What part of human personality do you think is most tied to the physical brain",
+      "source": {
+        "topic": "Phineas Gage",
+        "article": "Phineas Gage",
+        "url": "https://en.wikipedia.org/wiki/Phineas_Gage"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796105500.5919743
+  }
 }
