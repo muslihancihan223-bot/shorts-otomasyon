@@ -55,9 +55,10 @@
     "Möbius strip",
     "Dido",
     "Reuleaux triangle",
-    "Phineas Gage"
+    "Phineas Gage",
+    "Buffon's needle problem"
   ],
-  "last_publish_at": "2026-12-02T18:00:00Z",
+  "last_publish_at": "2026-12-03T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -501,85 +502,100 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What part of human personality do you think is most tied to the physical brain"
+    },
+    {
+      "id": "s1n9T3o-S8k",
+      "topic": "Buffon's needle problem",
+      "article": "Buffon's needle problem",
+      "url": "https://en.wikipedia.org/wiki/Buffon%27s_needle_problem",
+      "publish_at": "2026-12-03T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What do you think is the strangest way nature uses mathematics?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 2
+    "count": 3
   },
   "fliki_pending": {
-    "file_id": "6b0ebec60c757f4d5fcbe8b0",
+    "file_id": "6b0f12371b4a00a9de8a6a8a",
     "story": {
-      "source_index": 3,
-      "hook_text": "Dropping needles can calculate pi",
-      "title": "How Dropping Needles Calculates Pi",
+      "source_index": 0,
+      "hook_text": "Boys traded their voices for eternity.",
+      "title": "The Dark History of the Castrati Singers",
       "hashtags": [
         "#shorts",
-        "#facts",
-        "#math"
+        "#history",
+        "#music"
       ],
       "scenes": [
         {
-          "text": "Dropping a tiny needle onto wooden planks can calculate a famous number.",
-          "illustration": "A polished sewing needle resting across two light wooden floorboards.",
-          "visual": "needle on wood"
+          "text": "A chilling medical choice once preserved the highest singing voices of childhood.",
+          "illustration": "A dark historic operating table lit by a single candle.",
+          "visual": "historic operating table"
         },
         {
-          "text": "This geometric puzzle is Buffon's needle problem.",
-          "illustration": "An antique handwritten geometry manuscript covered in line diagrams.",
-          "visual": "vintage math diagram"
+          "text": "They were known as castrati.",
+          "illustration": "An ornate golden opera house interior under dim lighting.",
+          "visual": "opera house interior"
         },
         {
-          "text": "An eighteenth-century scholar imagined needles falling across evenly spaced floorboards.",
-          "illustration": "An eighteenth-century study with wooden floorboards and scattered needles.",
-          "visual": "antique study floor"
+          "text": "Healers used opium to sink young boys into a deep slumber.",
+          "illustration": "A glass bottle of dark medicine on a wooden table.",
+          "visual": "vintage medicine bottle"
         },
         {
-          "text": "The chance of a needle crossing a seam reveals the number pi.",
-          "illustration": "A glowing Greek letter pi carved into parallel wooden planks.",
-          "visual": "wooden floor plank"
+          "text": "The child was placed into a freezing bath of milk or ice.",
+          "illustration": "A stone tub filled with cold steaming liquid in a dark room.",
+          "visual": "stone bathtub water"
         },
         {
-          "text": "This constant appears because falling needles can spin in any full rotation.",
-          "illustration": "A metal needle spinning in a circle above wooden lines.",
-          "visual": "spinning compass needle"
+          "text": "This drastic method stopped normal puberty from transforming the vocal cords.",
+          "illustration": "A detailed close-up of a vintage medical instrument.",
+          "visual": "vintage medical tool"
         },
         {
-          "text": "People can approximate pi simply by scattering needles across wood.",
-          "illustration": "Dozens of shiny metal needles scattered across a hardwood floor.",
-          "visual": "needles on wood"
+          "text": "The procedure targeted boys around eight to ten years of age.",
+          "illustration": "An old pair of child leather shoes on a wooden floor.",
+          "visual": "vintage child shoes"
         },
         {
-          "text": "Remarkably, tiny rock ants apply this exact algorithm in the wild.",
-          "illustration": "A tiny rock ant walking across a light-colored wooden surface.",
-          "visual": "ant on wood"
+          "text": "Recovery from the harsh operation took about two weeks.",
+          "illustration": "A narrow cot bed inside a quiet stone chamber.",
+          "visual": "historic hospital bed"
         },
         {
-          "text": "The insects use this geometry to estimate the size of potential nests.",
-          "illustration": "Several rock ants inspecting a hollow crevice in a tree trunk.",
-          "visual": "ants near nest"
+          "text": "Their unique anatomy allowed them to retain a prepubescent vocal range into adulthood.",
+          "illustration": "A golden sheet music book opened on a wooden stand.",
+          "visual": "antique sheet music"
         },
         {
-          "text": "These ants used probability long before humans wrote down the equations.",
-          "illustration": "A colony of ants crawling near an open historical mathematics book.",
-          "visual": "ants walking wood"
+          "text": "Audiences were captivated by the rare soprano sound produced by adult bodies.",
+          "illustration": "An empty velvet stage curtain glowing under warm spotlights.",
+          "visual": "red velvet curtain"
         },
         {
-          "text": "Dropping a tiny needle onto wooden planks can calculate a famous number. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A single steel needle dropping through the air toward wooden planks.",
-          "visual": "needle falling surface"
+          "text": "This extreme practice finally faded away by the late eighteenth century.",
+          "illustration": "An old stone building exterior fading into deep shadows.",
+          "visual": "historic stone building"
+        },
+        {
+          "text": "These boys traded their natural growth for a haunting musical legacy. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A single golden microphone standing on an empty stage.",
+          "visual": "vintage microphone stage"
         }
       ],
-      "comment_question": "What do you think is the strangest way nature uses mathematics?",
+      "comment_question": "What are your thoughts on the lengths artists went to for their music in the past?",
       "source": {
-        "topic": "Buffon's needle problem",
-        "article": "Buffon's needle problem",
-        "url": "https://en.wikipedia.org/wiki/Buffon%27s_needle_problem"
+        "topic": "The Castrato",
+        "article": "Castrato",
+        "url": "https://en.wikipedia.org/wiki/Castrato"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796129079.7969503
+    "created": 1796150539.1632488
   }
 }
