@@ -54,9 +54,10 @@
     "Macropinna microstoma",
     "Möbius strip",
     "Dido",
-    "Reuleaux triangle"
+    "Reuleaux triangle",
+    "Phineas Gage"
   ],
-  "last_publish_at": "2026-12-02T01:00:00Z",
+  "last_publish_at": "2026-12-02T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -490,91 +491,95 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Where else do you think a constant-width shape could be useful in everyday design?"
+    },
+    {
+      "id": "iOYCv7uH-vM",
+      "topic": "Phineas Gage",
+      "article": "Phineas Gage",
+      "url": "https://en.wikipedia.org/wiki/Phineas_Gage",
+      "publish_at": "2026-12-02T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What part of human personality do you think is most tied to the physical brain"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 1
+    "count": 2
   },
   "fliki_pending": {
-    "file_id": "6b0e63882b44bb6aa58f5ceb",
+    "file_id": "6b0ebec60c757f4d5fcbe8b0",
     "story": {
-      "source_index": 2,
-      "hook_text": "An iron rod shot through his head",
-      "title": "The Man Who Survived an Iron Rod Through His Brain",
+      "source_index": 3,
+      "hook_text": "Dropping needles can calculate pi",
+      "title": "How Dropping Needles Calculates Pi",
       "hashtags": [
         "#shorts",
         "#facts",
-        "#neurology",
-        "#history"
+        "#math"
       ],
       "scenes": [
         {
-          "text": "An iron rod shot straight through his head.",
-          "illustration": "A heavy metal rod piercing a dark medical diagram of a skull.",
-          "visual": "metal iron rod"
+          "text": "Dropping a tiny needle onto wooden planks can calculate a famous number.",
+          "illustration": "A polished sewing needle resting across two light wooden floorboards.",
+          "visual": "needle on wood"
         },
         {
-          "text": "His name was Phineas Gage.",
-          "illustration": "An old sepia portrait of a rugged 19th-century railway worker holding a tamping iron.",
-          "visual": "historical portrait man"
+          "text": "This geometric puzzle is Buffon's needle problem.",
+          "illustration": "An antique handwritten geometry manuscript covered in line diagrams.",
+          "visual": "vintage math diagram"
         },
         {
-          "text": "He worked as a railway construction foreman.",
-          "illustration": "Workers laying railway tracks through a rugged mountain landscape.",
-          "visual": "railway construction workers"
+          "text": "An eighteenth-century scholar imagined needles falling across evenly spaced floorboards.",
+          "illustration": "An eighteenth-century study with wooden floorboards and scattered needles.",
+          "visual": "antique study floor"
         },
         {
-          "text": "An accidental explosion launched the heavy metal bar.",
-          "illustration": "A sudden bright burst of dynamite smoke on a rocky hillside.",
-          "visual": "rock explosion smoke"
+          "text": "The chance of a needle crossing a seam reveals the number pi.",
+          "illustration": "A glowing Greek letter pi carved into parallel wooden planks.",
+          "visual": "wooden floor plank"
         },
         {
-          "text": "The tool destroyed much of his left frontal lobe.",
-          "illustration": "An anatomical model highlighting the front section of the brain.",
-          "visual": "brain frontal lobe"
+          "text": "This constant appears because falling needles can spin in any full rotation.",
+          "illustration": "A metal needle spinning in a circle above wooden lines.",
+          "visual": "spinning compass needle"
         },
         {
-          "text": "Miraculously, he survived the catastrophic injury.",
-          "illustration": "A solitary figure walking away down an old dirt path.",
-          "visual": "man walking path"
+          "text": "People can approximate pi simply by scattering needles across wood.",
+          "illustration": "Dozens of shiny metal needles scattered across a hardwood floor.",
+          "visual": "needles on wood"
         },
         {
-          "text": "Yet his personality shifted in profound ways.",
-          "illustration": "A shifting shadow cast against a rustic wooden wall.",
-          "visual": "shadow on wall"
+          "text": "Remarkably, tiny rock ants apply this exact algorithm in the wild.",
+          "illustration": "A tiny rock ant walking across a light-colored wooden surface.",
+          "visual": "ant on wood"
         },
         {
-          "text": "Friends remarked that he was no longer the same man.",
-          "illustration": "Two silhouette figures standing apart under a grey sky.",
-          "visual": "silhouettes standing apart"
+          "text": "The insects use this geometry to estimate the size of potential nests.",
+          "illustration": "Several rock ants inspecting a hollow crevice in a tree trunk.",
+          "visual": "ants near nest"
         },
         {
-          "text": "The case sparked intense debate about the human mind.",
-          "illustration": "Old medical books opened on a dark wooden desk.",
-          "visual": "vintage medical books"
+          "text": "These ants used probability long before humans wrote down the equations.",
+          "illustration": "A colony of ants crawling near an open historical mathematics book.",
+          "visual": "ants walking wood"
         },
         {
-          "text": "It revealed how specific brain regions shape our identity.",
-          "illustration": "A glowing neural network mapped across a dark background.",
-          "visual": "neural network brain"
-        },
-        {
-          "text": "An iron rod completely altered who he was. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A rusty metal rod lying abandoned on rocky soil.",
-          "visual": "rusty iron rod"
+          "text": "Dropping a tiny needle onto wooden planks can calculate a famous number. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A single steel needle dropping through the air toward wooden planks.",
+          "visual": "needle falling surface"
         }
       ],
-      "comment_question": "What part of human personality do you think is most tied to the physical brain",
+      "comment_question": "What do you think is the strangest way nature uses mathematics?",
       "source": {
-        "topic": "Phineas Gage",
-        "article": "Phineas Gage",
-        "url": "https://en.wikipedia.org/wiki/Phineas_Gage"
+        "topic": "Buffon's needle problem",
+        "article": "Buffon's needle problem",
+        "url": "https://en.wikipedia.org/wiki/Buffon%27s_needle_problem"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796105500.5919743
+    "created": 1796129079.7969503
   }
 }
