@@ -289,9 +289,83 @@
     }
   ],
   "fliki_usage": {
-    "month": "2026-11",
-    "count": 24
+    "month": "2026-12",
+    "count": 1
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b0e677c431f29207c970053",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Güneş ışığıyla yanan Roma gemileri",
+      "title": "Arkhimedes'in Kayıp Ateş Silahı",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#bilim",
+        "#antikçağ"
+      ],
+      "scenes": [
+        {
+          "text": "Roma donanması Sicilya kıyılarına doğru ilerliyordu.",
+          "illustration": "Ancient Roman war galleys sailing on a calm blue sea toward a distant rocky coast",
+          "visual": "roman ships sea"
+        },
+        {
+          "text": "Surların arkasında büyük bir sır saklanıyordu.",
+          "illustration": "Ancient stone fortress walls overlooking the sea under a bright sunny sky",
+          "visual": "ancient stone fortress"
+        },
+        {
+          "text": "Bu dahi adam Arkhimedes'ti.",
+          "illustration": "An ancient Greek scholar looking intently at a parchment scroll in a stone workshop",
+          "visual": "ancient Greek scholar"
+        },
+        {
+          "text": "Devasa dev aynalar ellerinde parlıyordu.",
+          "illustration": "Large polished bronze mirrors catching the bright rays of the sun",
+          "visual": "polished bronze mirrors"
+        },
+        {
+          "text": "Güneş ışınları tek bir noktada toplandı.",
+          "illustration": "Concentrated beams of sunlight focusing intensely onto a single wooden surface",
+          "visual": "sunlight rays focusing"
+        },
+        {
+          "text": "Ahşap gemiler birdenbire alev aldı.",
+          "illustration": "An ancient wooden warship catching fire with thick smoke rising into the air",
+          "visual": "burning wooden ship"
+        },
+        {
+          "text": "Roma askerleri neye uğradığını şaşırdı.",
+          "illustration": "Confused ancient soldiers on a burning deck reacting in sudden panic",
+          "visual": "confused ancient soldiers"
+        },
+        {
+          "text": "Hiçbir yazılı eserde bu gizli silah yer almadı.",
+          "illustration": "An old blank parchment scroll resting on a wooden desk with a quill",
+          "visual": "blank parchment scroll"
+        },
+        {
+          "text": "Aradan yüzyıllar geçti ama o ateş hep merak edildi.",
+          "illustration": "Sunlight piercing through ancient stone ruins casting long dramatic shadows",
+          "visual": "ancient stone ruins"
+        },
+        {
+          "text": "Güneş ışığıyla yanan Roma gemileri tarihe kazındı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Bright sun shining down on the calm sea where ancient ships once sailed",
+          "visual": "sun shining sea"
+        }
+      ],
+      "comment_question": "Sizce böyle devasa bir güneş silahı gerçekten yapılmış olabilir mi",
+      "source": {
+        "topic": "Archimedes' heat ray",
+        "article": "Archimedes' heat ray",
+        "url": "https://en.wikipedia.org/wiki/Archimedes%27_heat_ray"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796106833.5184128
+  },
   "oncelikli": []
 }
