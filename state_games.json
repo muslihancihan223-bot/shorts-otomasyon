@@ -1,7 +1,8 @@
 {
  "used": [
   "piece-of-cake-merge--bake",
-  "tb-world"
+  "tb-world",
+  "mahjong-classic"
  ],
  "skipped": [],
  "uploads": [
@@ -18,7 +19,15 @@
    "slug": "tb-world",
    "title": "TB World: Creative Customization Game",
    "link": "https://hemen-oyna.com/en/game/tb-world/?src=yt-games",
-   "publish_at": "2026-12-01T18:00:00Z"
+   "publish_at": "2026-12-01T18:00:00Z",
+   "commented": true
+  },
+  {
+   "id": "dKPblIlkrcs",
+   "slug": "mahjong-classic",
+   "title": "Mahjong Classic: Solitaire Puzzle Game",
+   "link": "https://hemen-oyna.com/en/game/mahjong-classic/?src=yt-games",
+   "publish_at": "2026-12-02T18:00:00Z"
   }
  ]
 }
