@@ -57,9 +57,10 @@
     "Reuleaux triangle",
     "Phineas Gage",
     "Buffon's needle problem",
-    "The Castrato"
+    "The Castrato",
+    "The Treachery of Images"
   ],
-  "last_publish_at": "2026-12-03T18:00:00Z",
+  "last_publish_at": "2026-12-04T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -523,6 +524,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What are your thoughts on the lengths artists went to for their music in the past?"
+    },
+    {
+      "id": "sPHV8VXekc8",
+      "topic": "The Treachery of Images",
+      "article": "The Treachery of Images",
+      "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+      "publish_at": "2026-12-04T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What other everyday objects would make for a confusing surrealist painting"
     }
   ],
   "oncelikli": [],
@@ -530,83 +541,5 @@
     "month": "2026-12",
     "count": 4
   },
-  "fliki_pending": {
-    "file_id": "6b0f657210ae32876d5ea5a2",
-    "story": {
-      "source_index": 0,
-      "hook_text": "Is this famous painting a lie?",
-      "title": "Why This Famous Painting Is Not A Pipe",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#art"
-      ],
-      "scenes": [
-        {
-          "text": "This famous artwork shows a simple object you might load with tobacco.",
-          "illustration": "An oil painting of a single tobacco pipe against a plain background",
-          "visual": "tobacco pipe painting"
-        },
-        {
-          "text": "The creation is titled The Treachery of Images.",
-          "illustration": "A museum gallery wall displaying a surrealist painting in a wooden frame",
-          "visual": "surrealist art gallery"
-        },
-        {
-          "text": "Painted by René Magritte in nineteen twenty-nine, it hides a clever trick.",
-          "illustration": "A vintage portrait of a man in a suit looking thoughtfully forward",
-          "visual": "vintage portrait man"
-        },
-        {
-          "text": "Right beneath the object, painted words deliver a strange message.",
-          "illustration": "Close up of handwritten French text on a vintage canvas panel",
-          "visual": "handwritten text canvas"
-        },
-        {
-          "text": "The French sentence declares that this object is actually not a pipe.",
-          "illustration": "An artist pointing a brush toward painted text on a canvas",
-          "visual": "artist painting canvas"
-        },
-        {
-          "text": "Naturally, baffled viewers accused the artist of dishonesty.",
-          "illustration": "An angry museum visitor staring intently at a framed artwork",
-          "visual": "confused museum visitor"
-        },
-        {
-          "text": "Yet the creator defended his logic with a clever point.",
-          "illustration": "A thoughtful thinker holding a wooden pipe in a dim room",
-          "visual": "thinker holding pipe"
-        },
-        {
-          "text": "Could anyone actually pack real tobacco into this painted depiction?",
-          "illustration": "A hand hovering over a flat painted surface representing an object",
-          "visual": "hand touching canvas"
-        },
-        {
-          "text": "It remains merely a representation of the item, not the real thing.",
-          "illustration": "A framed canvas hanging securely on a bright museum wall",
-          "visual": "framed museum painting"
-        },
-        {
-          "text": "If he called it a real pipe, his canvas would be lying.",
-          "illustration": "A painter mixing colors on a wooden palette with a brush",
-          "visual": "painter wooden palette"
-        },
-        {
-          "text": "This famous painting reminds us that this is not a pipe. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A tobacco pipe resting on a wooden table next to a canvas",
-          "visual": "pipe on table"
-        }
-      ],
-      "comment_question": "What other everyday objects would make for a confusing surrealist painting",
-      "source": {
-        "topic": "The Treachery of Images",
-        "article": "The Treachery of Images",
-        "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796171852.9489415
-  }
+  "fliki_pending": null
 }
