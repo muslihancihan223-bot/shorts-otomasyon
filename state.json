@@ -56,9 +56,10 @@
     "Dido",
     "Reuleaux triangle",
     "Phineas Gage",
-    "Buffon's needle problem"
+    "Buffon's needle problem",
+    "The Castrato"
   ],
-  "last_publish_at": "2026-12-03T01:00:00Z",
+  "last_publish_at": "2026-12-03T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -512,90 +513,100 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What do you think is the strangest way nature uses mathematics?"
+    },
+    {
+      "id": "__JEAObTO4U",
+      "topic": "The Castrato",
+      "article": "Castrato",
+      "url": "https://en.wikipedia.org/wiki/Castrato",
+      "publish_at": "2026-12-03T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What are your thoughts on the lengths artists went to for their music in the past?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 3
+    "count": 4
   },
   "fliki_pending": {
-    "file_id": "6b0f12371b4a00a9de8a6a8a",
+    "file_id": "6b0f657210ae32876d5ea5a2",
     "story": {
       "source_index": 0,
-      "hook_text": "Boys traded their voices for eternity.",
-      "title": "The Dark History of the Castrati Singers",
+      "hook_text": "Is this famous painting a lie?",
+      "title": "Why This Famous Painting Is Not A Pipe",
       "hashtags": [
         "#shorts",
-        "#history",
-        "#music"
+        "#facts",
+        "#art"
       ],
       "scenes": [
         {
-          "text": "A chilling medical choice once preserved the highest singing voices of childhood.",
-          "illustration": "A dark historic operating table lit by a single candle.",
-          "visual": "historic operating table"
+          "text": "This famous artwork shows a simple object you might load with tobacco.",
+          "illustration": "An oil painting of a single tobacco pipe against a plain background",
+          "visual": "tobacco pipe painting"
         },
         {
-          "text": "They were known as castrati.",
-          "illustration": "An ornate golden opera house interior under dim lighting.",
-          "visual": "opera house interior"
+          "text": "The creation is titled The Treachery of Images.",
+          "illustration": "A museum gallery wall displaying a surrealist painting in a wooden frame",
+          "visual": "surrealist art gallery"
         },
         {
-          "text": "Healers used opium to sink young boys into a deep slumber.",
-          "illustration": "A glass bottle of dark medicine on a wooden table.",
-          "visual": "vintage medicine bottle"
+          "text": "Painted by René Magritte in nineteen twenty-nine, it hides a clever trick.",
+          "illustration": "A vintage portrait of a man in a suit looking thoughtfully forward",
+          "visual": "vintage portrait man"
         },
         {
-          "text": "The child was placed into a freezing bath of milk or ice.",
-          "illustration": "A stone tub filled with cold steaming liquid in a dark room.",
-          "visual": "stone bathtub water"
+          "text": "Right beneath the object, painted words deliver a strange message.",
+          "illustration": "Close up of handwritten French text on a vintage canvas panel",
+          "visual": "handwritten text canvas"
         },
         {
-          "text": "This drastic method stopped normal puberty from transforming the vocal cords.",
-          "illustration": "A detailed close-up of a vintage medical instrument.",
-          "visual": "vintage medical tool"
+          "text": "The French sentence declares that this object is actually not a pipe.",
+          "illustration": "An artist pointing a brush toward painted text on a canvas",
+          "visual": "artist painting canvas"
         },
         {
-          "text": "The procedure targeted boys around eight to ten years of age.",
-          "illustration": "An old pair of child leather shoes on a wooden floor.",
-          "visual": "vintage child shoes"
+          "text": "Naturally, baffled viewers accused the artist of dishonesty.",
+          "illustration": "An angry museum visitor staring intently at a framed artwork",
+          "visual": "confused museum visitor"
         },
         {
-          "text": "Recovery from the harsh operation took about two weeks.",
-          "illustration": "A narrow cot bed inside a quiet stone chamber.",
-          "visual": "historic hospital bed"
+          "text": "Yet the creator defended his logic with a clever point.",
+          "illustration": "A thoughtful thinker holding a wooden pipe in a dim room",
+          "visual": "thinker holding pipe"
         },
         {
-          "text": "Their unique anatomy allowed them to retain a prepubescent vocal range into adulthood.",
-          "illustration": "A golden sheet music book opened on a wooden stand.",
-          "visual": "antique sheet music"
+          "text": "Could anyone actually pack real tobacco into this painted depiction?",
+          "illustration": "A hand hovering over a flat painted surface representing an object",
+          "visual": "hand touching canvas"
         },
         {
-          "text": "Audiences were captivated by the rare soprano sound produced by adult bodies.",
-          "illustration": "An empty velvet stage curtain glowing under warm spotlights.",
-          "visual": "red velvet curtain"
+          "text": "It remains merely a representation of the item, not the real thing.",
+          "illustration": "A framed canvas hanging securely on a bright museum wall",
+          "visual": "framed museum painting"
         },
         {
-          "text": "This extreme practice finally faded away by the late eighteenth century.",
-          "illustration": "An old stone building exterior fading into deep shadows.",
-          "visual": "historic stone building"
+          "text": "If he called it a real pipe, his canvas would be lying.",
+          "illustration": "A painter mixing colors on a wooden palette with a brush",
+          "visual": "painter wooden palette"
         },
         {
-          "text": "These boys traded their natural growth for a haunting musical legacy. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A single golden microphone standing on an empty stage.",
-          "visual": "vintage microphone stage"
+          "text": "This famous painting reminds us that this is not a pipe. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A tobacco pipe resting on a wooden table next to a canvas",
+          "visual": "pipe on table"
         }
       ],
-      "comment_question": "What are your thoughts on the lengths artists went to for their music in the past?",
+      "comment_question": "What other everyday objects would make for a confusing surrealist painting",
       "source": {
-        "topic": "The Castrato",
-        "article": "Castrato",
-        "url": "https://en.wikipedia.org/wiki/Castrato"
+        "topic": "The Treachery of Images",
+        "article": "The Treachery of Images",
+        "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796150539.1632488
+    "created": 1796171852.9489415
   }
 }
