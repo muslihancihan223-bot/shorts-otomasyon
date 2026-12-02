@@ -301,8 +301,82 @@
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 1
+    "count": 2
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b0f68e600e84c77fb93dae1",
+    "story": {
+      "source_index": 3,
+      "hook_text": "Yüz metrelik antik fener nasıl yok oldu",
+      "title": "Antik Dünyanın Dev Feneri: İskenderiye",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#antikdünya",
+        "#mısır"
+      ],
+      "scenes": [
+        {
+          "text": "Gece karanlığında denizcilerin yolunu bulan dev bir yapı yükseliyordu.",
+          "illustration": "A massive ancient stone lighthouse glowing with a warm fire at night by a dark sea.",
+          "visual": "ancient stone lighthouse"
+        },
+        {
+          "text": "Adı İskenderiye Feneri idi.",
+          "illustration": "A towering stone monument standing proudly against a starry coastal sky.",
+          "visual": "tall ancient monument"
+        },
+        {
+          "text": "Antik dünyanın yedi harikasından biri olarak göğe uzanıyordu.",
+          "illustration": "A gigantic classical tower viewed from below against bright clouds.",
+          "visual": "ancient wonder tower"
+        },
+        {
+          "text": "Mısır Krallığı döneminde devasa taşlarla inşa edilmişti.",
+          "illustration": "Ancient Egyptian workers placing massive limestone blocks under the sun.",
+          "visual": "ancient stone construction"
+        },
+        {
+          "text": "Yaklaşık yüz metre yüksekliğiyle dönemin en büyük yapılarından biriydi.",
+          "illustration": "An immense stone lighthouse towering high above ancient harbor walls.",
+          "visual": "massive ancient structure"
+        },
+        {
+          "text": "Ancak yer sarsıntıları bu görkemli devi durmaksızın sarstı.",
+          "illustration": "Large stone blocks cracking during a powerful tremor on a rocky coast.",
+          "visual": "earthquake ruins rubble"
+        },
+        {
+          "text": "Üç büyük deprem binayı yavaşça yıktı ve terk edilmiş bir harabeye çevirdi.",
+          "illustration": "A crumbling classical stone tower showing major structural damage.",
+          "visual": "crumbling stone ruin"
+        },
+        {
+          "text": "Kalan son taşlar ise yeni bir kalenin yapımında kullanıldı.",
+          "illustration": "Ancient stone blocks being moved near a medieval coastal fortress.",
+          "visual": "ancient stone wall"
+        },
+        {
+          "text": "Yıllar sonra dalgıçlar limanın suları altında kayıp kalıntıları buldu.",
+          "illustration": "Underwater archaeologists examining ancient carved stones on the ocean bottom.",
+          "visual": "underwater ancient ruins"
+        },
+        {
+          "text": "Denizcilerin yolunu aydınlatan o dev fenerden geriye sadece su altındaki izler kaldı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Sunlight piercing through blue ocean water onto ancient stone blocks.",
+          "visual": "sunken ancient stones"
+        }
+      ],
+      "comment_question": "Sizce antik dünyanın yedi harikasından hangisini bugün görmek isterdiniz",
+      "source": {
+        "topic": "Lighthouse of Alexandria",
+        "article": "Lighthouse of Alexandria",
+        "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796172735.627053
+  },
   "oncelikli": []
 }
