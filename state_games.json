@@ -2,7 +2,8 @@
  "used": [
   "piece-of-cake-merge--bake",
   "tb-world",
-  "mahjong-classic"
+  "mahjong-classic",
+  "plants-vs-zombies-fusion-edition"
  ],
  "skipped": [],
  "uploads": [
@@ -28,6 +29,13 @@
    "title": "Mahjong Classic: Solitaire Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/mahjong-classic/?src=yt-games",
    "publish_at": "2026-12-02T18:00:00Z"
+  },
+  {
+   "id": "hgdEHtQ_TFI",
+   "slug": "plants-vs-zombies-fusion-edition",
+   "title": "PVZ Fusion Cheats",
+   "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-edition/?src=yt-games",
+   "publish_at": "2026-12-03T18:00:00Z"
   }
  ]
 }
