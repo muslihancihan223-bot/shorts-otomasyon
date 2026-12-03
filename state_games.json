@@ -3,7 +3,8 @@
   "piece-of-cake-merge--bake",
   "tb-world",
   "mahjong-classic",
-  "plants-vs-zombies-fusion-edition"
+  "plants-vs-zombies-fusion-edition",
+  "hidden-object-clues-and-mysteries"
  ],
  "skipped": [],
  "uploads": [
@@ -28,7 +29,8 @@
    "slug": "mahjong-classic",
    "title": "Mahjong Classic: Solitaire Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/mahjong-classic/?src=yt-games",
-   "publish_at": "2026-12-02T18:00:00Z"
+   "publish_at": "2026-12-02T18:00:00Z",
+   "commented": true
   },
   {
    "id": "hgdEHtQ_TFI",
@@ -36,6 +38,13 @@
    "title": "PVZ Fusion Cheats",
    "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-edition/?src=yt-games",
    "publish_at": "2026-12-03T18:00:00Z"
+  },
+  {
+   "id": "qPAMtctmyhA",
+   "slug": "hidden-object-clues-and-mysteries",
+   "title": "Hidden Object: Clues and Mysteries - Free Online Game",
+   "link": "https://hemen-oyna.com/en/game/hidden-object-clues-and-mysteries/?src=yt-games",
+   "publish_at": "2026-12-04T18:00:00Z"
   }
  ]
 }
