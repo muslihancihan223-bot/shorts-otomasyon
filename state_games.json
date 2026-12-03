@@ -4,7 +4,8 @@
   "tb-world",
   "mahjong-classic",
   "plants-vs-zombies-fusion-edition",
-  "hidden-object-clues-and-mysteries"
+  "hidden-object-clues-and-mysteries",
+  "deadly-descent"
  ],
  "skipped": [],
  "uploads": [
@@ -37,7 +38,8 @@
    "slug": "plants-vs-zombies-fusion-edition",
    "title": "PVZ Fusion Cheats",
    "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-edition/?src=yt-games",
-   "publish_at": "2026-12-03T18:00:00Z"
+   "publish_at": "2026-12-03T18:00:00Z",
+   "commented": true
   },
   {
    "id": "qPAMtctmyhA",
@@ -45,6 +47,13 @@
    "title": "Hidden Object: Clues and Mysteries - Free Online Game",
    "link": "https://hemen-oyna.com/en/game/hidden-object-clues-and-mysteries/?src=yt-games",
    "publish_at": "2026-12-04T18:00:00Z"
+  },
+  {
+   "id": "K6u81EoKsgc",
+   "slug": "deadly-descent",
+   "title": "Deadly Descent Driving Simulator",
+   "link": "https://hemen-oyna.com/en/game/deadly-descent/?src=yt-games",
+   "publish_at": "2026-12-05T18:00:00Z"
   }
  ]
 }
