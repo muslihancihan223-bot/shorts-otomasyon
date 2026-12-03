@@ -312,8 +312,88 @@
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 2
+    "count": 3
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b10d3e3544515fccc955d10",
+    "story": {
+      "source_index": 0,
+      "hook_text": "Karanlık bir ölümden doğan kanatlı at",
+      "title": "Tanrıların Yıldırımını Taşıyan Kanatlı At: Pegasus",
+      "hashtags": [
+        "#shorts",
+        "#mitoloji",
+        "#yunanmitolojisi",
+        "#efsane",
+        "#tarih"
+      ],
+      "scenes": [
+        {
+          "text": "Antik çağlarda gökyüzünde süzülen gizemli bir kanatlı at vardı.",
+          "illustration": "A majestic white winged horse soaring high through dramatic golden hour clouds in an ancient sky.",
+          "visual": "winged horse flying"
+        },
+        {
+          "text": "Onun adı Pegasus idi.",
+          "illustration": "A close-up of a magnificent white stallion with large feathered wings standing on a high mountain peak.",
+          "visual": "white stallion peak"
+        },
+        {
+          "text": "Bu görkemli varlık normal bir şekilde dünyaya gelmemişti.",
+          "illustration": "A dramatic burst of magical light and dark swirling mist over ancient rocky ground.",
+          "visual": "magical light burst"
+        },
+        {
+          "text": "Medusa'nın dökülen kanından karanlık bir gecede doğmuştu.",
+          "illustration": "Glowing droplets falling onto dark earth and transforming into a bright spark of life.",
+          "visual": "glowing drops earth"
+        },
+        {
+          "text": "Dağlarda toynaklarıyla vurduğu yerden şifalı sular fışkırıyordu.",
+          "illustration": "A clear blue natural fountain springing out of solid grey mountain rocks.",
+          "visual": "mountain spring water"
+        },
+        {
+          "text": "Yunan kahramanı Bellerophon onu su kenarında yakaladı.",
+          "illustration": "An ancient Greek hero standing next to a magnificent winged horse near a stone fountain.",
+          "visual": "hero and horse"
+        },
+        {
+          "text": "İkisi birlikte korkunç canavar Chimera'nın karşısına çıktı.",
+          "illustration": "A ferocious multi-headed fire-breathing monster roaring in a rocky canyon.",
+          "visual": "fire monster canyon"
+        },
+        {
+          "text": "Sırtına binen süvarisiyle birlikte pek çok zafer kazandı.",
+          "illustration": "A winged horse flying swiftly above rugged mountains under a cloudy sky.",
+          "visual": "flying horse mountains"
+        },
+        {
+          "text": "Zamanı geldiğinde Olympos'un yüksek tepelerine doğru kanat açtı.",
+          "illustration": "A winged horse ascending towards a magnificent ancient temple bathed in divine light.",
+          "visual": "temple in clouds"
+        },
+        {
+          "text": "Zeus ona gök gürültüsünü ve yıldırımları taşıma görevi verdi.",
+          "illustration": "A powerful divine hand holding crackling lightning bolts in the dark sky.",
+          "visual": "lightning bolt hand"
+        },
+        {
+          "text": "Sonunda gökyüzünde parlayan ölümsüz bir takımyıldız haline geldi. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A glowing constellation of a winged horse shining brightly in the deep dark night sky.",
+          "visual": "constellation night sky"
+        }
+      ],
+      "comment_question": "Sizce Pegasus'un gökyüzüne ulaşma çabası büyük bir cesaret miydi yoksa kibir mi",
+      "source": {
+        "topic": "Pegasus",
+        "article": "Pegasus",
+        "url": "https://en.wikipedia.org/wiki/Pegasus"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796265654.1315856
+  },
   "oncelikli": []
 }
