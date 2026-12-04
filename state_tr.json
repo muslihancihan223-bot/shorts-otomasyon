@@ -58,9 +58,10 @@
     "Ammit",
     "Archimedes' heat ray",
     "Lighthouse of Alexandria",
-    "Pegasus"
+    "Pegasus",
+    "Zenobia"
   ],
-  "last_publish_at": "2026-12-04T17:00:00Z",
+  "last_publish_at": "2026-12-05T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -319,86 +320,22 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Sizce Pegasus'un gökyüzüne ulaşma çabası büyük bir cesaret miydi yoksa kibir mi"
+    },
+    {
+      "id": "JWJjMoXGBuA",
+      "topic": "Zenobia",
+      "article": "Zenobia",
+      "url": "https://en.wikipedia.org/wiki/Zenobia",
+      "publish_at": "2026-12-05T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Zenobya'nın Roma karşısındaki en büyük hatası sizce neydi?"
     }
   ],
   "fliki_usage": {
     "month": "2026-12",
     "count": 4
   },
-  "fliki_pending": {
-    "file_id": "6b120e57c8014f456822a57c",
-    "story": {
-      "source_index": 2,
-      "hook_text": "Roma'ya Başkaldıran Çöl Kraliçesi",
-      "title": "Roma'yı Titreten Çöl Kraliçesi Zenobya",
-      "hashtags": [
-        "#tarih",
-        "#antikçağ",
-        "#efsaneler",
-        "#shorts"
-      ],
-      "scenes": [
-        {
-          "text": "Suriye çöllerinden çıkan bir kadın, koca Roma topraklarını fethetti.",
-          "illustration": "An ancient desert queen in flowing silk robes standing proudly before sand dunes and stone columns.",
-          "visual": "ancient desert ruins"
-        },
-        {
-          "text": "Bu cesur hükümdar Zenobya'ydı.",
-          "illustration": "A royal queen wearing an ornate ancient crown looking determined inside an Arabian palace.",
-          "visual": "palmyra ancient city"
-        },
-        {
-          "text": "Eşinin öldürülmesinden sonra Palmira tahtını oğlu adına devraldı.",
-          "illustration": "A queen seated on an ornate golden stone throne holding a royal scepter.",
-          "visual": "ancient royal throne"
-        },
-        {
-          "text": "Ordularıyla güneye inerek Roma denetimindeki zengin Mısır'ı ele geçirdi.",
-          "illustration": "Ancient warriors marching past Egyptian palm trees and stone temples.",
-          "visual": "ancient egyptian temple"
-        },
-        {
-          "text": "Hâkimiyeti Orta Anadolu'daki Ankara'dan Yukarı Mısır'a kadar uzandı.",
-          "illustration": "An ancient parchment map spread on stone showing the expanse from Anatolia to Egypt.",
-          "visual": "ancient map scroll"
-        },
-        {
-          "text": "Roma İmparatoru Aurelianus üzerine yürüyünce, Zenobya tam bağımsızlık ilan etti.",
-          "illustration": "Roman legions with crimson shields and bronze armor advancing through desert sands.",
-          "visual": "roman legion soldiers"
-        },
-        {
-          "text": "Oğlunu imparator yaptı, kendisini de resmen imparatoriçe ilan etti.",
-          "illustration": "A magnificent royal court where a woman receives a golden imperial crown.",
-          "visual": "ancient royal ceremony"
-        },
-        {
-          "text": "Kanlı savaşların sonunda başkenti kuşatıldı ve esir alındı.",
-          "illustration": "Towering ancient stone city walls besieged by soldiers with smoke rising.",
-          "visual": "ancient fortress ruins"
-        },
-        {
-          "text": "Aurelianus onu Roma'ya sürgün etti, ömrü orada bitti.",
-          "illustration": "A lone noble woman looking out over the marble monuments and arches of ancient Rome.",
-          "visual": "ancient rome colosseum"
-        },
-        {
-          "text": "Suriye çöllerinden çıkan kadın, fethettiği Roma'nın kalbinde hayata veda etti. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "Silhouetted desert arches of Palmyra glowing under a majestic sunset sky.",
-          "visual": "palmyra desert sunset"
-        }
-      ],
-      "comment_question": "Zenobya'nın Roma karşısındaki en büyük hatası sizce neydi?",
-      "source": {
-        "topic": "Zenobia",
-        "article": "Zenobia",
-        "url": "https://en.wikipedia.org/wiki/Zenobia"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796346158.7703388
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
