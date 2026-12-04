@@ -5,7 +5,8 @@
   "mahjong-classic",
   "plants-vs-zombies-fusion-edition",
   "hidden-object-clues-and-mysteries",
-  "deadly-descent"
+  "deadly-descent",
+  "good-sort-master"
  ],
  "skipped": [],
  "uploads": [
@@ -46,7 +47,8 @@
    "slug": "hidden-object-clues-and-mysteries",
    "title": "Hidden Object: Clues and Mysteries - Free Online Game",
    "link": "https://hemen-oyna.com/en/game/hidden-object-clues-and-mysteries/?src=yt-games",
-   "publish_at": "2026-12-04T18:00:00Z"
+   "publish_at": "2026-12-04T18:00:00Z",
+   "commented": true
   },
   {
    "id": "K6u81EoKsgc",
@@ -54,6 +56,13 @@
    "title": "Deadly Descent Driving Simulator",
    "link": "https://hemen-oyna.com/en/game/deadly-descent/?src=yt-games",
    "publish_at": "2026-12-05T18:00:00Z"
+  },
+  {
+   "id": "8jy4PD-5MUk",
+   "slug": "good-sort-master",
+   "title": "Good Sort Master: Triple Match",
+   "link": "https://hemen-oyna.com/en/game/good-sort-master/?src=yt-games",
+   "publish_at": "2026-12-06T18:00:00Z"
   }
  ]
 }
