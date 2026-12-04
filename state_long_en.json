@@ -3,7 +3,8 @@
     "Socotra",
     "Terracotta Army",
     "Adipocere",
-    "Baghdad Battery"
+    "Baghdad Battery",
+    "Chand Baori"
   ],
   "uploads": [
     {
@@ -33,6 +34,13 @@
       "article": "Baghdad Battery",
       "title": "The Mystery of the Ancient Baghdad Battery | Calm History for Sleep",
       "publish_at": "2026-11-30T01:00:00Z"
+    },
+    {
+      "id": "ydu-GmJIsug",
+      "week": "2026-W49",
+      "article": "Chand Baori",
+      "title": "The Ancient Depths of Chand Baori | Calm History for Sleep",
+      "publish_at": "2026-12-07T01:00:00Z"
     }
   ],
   "retired": [
