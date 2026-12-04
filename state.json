@@ -58,9 +58,10 @@
     "Phineas Gage",
     "Buffon's needle problem",
     "The Castrato",
-    "The Treachery of Images"
+    "The Treachery of Images",
+    "Vasa (ship)"
   ],
-  "last_publish_at": "2026-12-04T01:00:00Z",
+  "last_publish_at": "2026-12-04T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -534,87 +535,95 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What other everyday objects would make for a confusing surrealist painting"
+    },
+    {
+      "id": "sWy09M27USM",
+      "topic": "Vasa (ship)",
+      "article": "Vasa (ship)",
+      "url": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+      "publish_at": "2026-12-04T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What would you do if you discovered a three-hundred-year-old warship?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 5
+    "count": 6
   },
   "fliki_pending": {
-    "file_id": "6b1209e7094b94d6b49bce5e",
+    "file_id": "6b121362e9761d51ab711e41",
     "story": {
-      "source_index": 0,
-      "hook_text": "The Warship That Sank on Day One",
-      "title": "The Tragic Maiden Voyage of Sweden's Warship Vasa",
+      "source_index": 4,
+      "hook_text": "Its famous title is a total misnomer.",
+      "title": "The Surprising Truth About The Night Watch",
       "hashtags": [
         "#shorts",
-        "#facts",
         "#history",
-        "#vasa",
-        "#oddorigins"
+        "#art"
       ],
       "scenes": [
         {
-          "text": "A Swedish king ordered the most ambitious warship of his era.",
-          "illustration": "A seventeenth-century monarch standing by architectural plans of a towering wooden galleon.",
-          "visual": "royal king wooden warship"
+          "text": "This iconic masterpiece is universally known by a very misleading name.",
+          "illustration": "A massive historic Dutch painting glowing under gallery lights",
+          "visual": "dark art painting"
         },
         {
-          "text": "Her name was Vasa.",
-          "illustration": "A majestic three-masted wooden warship floating beside a busy seventeenth-century dock.",
-          "visual": "seventeenth century warship"
+          "text": "It is officially called The Night Watch.",
+          "illustration": "A grand seventeenth century painting hanging on a museum wall",
+          "visual": "museum gallery wall"
         },
         {
-          "text": "Builders covered the massive wooden hull with ornate royal decorations.",
-          "illustration": "Carved wooden figures and gilded trim adorning the towering stern of a wooden vessel.",
-          "visual": "ornate ship carvings"
+          "text": "Rembrandt created this giant canvas during the Dutch Golden Age.",
+          "illustration": "An old painter working carefully on a very large canvas",
+          "visual": "painter canvas"
         },
         {
-          "text": "Stockholm foundries cast bronze cannons specifically for her wooden decks.",
-          "illustration": "Heavy polished bronze cannons aligned along the open gun deck of a warship.",
-          "visual": "historic bronze cannon"
+          "text": "The massive artwork depicts a civic militia company moving out.",
+          "illustration": "A group of historical guards preparing to march outdoors",
+          "visual": "militia marching outdoors"
         },
         {
-          "text": "In August sixteen twenty-eight, the grand warship began her maiden voyage.",
-          "illustration": "A grand warship unfurling tall canvas sails as crowds watch from the shoreline.",
-          "visual": "tall ship sailing"
+          "text": "A captain dressed in black leads the company forward.",
+          "illustration": "A military captain in a dark coat holding a red sash",
+          "visual": "historical portrait captain"
         },
         {
-          "text": "The vessel sailed barely thirteen hundred meters before sinking beneath the waves.",
-          "illustration": "A massive wooden ship listing heavily to one side as seawater rushes over the deck.",
-          "visual": "sinking wooden ship"
+          "text": "A lieutenant stands right beside him dressed in striking yellow.",
+          "illustration": "A military figure in a bright yellow coat with a white sash",
+          "visual": "historical yellow coat"
         },
         {
-          "text": "Seventeenth-century crews salvaged her valuable bronze cannons from the harbor.",
-          "illustration": "Early salvagers using ropes and wooden barges to haul a bronze cannon from the water.",
-          "visual": "vintage diving salvage"
+          "text": "The huge group portrait is energized by intense light and shadow.",
+          "illustration": "Strong shafts of dramatic light hitting figures in an old painting",
+          "visual": "light and shadow"
         },
         {
-          "text": "The dark seabed hid the wooden hull for three hundred thirty-three years.",
-          "illustration": "A preserved wooden shipwreck resting half-buried in dark silt on the cold ocean floor.",
-          "visual": "underwater shipwreck seabed"
+          "text": "Yet this famous title is actually a complete misnomer.",
+          "illustration": "A close up of bright golden figures in a historic painting",
+          "visual": "painting close up"
         },
         {
-          "text": "Recovery teams raised the intact ship into daylight in nineteen sixty-one.",
-          "illustration": "A giant blackened wooden hull breaking the surface of the harbor water supported by steel pontoons.",
-          "visual": "ship salvage operation"
+          "text": "This legendary group portrait does not depict a nocturnal scene.",
+          "illustration": "Bright daylight illuminating a large historic canvas of guards",
+          "visual": "dramatic shadows"
         },
         {
-          "text": "Over forty-five million museum visitors have marveled at this ambitious warship. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Museum visitors standing on observation balconies viewing the enormous preserved ship indoors.",
-          "visual": "museum historic ship"
+          "text": "This famous painting actually shows a daytime event. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Visitors looking up at a giant glowing masterpiece in a gallery",
+          "visual": "visitors looking art"
         }
       ],
-      "comment_question": "What would you do if you discovered a three-hundred-year-old warship?",
+      "comment_question": "What is your favorite detail hidden inside this massive historic painting?",
       "source": {
-        "topic": "Vasa (ship)",
-        "article": "Vasa (ship)",
-        "url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+        "topic": "The Night Watch",
+        "article": "The Night Watch",
+        "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796345026.4634557
+    "created": 1796347449.1361458
   }
 }
