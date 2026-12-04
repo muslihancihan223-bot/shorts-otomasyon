@@ -1,0 +1,42 @@
+plugins { id "com.android.application" }
+
+def surumKodu = (System.getenv("SURUM_KODU") ?: "10") as int
+def surumAdi = System.getenv("SURUM_ADI") ?: "2.0.0"
+
+android {
+    namespace "com.hemenoyna.app"
+    compileSdk 36
+    defaultConfig {
+        applicationId "com.hemenoyna.app"
+        minSdk 24
+        targetSdk 36
+        versionCode surumKodu
+        versionName surumAdi
+    }
+    signingConfigs {
+        release {
+            if (System.getenv("IMZA_DOSYA")) {
+                storeFile file(System.getenv("IMZA_DOSYA"))
+                storePassword System.getenv("IMZA_SIFRE")
+                keyAlias "hemenoyna"
+                keyPassword System.getenv("IMZA_SIFRE")
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv("IMZA_DOSYA")) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures { buildConfig true }
+}
+
+dependencies {
+    implementation "com.google.android.gms:play-services-ads:24.4.0"
+    implementation "com.google.android.ump:user-messaging-platform:3.2.0"
+}

@@ -1,0 +1,59 @@
+name: HemenOyna Android (kendi oyunlar + AdMob)
+# Kendi oyunlarimizi (assets/) iceren yerel Android uygulamasi. Ayni paket (com.hemenoyna.app) ve
+# ayni yukleme anahtariyla (tokens/hemenoyna-imza.enc) imzalanir; cikti hemenoyna-app-cikti dalina gider.
+on:
+  workflow_dispatch:
+    inputs:
+      surum_kodu:
+        description: "versionCode (her Play yuklemesinde artmali)"
+        default: "10"
+      surum_adi:
+        description: "versionName"
+        default: "2.0.0"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - name: Imza anahtarini ac
+        env:
+          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
+        run: |
+          set -e
+          mkdir -p /tmp/imza && cd /tmp/imza
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass env:CLIENT_SECRET -in $GITHUB_WORKSPACE/tokens/hemenoyna-imza.enc -out b.tgz
+          tar xzf b.tgz && rm -f b.tgz
+          PW=$(cat pw.txt); echo "::add-mask::$PW"
+          echo "IMZA_DOSYA=/tmp/imza/upload.keystore" >> $GITHUB_ENV
+          echo "IMZA_SIFRE=$PW" >> $GITHUB_ENV
+          keytool -list -v -keystore upload.keystore -alias hemenoyna -storepass "$PW" | grep "SHA256:" | head -1
+      - name: Derle (AAB + APK)
+        working-directory: hemenoyna-native
+        env:
+          SURUM_KODU: ${{ inputs.surum_kodu }}
+          SURUM_ADI: ${{ inputs.surum_adi }}
+        run: |
+          set -e
+          test -f app/src/main/assets/index.html
+          gradle --no-daemon :app:bundleRelease :app:assembleRelease
+          ls -la app/build/outputs/bundle/release app/build/outputs/apk/release
+      - name: Ciktiyi kaydet
+        run: |
+          set -e
+          mkdir -p /tmp/out
+          cp hemenoyna-native/app/build/outputs/bundle/release/app-release.aab /tmp/out/hemenoyna.aab
+          cp hemenoyna-native/app/build/outputs/apk/release/app-release.apk /tmp/out/hemenoyna.apk
+          rm -rf /tmp/imza
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git fetch -q origin main && git checkout -q -B hemenoyna-app-cikti
+          git rm -rq --cached . >/dev/null; mkdir -p cikti && cp /tmp/out/hemenoyna.* cikti/
+          git add -f cikti/hemenoyna.aab cikti/hemenoyna.apk
+          git commit -qm "HemenOyna yerel uygulama ${{ inputs.surum_adi }} (${{ inputs.surum_kodu }}) [skip ci]"
+          git push -qf origin hemenoyna-app-cikti

@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Oyununu Yayınla | HemenOyna</title>
+<link rel="stylesheet" href="/originals/og.css">
+<script src="/originals/og.js"></script>
+<style>
+body{overflow-y:auto}
+main{max-width:620px;margin:0 auto;padding:6px 16px 30px}
+h1{font-size:24px;margin:14px 0 6px}h1 i{font-style:normal;color:#ff4fc8}
+p,li{color:#b8bad6;font-size:14px;line-height:1.5}
+ol{padding-left:20px;margin:8px 0 16px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#e8e9f3}
+input,textarea,select{width:100%;background:#1b1d3d;border:1px solid #2c2f5e;border-radius:10px;color:#e8e9f3;padding:11px 12px;font-size:15px;font-family:inherit}
+input:focus,textarea:focus,select:focus{outline:0;border-color:#41f0ff}
+textarea{min-height:90px;resize:vertical}
+.chk{display:flex;gap:9px;align-items:flex-start;margin-top:14px;font-size:13px;color:#b8bad6}.chk input{width:auto;margin-top:3px}
+.og-btn{width:100%;margin-top:18px;padding:14px;font-size:16px}
+.err{color:#ff6b8a;font-size:13px;min-height:18px;margin-top:8px}
+.box{background:#1b1d3d;border:1px solid #2c2f5e;border-radius:14px;padding:12px 14px;margin:14px 0}
+.ok{display:none;text-align:center;padding:30px 0}.ok b{font-size:20px;color:#5bff9b}
+</style></head><body>
+<script>OG.bar(OG.t("Oyununu Yayınla","Publish your game"))</script>
+<main id="m">
+<h1 id="h"></h1>
+<p id="intro"></p>
+<div class="box"><b id="howT"></b><ol id="how"></ol></div>
+<form id="f" novalidate>
+<label for="ad" data-l="Adın / stüdyo adı|Your name / studio"></label><input id="ad" maxlength="80" autocomplete="name">
+<label for="ep" data-l="E-posta|Email"></label><input id="ep" type="email" maxlength="120" autocomplete="email">
+<label for="oy" data-l="Oyunun adı|Game title"></label><input id="oy" maxlength="80">
+<label for="tur" data-l="Tür|Genre"></label>
+<select id="tur"><option>Arcade</option><option data-l="Bulmaca|Puzzle"></option><option data-l="Yarış|Racing"></option><option data-l="Strateji|Strategy"></option><option>.io</option><option data-l="Diğer|Other"></option></select>
+<label for="lnk" data-l="Oyunun oynanabilir linki (itch.io, GitHub Pages vb.)|Playable link (itch.io, GitHub Pages, etc.)"></label><input id="lnk" type="url" maxlength="300" placeholder="https://">
+<label for="ac" data-l="Kısa açıklama ve kontroller|Short description and controls"></label><textarea id="ac" maxlength="1500"></textarea>
+<label class="chk"><input type="checkbox" id="hak"><span data-l="Oyunun bütün hakları bana ait; içinde başkasına ait karakter, müzik ya da görsel yok.|I own all rights to this game; it contains no characters, music or art owned by others."></span></label>
+<label class="chk"><input type="checkbox" id="cocuk"><span data-l="Oyunda şiddet, kumar, yetişkin içerik veya dış reklam/izleme kodu yok.|The game has no violence, gambling, adult content or third-party ad/tracking code."></span></label>
+<div class="err" id="err"></div>
+<button class="og-btn" type="submit" id="gonder"></button>
+<p style="font-size:12px;color:#8a8db0;margin-top:10px" id="not"></p>
+</form>
+</main>
+<div class="ok" id="ok"><b id="okT"></b><p id="okP"></p><a class="og-btn alt" href="/" id="okB" style="display:inline-block;width:auto;text-decoration:none"></a></div>
+<script>
+var T=OG.t;
+document.querySelectorAll("[data-l]").forEach(function(e){var p=e.getAttribute("data-l").split("|");e.textContent=T(p[0],p[1])});
+document.getElementById("h").innerHTML=T("Oyununu <i>HemenOyna</i>'da yayınla","Publish on <i>HemenOyna</i>");
+document.getElementById("intro").textContent=T("HTML5 oyun geliştiricilerine açığız. Oyununu gönder; ekibimiz oynayıp inceler, uygun bulursak HemenOyna uygulamasına ve sitesine ekleriz.","We're open to HTML5 game developers. Send your game; our team plays and reviews it, and if it fits we add it to the HemenOyna app and site.");
+document.getElementById("howT").textContent=T("Nasıl işliyor?","How it works");
+document.getElementById("how").innerHTML=T("<li>Formu doldur, oyununun oynanabilir linkini ekle.</li><li>Oyunu elle inceliyoruz (genelde 7 gün içinde).</li><li>Uygunsa sana e-postayla yazıp gelir paylaşımını ve dosya teslimini konuşuyoruz.</li><li>Oyunun HemenOyna'da yayına giriyor.</li>","<li>Fill in the form with a playable link.</li><li>We review the game by hand (usually within 7 days).</li><li>If it fits, we email you to agree on revenue share and file delivery.</li><li>Your game goes live on HemenOyna.</li>");
+document.getElementById("gonder").textContent=T("Başvuruyu gönder","Send application");
+document.getElementById("not").textContent=T("Gönder'e basınca e-posta uygulaman hazır bir mesajla açılır; göndermen yeterli. Bilgilerin yalnızca başvuruyu değerlendirmek için kullanılır.","Tapping Send opens your email app with a ready message; just send it. Your details are used only to review the application.");
+document.getElementById("okT").textContent=T("Neredeyse tamam!","Almost done!");
+document.getElementById("okP").textContent=T("E-posta uygulamanda açılan mesajı gönder. İnceleyip sana dönüş yapacağız.","Send the message that opened in your email app. We'll review it and get back to you.");
+document.getElementById("okB").textContent=T("Oyunlara dön","Back to games");
+function v(id){return document.getElementById(id).value.trim()}
+document.getElementById("f").onsubmit=function(e){
+ e.preventDefault();var err=document.getElementById("err");err.textContent="";
+ if(!v("ad")||!v("oy")){err.textContent=T("Adını ve oyunun adını yaz.","Enter your name and the game title.");return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("ep"))){err.textContent=T("Geçerli bir e-posta yaz.","Enter a valid email.");return}
+ if(!/^https?:\/\/\S+\.\S+/.test(v("lnk"))){err.textContent=T("Oyunun linki https:// ile başlamalı.","The game link must start with https://.");return}
+ if(!document.getElementById("hak").checked||!document.getElementById("cocuk").checked){err.textContent=T("İki onay kutusunu da işaretle.","Tick both boxes.");return}
+ var body="Geliştirici / Developer: "+v("ad")+"\nE-posta: "+v("ep")+"\nOyun / Game: "+v("oy")+"\nTür / Genre: "+v("tur")+"\nLink: "+v("lnk")+"\n\nAçıklama / Description:\n"+v("ac")+"\n\n[x] Haklar bana ait / I own the rights\n[x] Şiddet, kumar, dış reklam yok / No violence, gambling, third-party ads\n\n(HemenOyna Android başvuru formu)";
+ var url="mailto:muslihancihan223@gmail.com?subject="+encodeURIComponent("HemenOyna oyun başvurusu: "+v("oy"))+"&body="+encodeURIComponent(body);
+ try{HOAppNative.eposta(url)}catch(x){location.href=url}
+ document.getElementById("m").style.display="none";document.getElementById("ok").style.display="block";
+};
+</script>
+</body></html>
