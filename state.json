@@ -539,7 +539,82 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 4
+    "count": 5
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b1209e7094b94d6b49bce5e",
+    "story": {
+      "source_index": 0,
+      "hook_text": "The Warship That Sank on Day One",
+      "title": "The Tragic Maiden Voyage of Sweden's Warship Vasa",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#vasa",
+        "#oddorigins"
+      ],
+      "scenes": [
+        {
+          "text": "A Swedish king ordered the most ambitious warship of his era.",
+          "illustration": "A seventeenth-century monarch standing by architectural plans of a towering wooden galleon.",
+          "visual": "royal king wooden warship"
+        },
+        {
+          "text": "Her name was Vasa.",
+          "illustration": "A majestic three-masted wooden warship floating beside a busy seventeenth-century dock.",
+          "visual": "seventeenth century warship"
+        },
+        {
+          "text": "Builders covered the massive wooden hull with ornate royal decorations.",
+          "illustration": "Carved wooden figures and gilded trim adorning the towering stern of a wooden vessel.",
+          "visual": "ornate ship carvings"
+        },
+        {
+          "text": "Stockholm foundries cast bronze cannons specifically for her wooden decks.",
+          "illustration": "Heavy polished bronze cannons aligned along the open gun deck of a warship.",
+          "visual": "historic bronze cannon"
+        },
+        {
+          "text": "In August sixteen twenty-eight, the grand warship began her maiden voyage.",
+          "illustration": "A grand warship unfurling tall canvas sails as crowds watch from the shoreline.",
+          "visual": "tall ship sailing"
+        },
+        {
+          "text": "The vessel sailed barely thirteen hundred meters before sinking beneath the waves.",
+          "illustration": "A massive wooden ship listing heavily to one side as seawater rushes over the deck.",
+          "visual": "sinking wooden ship"
+        },
+        {
+          "text": "Seventeenth-century crews salvaged her valuable bronze cannons from the harbor.",
+          "illustration": "Early salvagers using ropes and wooden barges to haul a bronze cannon from the water.",
+          "visual": "vintage diving salvage"
+        },
+        {
+          "text": "The dark seabed hid the wooden hull for three hundred thirty-three years.",
+          "illustration": "A preserved wooden shipwreck resting half-buried in dark silt on the cold ocean floor.",
+          "visual": "underwater shipwreck seabed"
+        },
+        {
+          "text": "Recovery teams raised the intact ship into daylight in nineteen sixty-one.",
+          "illustration": "A giant blackened wooden hull breaking the surface of the harbor water supported by steel pontoons.",
+          "visual": "ship salvage operation"
+        },
+        {
+          "text": "Over forty-five million museum visitors have marveled at this ambitious warship. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Museum visitors standing on observation balconies viewing the enormous preserved ship indoors.",
+          "visual": "museum historic ship"
+        }
+      ],
+      "comment_question": "What would you do if you discovered a three-hundred-year-old warship?",
+      "source": {
+        "topic": "Vasa (ship)",
+        "article": "Vasa (ship)",
+        "url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796345026.4634557
+  }
 }
