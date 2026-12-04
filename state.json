@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Kola Superdeep Borehole",
     "Antikythera mechanism",
     "Greek fire",
     "Zipper",
@@ -60,9 +59,10 @@
     "The Treachery of Images",
     "Vasa (ship)",
     "The Night Watch",
-    "Blood Falls"
+    "Blood Falls",
+    "Anamorphosis"
   ],
-  "last_publish_at": "2026-12-05T18:00:00Z",
+  "last_publish_at": "2026-12-06T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -566,6 +566,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What would you guess caused the red color if you saw this in person?"
+    },
+    {
+      "id": "_FF-ue_siO4",
+      "topic": "Anamorphosis",
+      "article": "Anamorphosis",
+      "url": "https://en.wikipedia.org/wiki/Anamorphosis",
+      "publish_at": "2026-12-06T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What kind of secret image would you hide inside a painting?"
     }
   ],
   "oncelikli": [],
@@ -573,85 +583,5 @@
     "month": "2026-12",
     "count": 8
   },
-  "fliki_pending": {
-    "file_id": "6b12b0dcf0abdb23b99d68de",
-    "story": {
-      "source_index": 5,
-      "hook_text": "Paintings That Hide Secret Images",
-      "title": "How Anamorphosis Hides Secret Images in Plain Sight",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#art",
-        "#opticalillusion",
-        "#anamorphosis"
-      ],
-      "scenes": [
-        {
-          "text": "A famous painting can conceal an entirely unrecognizable smear.",
-          "illustration": "An antique oil painting on an easel displaying a mysterious stretched streak of color across the foreground.",
-          "visual": "oil painting gallery"
-        },
-        {
-          "text": "Artists call this visual trick anamorphosis.",
-          "illustration": "An artist holding a wooden palette and brush while studying an oddly skewed drawing.",
-          "visual": "artist studio easel"
-        },
-        {
-          "text": "The Greek name translates to shaping something again.",
-          "illustration": "Carved classical Greek letters chiselled deeply into a weathered marble stone slab.",
-          "visual": "ancient greek inscription"
-        },
-        {
-          "text": "A casual spectator sees only warped streaks across the canvas.",
-          "illustration": "A puzzled museum visitor gazing directly at an abstract swirling composition on a gallery wall.",
-          "visual": "abstract canvas painting"
-        },
-        {
-          "text": "A knowledgeable viewer must stand at one precise vantage point.",
-          "illustration": "A person standing at a sharp angle to a hanging artwork with a sudden look of realization.",
-          "visual": "art gallery viewer"
-        },
-        {
-          "text": "Special optical devices and curved mirrors can decode the image.",
-          "illustration": "A cylindrical polished metal mirror standing upright on a flat sheet revealing a clear reflected drawing.",
-          "visual": "curved mirror reflection"
-        },
-        {
-          "text": "Historic painters used extreme distortions to disguise furtive caricatures.",
-          "illustration": "A renaissance artist in a candlelit studio painting an exaggerated satirical portrait onto a wooden board.",
-          "visual": "renaissance painter canvas"
-        },
-        {
-          "text": "Secret erotic and scatological sketches remained hidden in plain sight.",
-          "illustration": "A cracked parchment containing disguised drawings that blend into floral background patterns.",
-          "visual": "vintage sketchbook drawings"
-        },
-        {
-          "text": "Modern sculptors construct distorted installation art with the same principle.",
-          "illustration": "A large-scale contemporary geometric sculpture assembled from scattered metal beams across a museum floor.",
-          "visual": "modern art installation"
-        },
-        {
-          "text": "Filmmakers even build these illusions into practical movie special effects.",
-          "illustration": "A vintage film camera pointed at a forced perspective miniature set on a soundstage.",
-          "visual": "movie camera set"
-        },
-        {
-          "text": "Shifting your position suddenly unmasks that unrecognizable painting. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A person crouching down beside an ornate framed picture as the hidden image snaps into sharp clarity.",
-          "visual": "museum exhibition visitor"
-        }
-      ],
-      "comment_question": "What kind of secret image would you hide inside a painting?",
-      "source": {
-        "topic": "Anamorphosis",
-        "article": "Anamorphosis",
-        "url": "https://en.wikipedia.org/wiki/Anamorphosis"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796387761.826671
-  }
+  "fliki_pending": null
 }
