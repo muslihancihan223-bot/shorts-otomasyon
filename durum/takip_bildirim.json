@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T12:40:00Z",
+  "guncelleme": "2026-12-04T18:25:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -90,7 +90,10 @@
     "2026-12-04": {
       "not_0317": "03:17 TR kontrolu: 47016955404 (03T02:05Z) en isi kirmizi: Gemini 503 sonrasi 'uygun konu bulamadi' (gecici, kod hatasi yok); tr Pegasus siparisi 6b10d3e3 kaydedilmisti. Sonra zamanlayici 22 saat daily.yml calistirmadi, long.yml Persembe hic calismadi (en W49 eksikti). 00:18Z elle tetiklendi: daily 47235157780 yesil -> tr -V3mqMY2s0I (Pegasus, yayin 04T17:00Z), yeni siparisler en 6b1209e7 / tr 6b120e57 (Zenobia); long 47235172667 yesil -> en W49 ydu-GmJIsug (yayin 07T01:00Z); daily kanal=en 47240610356 yesil -> en sWy09M27USM (Vasa, yayin 04T18:00Z), yeni en siparisi 6b121362 (The Night Watch). Yayin kacmadi. Bekleyen: en 6b121362 (05T01:00Z icin), tr 6b120e57 (05T17:00Z icin) - 09:17 turunda yuklenmeli.",
       "not_0917": "09:17 TR kontrolu: 04:10Z daily.yml zamanlanmis is (47264543493) yesil; bekleyen siparisler yuklendi: en MfcUNvcYvZc (The Night Watch, yayin 05T01:00Z), tr JWJjMoXGBuA (Zenobya, yayin 05T17:00Z). Yeni en siparisi 6b123e21 (Blood Falls) kaydedildi, siradaki slot en 05T18:00Z; tr kuyrugu 06T17:00Z bos slota kadar dolu. 01:27Z long.yml yesil, W49 iki kanal kayitli. Gemini 429/Claude bakiye hatalari bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 04:10Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen en siparisi 6b123e21 (2. tur) icin 12:18Z'de elle tetiklendi (47333022594, yesil): en 9r1brzB6ZT8 (Blood Falls, yayin 05T18:00Z) yuklendi, yeni en siparisi 6b12b0dc (Anamorphosis) kaydedildi. tr kuyrugu dolu (siradaki bos slot 06T17:00Z). W49 uzun iki kanal kayitli. Claude bakiye hatasi bilinen, is yesil. Kirmizi is yok, yayin kacmadi."
+      "not_1517": "15:17 TR kontrolu: 04:10Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen en siparisi 6b123e21 (2. tur) icin 12:18Z'de elle tetiklendi (47333022594, yesil): en 9r1brzB6ZT8 (Blood Falls, yayin 05T18:00Z) yuklendi, yeni en siparisi 6b12b0dc (Anamorphosis) kaydedildi. tr kuyrugu dolu (siradaki bos slot 06T17:00Z). W49 uzun iki kanal kayitli. Claude bakiye hatasi bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+      "not_2117": "21:17 TR kontrolu: 14:44Z daily.yml zamanlanmis is (47357177410) yesil: bekleyen en siparisi 6b12b0dc yuklendi _FF-ue_siO4 (Anamorphosis, yayin 06T01:00Z); kuyruk dolu, siradaki bos slot en 06T18:00Z, tr 06T17:00Z. 15:20Z long.yml yesil, W49 iki kanal kayitli. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-4: 24 kosu ~330 dk duvar suresi, tahmini ay sonu ~2550 dk, sinira yakin degil",
+      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 8/62, tr 4/40 (Aralik); Fliki 7 Aralik'ta yenilenir, yeterli"
     }
   },
   "bekleyen_fliki": {
