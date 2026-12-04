@@ -581,7 +581,81 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 8
+    "count": 9
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b133fb87898cd2a63965bf3",
+    "story": {
+      "source_index": 0,
+      "hook_text": "The Forest That Bends North",
+      "title": "Why Did Someone Bend This Entire Forest?",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#crookedforest",
+        "#mystery"
+      ],
+      "scenes": [
+        {
+          "text": "Hundreds of pine trees in this grove bend in the exact same curve.",
+          "illustration": "A misty pine forest where dozens of tree trunks bend sharply near the mossy ground before rising upward.",
+          "visual": "bent pine trees forest"
+        },
+        {
+          "text": "Locals call this strange woodland the Crooked Forest.",
+          "illustration": "A wide cinematic view of oddly curved pine trees in the Polish countryside on an overcast day.",
+          "visual": "crooked pine forest"
+        },
+        {
+          "text": "Four hundred pine trunks warp sharply north right above the soil.",
+          "illustration": "Close view of a pine tree base sweeping horizontally across the forest floor facing north.",
+          "visual": "curved tree trunk"
+        },
+        {
+          "text": "Each trunk sweeps sideways for several feet before turning toward the sky.",
+          "illustration": "A row of pine trunks making J-shaped curves along the needle-covered ground and pointing upward.",
+          "visual": "curved woodland trees"
+        },
+        {
+          "text": "Yet every neighboring pine tree around them stands completely straight.",
+          "illustration": "The boundary of the grove where bent pine trunks stand right next to tall, perfectly vertical pine trees.",
+          "visual": "straight pine trees forest"
+        },
+        {
+          "text": "Foresters originally planted these Scots pines around nineteen thirty.",
+          "illustration": "Young pine saplings planted in neat rows in European forest soil during the early twentieth century.",
+          "visual": "pine tree plantation"
+        },
+        {
+          "text": "Carpenters may have bent the young timber for building curved boats.",
+          "illustration": "A vintage wooden boat frame showing curved timber ribs beside stacked curved logs.",
+          "visual": "wooden boat frame"
+        },
+        {
+          "text": "Others wondered if a massive snowstorm crushed the young saplings.",
+          "illustration": "A heavy winter snow blanket burying slender young saplings in a dense forest.",
+          "visual": "snow covered pine forest"
+        },
+        {
+          "text": "Yet no surviving record reveals how anyone warped every trunk identically.",
+          "illustration": "An old hand-drawn forestry map and notebook resting on a wooden table beside pine cones.",
+          "visual": "vintage map forestry"
+        },
+        {
+          "text": "So the entire grove remains frozen in the exact same curve. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A lone hiker walking among hundreds of unnaturally curved pine trunks bathed in soft morning light.",
+          "visual": "misty crooked forest"
+        }
+      ],
+      "comment_question": "What do you think caused hundreds of trees to bend in the same direction?",
+      "source": {
+        "topic": "Crooked Forest",
+        "article": "Crooked Forest",
+        "url": "https://en.wikipedia.org/wiki/Crooked_Forest"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796424337.9530427
+  }
 }
