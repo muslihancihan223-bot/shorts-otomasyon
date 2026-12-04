@@ -57,9 +57,10 @@
     "Draupnir",
     "Ammit",
     "Archimedes' heat ray",
-    "Lighthouse of Alexandria"
+    "Lighthouse of Alexandria",
+    "Pegasus"
   ],
-  "last_publish_at": "2026-12-03T17:00:00Z",
+  "last_publish_at": "2026-12-04T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -308,92 +309,96 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Sizce antik dünyanın yedi harikasından hangisini bugün görmek isterdiniz"
+    },
+    {
+      "id": "-V3mqMY2s0I",
+      "topic": "Pegasus",
+      "article": "Pegasus",
+      "url": "https://en.wikipedia.org/wiki/Pegasus",
+      "publish_at": "2026-12-04T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Sizce Pegasus'un gökyüzüne ulaşma çabası büyük bir cesaret miydi yoksa kibir mi"
     }
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 3
+    "count": 4
   },
   "fliki_pending": {
-    "file_id": "6b10d3e3544515fccc955d10",
+    "file_id": "6b120e57c8014f456822a57c",
     "story": {
-      "source_index": 0,
-      "hook_text": "Karanlık bir ölümden doğan kanatlı at",
-      "title": "Tanrıların Yıldırımını Taşıyan Kanatlı At: Pegasus",
+      "source_index": 2,
+      "hook_text": "Roma'ya Başkaldıran Çöl Kraliçesi",
+      "title": "Roma'yı Titreten Çöl Kraliçesi Zenobya",
       "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#yunanmitolojisi",
-        "#efsane",
-        "#tarih"
+        "#tarih",
+        "#antikçağ",
+        "#efsaneler",
+        "#shorts"
       ],
       "scenes": [
         {
-          "text": "Antik çağlarda gökyüzünde süzülen gizemli bir kanatlı at vardı.",
-          "illustration": "A majestic white winged horse soaring high through dramatic golden hour clouds in an ancient sky.",
-          "visual": "winged horse flying"
+          "text": "Suriye çöllerinden çıkan bir kadın, koca Roma topraklarını fethetti.",
+          "illustration": "An ancient desert queen in flowing silk robes standing proudly before sand dunes and stone columns.",
+          "visual": "ancient desert ruins"
         },
         {
-          "text": "Onun adı Pegasus idi.",
-          "illustration": "A close-up of a magnificent white stallion with large feathered wings standing on a high mountain peak.",
-          "visual": "white stallion peak"
+          "text": "Bu cesur hükümdar Zenobya'ydı.",
+          "illustration": "A royal queen wearing an ornate ancient crown looking determined inside an Arabian palace.",
+          "visual": "palmyra ancient city"
         },
         {
-          "text": "Bu görkemli varlık normal bir şekilde dünyaya gelmemişti.",
-          "illustration": "A dramatic burst of magical light and dark swirling mist over ancient rocky ground.",
-          "visual": "magical light burst"
+          "text": "Eşinin öldürülmesinden sonra Palmira tahtını oğlu adına devraldı.",
+          "illustration": "A queen seated on an ornate golden stone throne holding a royal scepter.",
+          "visual": "ancient royal throne"
         },
         {
-          "text": "Medusa'nın dökülen kanından karanlık bir gecede doğmuştu.",
-          "illustration": "Glowing droplets falling onto dark earth and transforming into a bright spark of life.",
-          "visual": "glowing drops earth"
+          "text": "Ordularıyla güneye inerek Roma denetimindeki zengin Mısır'ı ele geçirdi.",
+          "illustration": "Ancient warriors marching past Egyptian palm trees and stone temples.",
+          "visual": "ancient egyptian temple"
         },
         {
-          "text": "Dağlarda toynaklarıyla vurduğu yerden şifalı sular fışkırıyordu.",
-          "illustration": "A clear blue natural fountain springing out of solid grey mountain rocks.",
-          "visual": "mountain spring water"
+          "text": "Hâkimiyeti Orta Anadolu'daki Ankara'dan Yukarı Mısır'a kadar uzandı.",
+          "illustration": "An ancient parchment map spread on stone showing the expanse from Anatolia to Egypt.",
+          "visual": "ancient map scroll"
         },
         {
-          "text": "Yunan kahramanı Bellerophon onu su kenarında yakaladı.",
-          "illustration": "An ancient Greek hero standing next to a magnificent winged horse near a stone fountain.",
-          "visual": "hero and horse"
+          "text": "Roma İmparatoru Aurelianus üzerine yürüyünce, Zenobya tam bağımsızlık ilan etti.",
+          "illustration": "Roman legions with crimson shields and bronze armor advancing through desert sands.",
+          "visual": "roman legion soldiers"
         },
         {
-          "text": "İkisi birlikte korkunç canavar Chimera'nın karşısına çıktı.",
-          "illustration": "A ferocious multi-headed fire-breathing monster roaring in a rocky canyon.",
-          "visual": "fire monster canyon"
+          "text": "Oğlunu imparator yaptı, kendisini de resmen imparatoriçe ilan etti.",
+          "illustration": "A magnificent royal court where a woman receives a golden imperial crown.",
+          "visual": "ancient royal ceremony"
         },
         {
-          "text": "Sırtına binen süvarisiyle birlikte pek çok zafer kazandı.",
-          "illustration": "A winged horse flying swiftly above rugged mountains under a cloudy sky.",
-          "visual": "flying horse mountains"
+          "text": "Kanlı savaşların sonunda başkenti kuşatıldı ve esir alındı.",
+          "illustration": "Towering ancient stone city walls besieged by soldiers with smoke rising.",
+          "visual": "ancient fortress ruins"
         },
         {
-          "text": "Zamanı geldiğinde Olympos'un yüksek tepelerine doğru kanat açtı.",
-          "illustration": "A winged horse ascending towards a magnificent ancient temple bathed in divine light.",
-          "visual": "temple in clouds"
+          "text": "Aurelianus onu Roma'ya sürgün etti, ömrü orada bitti.",
+          "illustration": "A lone noble woman looking out over the marble monuments and arches of ancient Rome.",
+          "visual": "ancient rome colosseum"
         },
         {
-          "text": "Zeus ona gök gürültüsünü ve yıldırımları taşıma görevi verdi.",
-          "illustration": "A powerful divine hand holding crackling lightning bolts in the dark sky.",
-          "visual": "lightning bolt hand"
-        },
-        {
-          "text": "Sonunda gökyüzünde parlayan ölümsüz bir takımyıldız haline geldi. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A glowing constellation of a winged horse shining brightly in the deep dark night sky.",
-          "visual": "constellation night sky"
+          "text": "Suriye çöllerinden çıkan kadın, fethettiği Roma'nın kalbinde hayata veda etti. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "Silhouetted desert arches of Palmyra glowing under a majestic sunset sky.",
+          "visual": "palmyra desert sunset"
         }
       ],
-      "comment_question": "Sizce Pegasus'un gökyüzüne ulaşma çabası büyük bir cesaret miydi yoksa kibir mi",
+      "comment_question": "Zenobya'nın Roma karşısındaki en büyük hatası sizce neydi?",
       "source": {
-        "topic": "Pegasus",
-        "article": "Pegasus",
-        "url": "https://en.wikipedia.org/wiki/Pegasus"
+        "topic": "Zenobia",
+        "article": "Zenobia",
+        "url": "https://en.wikipedia.org/wiki/Zenobia"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796265654.1315856
+    "created": 1796346158.7703388
   },
   "oncelikli": []
 }
