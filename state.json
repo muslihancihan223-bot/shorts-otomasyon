@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "today show",
     "Kola Superdeep Borehole",
     "Antikythera mechanism",
     "Greek fire",
@@ -60,9 +59,10 @@
     "The Castrato",
     "The Treachery of Images",
     "Vasa (ship)",
-    "The Night Watch"
+    "The Night Watch",
+    "Blood Falls"
   ],
-  "last_publish_at": "2026-12-05T01:00:00Z",
+  "last_publish_at": "2026-12-05T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -556,80 +556,102 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What is your favorite detail hidden inside this massive historic painting?"
+    },
+    {
+      "id": "9r1brzB6ZT8",
+      "topic": "Blood Falls",
+      "article": "Blood Falls",
+      "url": "https://en.wikipedia.org/wiki/Blood_Falls",
+      "publish_at": "2026-12-05T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What would you guess caused the red color if you saw this in person?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 7
+    "count": 8
   },
   "fliki_pending": {
-    "file_id": "6b123e21c8014f45682e9419",
+    "file_id": "6b12b0dcf0abdb23b99d68de",
     "story": {
-      "source_index": 3,
-      "hook_text": "The Glacier That Bleeds Red",
-      "title": "Why Antarctica Has a Bleeding Glacier: Blood Falls",
+      "source_index": 5,
+      "hook_text": "Paintings That Hide Secret Images",
+      "title": "How Anamorphosis Hides Secret Images in Plain Sight",
       "hashtags": [
         "#shorts",
         "#facts",
-        "#antarctica"
+        "#art",
+        "#opticalillusion",
+        "#anamorphosis"
       ],
       "scenes": [
         {
-          "text": "Deep in Antarctica, crimson water spills across a blinding white glacier.",
-          "illustration": "A vivid red stream cascades down the sheer face of a towering white ice sheet.",
-          "visual": "antarctica red glacier"
+          "text": "A famous painting can conceal an entirely unrecognizable smear.",
+          "illustration": "An antique oil painting on an easel displaying a mysterious stretched streak of color across the foreground.",
+          "visual": "oil painting gallery"
         },
         {
-          "text": "Explorers call this eerie landmark Blood Falls.",
-          "illustration": "A wide panoramic view shows bright red saltwater staining a frozen lake below an icy cliff.",
-          "visual": "blood falls antarctica"
+          "text": "Artists call this visual trick anamorphosis.",
+          "illustration": "An artist holding a wooden palette and brush while studying an oddly skewed drawing.",
+          "visual": "artist studio easel"
         },
         {
-          "text": "Geologist Thomas Griffith Taylor first explored this frozen valley in 1911.",
-          "illustration": "An early twentieth-century explorer in heavy wool gear stands inside a rugged polar valley.",
-          "visual": "vintage polar expedition"
+          "text": "The Greek name translates to shaping something again.",
+          "illustration": "Carved classical Greek letters chiselled deeply into a weathered marble stone slab.",
+          "visual": "ancient greek inscription"
         },
         {
-          "text": "Early pioneers believed strange red algae colored the cascading water.",
-          "illustration": "A close view shows reddish organic plumes drifting within cold flowing water.",
-          "visual": "red algae water"
+          "text": "A casual spectator sees only warped streaks across the canvas.",
+          "illustration": "A puzzled museum visitor gazing directly at an abstract swirling composition on a gallery wall.",
+          "visual": "abstract canvas painting"
         },
         {
-          "text": "Researchers later proved rich iron oxides created the deep red stain.",
-          "illustration": "Rusty orange and dark red mineral deposits coat jagged shelves of translucent white ice.",
-          "visual": "iron oxide minerals"
+          "text": "A knowledgeable viewer must stand at one precise vantage point.",
+          "illustration": "A person standing at a sharp angle to a hanging artwork with a sudden look of realization.",
+          "visual": "art gallery viewer"
         },
         {
-          "text": "The saltwater seeps from a reservoir buried under four hundred meters of ice.",
-          "illustration": "A cross section view reveals an ancient dark liquid pool trapped underneath massive glacial layers.",
-          "visual": "underground glacial lake"
+          "text": "Special optical devices and curved mirrors can decode the image.",
+          "illustration": "A cylindrical polished metal mirror standing upright on a flat sheet revealing a clear reflected drawing.",
+          "visual": "curved mirror reflection"
         },
         {
-          "text": "Most Antarctic glaciers stay frozen directly to the bedrock beneath them.",
-          "illustration": "A thick sheet of ancient blue ice rests solidly against dark jagged mountain bedrock.",
-          "visual": "glacier ice bedrock"
+          "text": "Historic painters used extreme distortions to disguise furtive caricatures.",
+          "illustration": "A renaissance artist in a candlelit studio painting an exaggerated satirical portrait onto a wooden board.",
+          "visual": "renaissance painter canvas"
         },
         {
-          "text": "This unique cascade exposes ancient subglacial material onto the icy surface.",
-          "illustration": "Mineral-rich fluid emerges from a narrow fissure in an enormous wall of glacial ice.",
-          "visual": "ice fissure water"
+          "text": "Secret erotic and scatological sketches remained hidden in plain sight.",
+          "illustration": "A cracked parchment containing disguised drawings that blend into floral background patterns.",
+          "visual": "vintage sketchbook drawings"
         },
         {
-          "text": "Crimson water continues spilling across the pristine white Antarctic ice. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A blood-red stream winds across a vast expanse of pure white snow and ice.",
-          "visual": "red stream snow"
+          "text": "Modern sculptors construct distorted installation art with the same principle.",
+          "illustration": "A large-scale contemporary geometric sculpture assembled from scattered metal beams across a museum floor.",
+          "visual": "modern art installation"
+        },
+        {
+          "text": "Filmmakers even build these illusions into practical movie special effects.",
+          "illustration": "A vintage film camera pointed at a forced perspective miniature set on a soundstage.",
+          "visual": "movie camera set"
+        },
+        {
+          "text": "Shifting your position suddenly unmasks that unrecognizable painting. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A person crouching down beside an ornate framed picture as the hidden image snaps into sharp clarity.",
+          "visual": "museum exhibition visitor"
         }
       ],
-      "comment_question": "What would you guess caused the red color if you saw this in person?",
+      "comment_question": "What kind of secret image would you hide inside a painting?",
       "source": {
-        "topic": "Blood Falls",
-        "article": "Blood Falls",
-        "url": "https://en.wikipedia.org/wiki/Blood_Falls"
+        "topic": "Anamorphosis",
+        "article": "Anamorphosis",
+        "url": "https://en.wikipedia.org/wiki/Anamorphosis"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796358394.4915638
+    "created": 1796387761.826671
   }
 }
