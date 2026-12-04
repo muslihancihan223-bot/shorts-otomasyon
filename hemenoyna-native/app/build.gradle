@@ -12,6 +12,7 @@ android {
         targetSdk 36
         versionCode surumKodu
         versionName surumAdi
+        resourceConfigurations += ["tr", "en"]
     }
     signingConfigs {
         release {
