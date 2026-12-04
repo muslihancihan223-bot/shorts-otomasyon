@@ -59,9 +59,10 @@
     "Buffon's needle problem",
     "The Castrato",
     "The Treachery of Images",
-    "Vasa (ship)"
+    "Vasa (ship)",
+    "The Night Watch"
   ],
-  "last_publish_at": "2026-12-04T18:00:00Z",
+  "last_publish_at": "2026-12-05T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -545,85 +546,90 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What would you do if you discovered a three-hundred-year-old warship?"
+    },
+    {
+      "id": "MfcUNvcYvZc",
+      "topic": "The Night Watch",
+      "article": "The Night Watch",
+      "url": "https://en.wikipedia.org/wiki/The_Night_Watch",
+      "publish_at": "2026-12-05T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What is your favorite detail hidden inside this massive historic painting?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 6
+    "count": 7
   },
   "fliki_pending": {
-    "file_id": "6b121362e9761d51ab711e41",
+    "file_id": "6b123e21c8014f45682e9419",
     "story": {
-      "source_index": 4,
-      "hook_text": "Its famous title is a total misnomer.",
-      "title": "The Surprising Truth About The Night Watch",
+      "source_index": 3,
+      "hook_text": "The Glacier That Bleeds Red",
+      "title": "Why Antarctica Has a Bleeding Glacier: Blood Falls",
       "hashtags": [
         "#shorts",
-        "#history",
-        "#art"
+        "#facts",
+        "#antarctica"
       ],
       "scenes": [
         {
-          "text": "This iconic masterpiece is universally known by a very misleading name.",
-          "illustration": "A massive historic Dutch painting glowing under gallery lights",
-          "visual": "dark art painting"
+          "text": "Deep in Antarctica, crimson water spills across a blinding white glacier.",
+          "illustration": "A vivid red stream cascades down the sheer face of a towering white ice sheet.",
+          "visual": "antarctica red glacier"
         },
         {
-          "text": "It is officially called The Night Watch.",
-          "illustration": "A grand seventeenth century painting hanging on a museum wall",
-          "visual": "museum gallery wall"
+          "text": "Explorers call this eerie landmark Blood Falls.",
+          "illustration": "A wide panoramic view shows bright red saltwater staining a frozen lake below an icy cliff.",
+          "visual": "blood falls antarctica"
         },
         {
-          "text": "Rembrandt created this giant canvas during the Dutch Golden Age.",
-          "illustration": "An old painter working carefully on a very large canvas",
-          "visual": "painter canvas"
+          "text": "Geologist Thomas Griffith Taylor first explored this frozen valley in 1911.",
+          "illustration": "An early twentieth-century explorer in heavy wool gear stands inside a rugged polar valley.",
+          "visual": "vintage polar expedition"
         },
         {
-          "text": "The massive artwork depicts a civic militia company moving out.",
-          "illustration": "A group of historical guards preparing to march outdoors",
-          "visual": "militia marching outdoors"
+          "text": "Early pioneers believed strange red algae colored the cascading water.",
+          "illustration": "A close view shows reddish organic plumes drifting within cold flowing water.",
+          "visual": "red algae water"
         },
         {
-          "text": "A captain dressed in black leads the company forward.",
-          "illustration": "A military captain in a dark coat holding a red sash",
-          "visual": "historical portrait captain"
+          "text": "Researchers later proved rich iron oxides created the deep red stain.",
+          "illustration": "Rusty orange and dark red mineral deposits coat jagged shelves of translucent white ice.",
+          "visual": "iron oxide minerals"
         },
         {
-          "text": "A lieutenant stands right beside him dressed in striking yellow.",
-          "illustration": "A military figure in a bright yellow coat with a white sash",
-          "visual": "historical yellow coat"
+          "text": "The saltwater seeps from a reservoir buried under four hundred meters of ice.",
+          "illustration": "A cross section view reveals an ancient dark liquid pool trapped underneath massive glacial layers.",
+          "visual": "underground glacial lake"
         },
         {
-          "text": "The huge group portrait is energized by intense light and shadow.",
-          "illustration": "Strong shafts of dramatic light hitting figures in an old painting",
-          "visual": "light and shadow"
+          "text": "Most Antarctic glaciers stay frozen directly to the bedrock beneath them.",
+          "illustration": "A thick sheet of ancient blue ice rests solidly against dark jagged mountain bedrock.",
+          "visual": "glacier ice bedrock"
         },
         {
-          "text": "Yet this famous title is actually a complete misnomer.",
-          "illustration": "A close up of bright golden figures in a historic painting",
-          "visual": "painting close up"
+          "text": "This unique cascade exposes ancient subglacial material onto the icy surface.",
+          "illustration": "Mineral-rich fluid emerges from a narrow fissure in an enormous wall of glacial ice.",
+          "visual": "ice fissure water"
         },
         {
-          "text": "This legendary group portrait does not depict a nocturnal scene.",
-          "illustration": "Bright daylight illuminating a large historic canvas of guards",
-          "visual": "dramatic shadows"
-        },
-        {
-          "text": "This famous painting actually shows a daytime event. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Visitors looking up at a giant glowing masterpiece in a gallery",
-          "visual": "visitors looking art"
+          "text": "Crimson water continues spilling across the pristine white Antarctic ice. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A blood-red stream winds across a vast expanse of pure white snow and ice.",
+          "visual": "red stream snow"
         }
       ],
-      "comment_question": "What is your favorite detail hidden inside this massive historic painting?",
+      "comment_question": "What would you guess caused the red color if you saw this in person?",
       "source": {
-        "topic": "The Night Watch",
-        "article": "The Night Watch",
-        "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
+        "topic": "Blood Falls",
+        "article": "Blood Falls",
+        "url": "https://en.wikipedia.org/wiki/Blood_Falls"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796347449.1361458
+    "created": 1796358394.4915638
   }
 }
