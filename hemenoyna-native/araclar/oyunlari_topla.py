@@ -97,8 +97,9 @@ def main(site, yorunge):
     if "bauval" in s:
         raise SystemExit("ISGAL'de web reklami kaldi")
     yaz(os.path.join(HEDEF, "isgal", "index.html"), s)
-    for d in ("isgal.png", "yorunge.png"):
-        shutil.copy(os.path.join(site, d), os.path.join(HEDEF, d))
+    from PIL import Image   # kapaklari jpg yap: AAB kucuk kalsin
+    for d in ("isgal", "yorunge"):
+        Image.open(os.path.join(site, d + ".png")).convert("RGB").save(os.path.join(HEDEF, d + ".jpg"), quality=85)
 
     # Yorunge
     s = ortak_temizle(oku(os.path.join(yorunge, "index.html")))
