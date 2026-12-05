@@ -59,9 +59,10 @@
     "Archimedes' heat ray",
     "Lighthouse of Alexandria",
     "Pegasus",
-    "Zenobia"
+    "Zenobia",
+    "Argus Panoptes"
   ],
-  "last_publish_at": "2026-12-05T17:00:00Z",
+  "last_publish_at": "2026-12-06T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -330,91 +331,22 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Zenobya'nın Roma karşısındaki en büyük hatası sizce neydi?"
+    },
+    {
+      "id": "glT-0VrHOEg",
+      "topic": "Argus Panoptes",
+      "article": "Argus Panoptes",
+      "url": "https://en.wikipedia.org/wiki/Argus_Panoptes",
+      "publish_at": "2026-12-06T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Sizce Hera'nın Argos'un gözlerini tavus kuşuna vermesi bir onurlandırma mıydı, yoksa bir teselli mi?"
     }
   ],
   "fliki_usage": {
     "month": "2026-12",
     "count": 5
   },
-  "fliki_pending": {
-    "file_id": "6b134440f0abdb23b9c4065f",
-    "story": {
-      "source_index": 5,
-      "hook_text": "Asla uyumayan dev nöbetçi",
-      "title": "Tavus Kuşunun Gözleri: Argos Panoptes Efsanesi",
-      "hashtags": [
-        "#shorts",
-        "#mitoloji",
-        "#yunanmitolojisi",
-        "#tarih"
-      ],
-      "scenes": [
-        {
-          "text": "Gövdesindeki sayısız gözün hepsi aynı anda asla kapanmıyordu.",
-          "illustration": "A shadowy colossal giant with dozens of glowing eyes scattered across his massive silhouette in the dark.",
-          "visual": "ancient stone giant"
-        },
-        {
-          "text": "Toprak ana Gaia’nın oğlu, heybetli bir nöbetçiydi.",
-          "illustration": "A hulking stone-skinned giant standing guard before rugged ancient Greek cliffs under a dramatic sky.",
-          "visual": "ancient greek rocks"
-        },
-        {
-          "text": "Adı Argos Panoptes.",
-          "illustration": "An ancient marble relief showing the formidable figure of the all-seeing giant Argos Panoptes.",
-          "visual": "greek mythological carving"
-        },
-        {
-          "text": "Tanrıça Hera, ona zorlu bir bekçilik görevi verdi.",
-          "illustration": "The radiant goddess Hera in classical robes giving a stern command inside a grand marble temple.",
-          "visual": "ancient greek goddess"
-        },
-        {
-          "text": "Zeus’un ineğe dönüştürdüğü rahibe İo’nun başından hiç ayrılmayacaktı.",
-          "illustration": "A graceful white heifer grazing quietly in an open meadow beside an alert towering sentinel.",
-          "visual": "white cow meadow"
-        },
-        {
-          "text": "Bazı gözleri dinlense bile diğerleri daima nöbetteydi.",
-          "illustration": "A dramatic close-up of a giant's face and shoulders where several awake eyes watch keenly in every direction.",
-          "visual": "statue open eyes"
-        },
-        {
-          "text": "Fakat Zeus, bu uyanık devi öldürmesi için Hermes’i yolladı.",
-          "illustration": "The winged god Hermes descending silently through misty skies carrying Zeus's grim decree.",
-          "visual": "ancient greek ruins"
-        },
-        {
-          "text": "Hermes sessizce gelip dev nöbetçiyi orada öldürdü.",
-          "illustration": "The messenger god Hermes standing triumphant beside the motionless form of the fallen giant.",
-          "visual": "ancient stone fallen"
-        },
-        {
-          "text": "Hera, sadık bekçisinin hatırasını yaşatmak istedi.",
-          "illustration": "Goddess Hera mourning with solemn dignity beside an altar in an ancient stone temple.",
-          "visual": "ancient temple columns"
-        },
-        {
-          "text": "Devin gözlerini alıp bir tavus kuşunun kuyruğuna yerleştirdi.",
-          "illustration": "Divine glowing eyes gently weaving into the iridescent emerald and sapphire feathers of a peacock tail.",
-          "visual": "peacock tail feathers"
-        },
-        {
-          "text": "Derler ki o tavus kuşu, asla kapanmayan gözlerle dünyaya bakar. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A magnificent peacock spreading its eye-patterned plumage wide in a sunlit ancient courtyard.",
-          "visual": "peacock in garden"
-        }
-      ],
-      "comment_question": "Sizce Hera'nın Argos'un gözlerini tavus kuşuna vermesi bir onurlandırma mıydı, yoksa bir teselli mi?",
-      "source": {
-        "topic": "Argus Panoptes",
-        "article": "Argus Panoptes",
-        "url": "https://en.wikipedia.org/wiki/Argus_Panoptes"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796425495.9993799
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
