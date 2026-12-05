@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Greek fire",
     "Zipper",
     "Voynich manuscript",
     "Socotra",
@@ -60,9 +59,10 @@
     "The Night Watch",
     "Blood Falls",
     "Anamorphosis",
-    "Crooked Forest"
+    "Crooked Forest",
+    "Traffic wave"
   ],
-  "last_publish_at": "2026-12-06T18:00:00Z",
+  "last_publish_at": "2026-12-07T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -586,6 +586,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What do you think caused hundreds of trees to bend in the same direction?"
+    },
+    {
+      "id": "widphVFd1wc",
+      "topic": "Traffic wave",
+      "article": "Traffic wave",
+      "url": "https://en.wikipedia.org/wiki/Traffic_wave",
+      "publish_at": "2026-12-07T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Have you ever experienced a sudden highway slowdown with no visible cause?"
     }
   ],
   "oncelikli": [],
@@ -593,83 +603,5 @@
     "month": "2026-12",
     "count": 10
   },
-  "fliki_pending": {
-    "file_id": "6b1359df5709bdae5d6fbcb7",
-    "story": {
-      "source_index": 5,
-      "hook_text": "Traffic Jams Can Move Backward",
-      "title": "How Traffic Waves Move Backward on Highways",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#traffic"
-      ],
-      "scenes": [
-        {
-          "text": "A highway bottleneck can strangely travel backwards while every car moves forward.",
-          "illustration": "An aerial view of a multi-lane highway where a red cluster of cars shifts in reverse against forward motion.",
-          "visual": "aerial highway traffic"
-        },
-        {
-          "text": "This traveling disturbance is known as a traffic wave.",
-          "illustration": "A glowing wave pattern rippling across rows of passenger vehicles on a multi-lane roadway.",
-          "visual": "highway traffic flow"
-        },
-        {
-          "text": "Frustrated drivers often encounter them as sudden ghost jams.",
-          "illustration": "A line of modern cars stopped abruptly on a clear sunny freeway with no visible obstacles ahead.",
-          "visual": "freeway cars stopping"
-        },
-        {
-          "text": "A single lead automobile decelerates on an open highway lane.",
-          "illustration": "The bright red tail lights of a silver sedan glowing as it slows down in the center lane.",
-          "visual": "car brake lights"
-        },
-        {
-          "text": "Following vehicles amplify that slight tap with unnecessary braking.",
-          "illustration": "A succession of tail lights illuminating in a rapid domino effect along a curved highway.",
-          "visual": "cars braking highway"
-        },
-        {
-          "text": "This accordion effect creates a dense pocket of trapped cars.",
-          "illustration": "A dense compression of tightly packed automobiles bumper to bumper on an asphalt road.",
-          "visual": "bumper to bumper"
-        },
-        {
-          "text": "While each car eventually drives ahead, the dense queue propagates upstream.",
-          "illustration": "Front vehicles speeding away onto empty asphalt while the dense cluster shifts further back.",
-          "visual": "congested highway moving"
-        },
-        {
-          "text": "The shock wave travels from the front line toward the rear.",
-          "illustration": "A wide shot of a highway showing a wave of red brake lights traveling toward the rear vehicles.",
-          "visual": "highway tail lights"
-        },
-        {
-          "text": "Physicists analyze these backward ripples using formulas from fluid dynamics.",
-          "illustration": "A researcher in a modern laboratory studying glowing computer simulations of fluid currents.",
-          "visual": "computer fluid simulation"
-        },
-        {
-          "text": "These invisible shocks trigger higher fuel consumption and reduced throughput.",
-          "illustration": "Heavy exhaust rising from a long column of idling passenger vehicles on a concrete overpass.",
-          "visual": "idling cars exhaust"
-        },
-        {
-          "text": "So the disturbance crawls backwards even as every car drives forward. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A high-angle time-lapse perspective of speeding vehicle headlights flowing past a backward-moving jam.",
-          "visual": "highway traffic night"
-        }
-      ],
-      "comment_question": "Have you ever experienced a sudden highway slowdown with no visible cause?",
-      "source": {
-        "topic": "Traffic wave",
-        "article": "Traffic wave",
-        "url": "https://en.wikipedia.org/wiki/Traffic_wave"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796431032.0081072
-  }
+  "fliki_pending": null
 }
