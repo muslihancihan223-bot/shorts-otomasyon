@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Antikythera mechanism",
     "Greek fire",
     "Zipper",
     "Voynich manuscript",
@@ -60,9 +59,10 @@
     "Vasa (ship)",
     "The Night Watch",
     "Blood Falls",
-    "Anamorphosis"
+    "Anamorphosis",
+    "Crooked Forest"
   ],
-  "last_publish_at": "2026-12-06T01:00:00Z",
+  "last_publish_at": "2026-12-06T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -576,86 +576,100 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What kind of secret image would you hide inside a painting?"
+    },
+    {
+      "id": "BmBYqouUPW4",
+      "topic": "Crooked Forest",
+      "article": "Crooked Forest",
+      "url": "https://en.wikipedia.org/wiki/Crooked_Forest",
+      "publish_at": "2026-12-06T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What do you think caused hundreds of trees to bend in the same direction?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 9
+    "count": 10
   },
   "fliki_pending": {
-    "file_id": "6b133fb87898cd2a63965bf3",
+    "file_id": "6b1359df5709bdae5d6fbcb7",
     "story": {
-      "source_index": 0,
-      "hook_text": "The Forest That Bends North",
-      "title": "Why Did Someone Bend This Entire Forest?",
+      "source_index": 5,
+      "hook_text": "Traffic Jams Can Move Backward",
+      "title": "How Traffic Waves Move Backward on Highways",
       "hashtags": [
         "#shorts",
         "#facts",
-        "#crookedforest",
-        "#mystery"
+        "#traffic"
       ],
       "scenes": [
         {
-          "text": "Hundreds of pine trees in this grove bend in the exact same curve.",
-          "illustration": "A misty pine forest where dozens of tree trunks bend sharply near the mossy ground before rising upward.",
-          "visual": "bent pine trees forest"
+          "text": "A highway bottleneck can strangely travel backwards while every car moves forward.",
+          "illustration": "An aerial view of a multi-lane highway where a red cluster of cars shifts in reverse against forward motion.",
+          "visual": "aerial highway traffic"
         },
         {
-          "text": "Locals call this strange woodland the Crooked Forest.",
-          "illustration": "A wide cinematic view of oddly curved pine trees in the Polish countryside on an overcast day.",
-          "visual": "crooked pine forest"
+          "text": "This traveling disturbance is known as a traffic wave.",
+          "illustration": "A glowing wave pattern rippling across rows of passenger vehicles on a multi-lane roadway.",
+          "visual": "highway traffic flow"
         },
         {
-          "text": "Four hundred pine trunks warp sharply north right above the soil.",
-          "illustration": "Close view of a pine tree base sweeping horizontally across the forest floor facing north.",
-          "visual": "curved tree trunk"
+          "text": "Frustrated drivers often encounter them as sudden ghost jams.",
+          "illustration": "A line of modern cars stopped abruptly on a clear sunny freeway with no visible obstacles ahead.",
+          "visual": "freeway cars stopping"
         },
         {
-          "text": "Each trunk sweeps sideways for several feet before turning toward the sky.",
-          "illustration": "A row of pine trunks making J-shaped curves along the needle-covered ground and pointing upward.",
-          "visual": "curved woodland trees"
+          "text": "A single lead automobile decelerates on an open highway lane.",
+          "illustration": "The bright red tail lights of a silver sedan glowing as it slows down in the center lane.",
+          "visual": "car brake lights"
         },
         {
-          "text": "Yet every neighboring pine tree around them stands completely straight.",
-          "illustration": "The boundary of the grove where bent pine trunks stand right next to tall, perfectly vertical pine trees.",
-          "visual": "straight pine trees forest"
+          "text": "Following vehicles amplify that slight tap with unnecessary braking.",
+          "illustration": "A succession of tail lights illuminating in a rapid domino effect along a curved highway.",
+          "visual": "cars braking highway"
         },
         {
-          "text": "Foresters originally planted these Scots pines around nineteen thirty.",
-          "illustration": "Young pine saplings planted in neat rows in European forest soil during the early twentieth century.",
-          "visual": "pine tree plantation"
+          "text": "This accordion effect creates a dense pocket of trapped cars.",
+          "illustration": "A dense compression of tightly packed automobiles bumper to bumper on an asphalt road.",
+          "visual": "bumper to bumper"
         },
         {
-          "text": "Carpenters may have bent the young timber for building curved boats.",
-          "illustration": "A vintage wooden boat frame showing curved timber ribs beside stacked curved logs.",
-          "visual": "wooden boat frame"
+          "text": "While each car eventually drives ahead, the dense queue propagates upstream.",
+          "illustration": "Front vehicles speeding away onto empty asphalt while the dense cluster shifts further back.",
+          "visual": "congested highway moving"
         },
         {
-          "text": "Others wondered if a massive snowstorm crushed the young saplings.",
-          "illustration": "A heavy winter snow blanket burying slender young saplings in a dense forest.",
-          "visual": "snow covered pine forest"
+          "text": "The shock wave travels from the front line toward the rear.",
+          "illustration": "A wide shot of a highway showing a wave of red brake lights traveling toward the rear vehicles.",
+          "visual": "highway tail lights"
         },
         {
-          "text": "Yet no surviving record reveals how anyone warped every trunk identically.",
-          "illustration": "An old hand-drawn forestry map and notebook resting on a wooden table beside pine cones.",
-          "visual": "vintage map forestry"
+          "text": "Physicists analyze these backward ripples using formulas from fluid dynamics.",
+          "illustration": "A researcher in a modern laboratory studying glowing computer simulations of fluid currents.",
+          "visual": "computer fluid simulation"
         },
         {
-          "text": "So the entire grove remains frozen in the exact same curve. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A lone hiker walking among hundreds of unnaturally curved pine trunks bathed in soft morning light.",
-          "visual": "misty crooked forest"
+          "text": "These invisible shocks trigger higher fuel consumption and reduced throughput.",
+          "illustration": "Heavy exhaust rising from a long column of idling passenger vehicles on a concrete overpass.",
+          "visual": "idling cars exhaust"
+        },
+        {
+          "text": "So the disturbance crawls backwards even as every car drives forward. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A high-angle time-lapse perspective of speeding vehicle headlights flowing past a backward-moving jam.",
+          "visual": "highway traffic night"
         }
       ],
-      "comment_question": "What do you think caused hundreds of trees to bend in the same direction?",
+      "comment_question": "Have you ever experienced a sudden highway slowdown with no visible cause?",
       "source": {
-        "topic": "Crooked Forest",
-        "article": "Crooked Forest",
-        "url": "https://en.wikipedia.org/wiki/Crooked_Forest"
+        "topic": "Traffic wave",
+        "article": "Traffic wave",
+        "url": "https://en.wikipedia.org/wiki/Traffic_wave"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796424337.9530427
+    "created": 1796431032.0081072
   }
 }
