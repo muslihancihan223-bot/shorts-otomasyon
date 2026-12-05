@@ -345,8 +345,83 @@
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 5
+    "count": 6
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b1454feca286450259e1932",
+    "story": {
+      "source_index": 2,
+      "hook_text": "Gemileri Sudan Çıkaran Pençe",
+      "title": "Arşimet'in Gemileri Havaya Kaldıran Korkunç Silahı",
+      "hashtags": [
+        "#antikçağ",
+        "#tarih",
+        "#roma",
+        "#bilim",
+        "#shorts"
+      ],
+      "scenes": [
+        {
+          "text": "Gece vakti surlara yaklaşan dev savaş gemilerini sudan koparan gizemli bir güç vardı.",
+          "illustration": "Ancient stone city walls illuminated by torches beside a dark sea at night.",
+          "visual": "ancient city walls night"
+        },
+        {
+          "text": "Adı Arşimet Pençesiydi.",
+          "illustration": "An ancient wooden lifting crane structure perched high atop a stone fortification wall.",
+          "visual": "ancient wooden crane"
+        },
+        {
+          "text": "Syracuse surlarını denizden gelecek saldırılara karşı korumak için tasarlandı.",
+          "illustration": "Sturdy ancient coastal stone fortress overlooking dark crashing ocean waves.",
+          "visual": "ancient stone fortress sea"
+        },
+        {
+          "text": "Bu düzenek, ucunda demir kancası olan dev bir vinçti.",
+          "illustration": "A massive iron grappling claw hanging from heavy ropes on a wooden boom.",
+          "visual": "giant iron grappling hook"
+        },
+        {
+          "text": "Roma donanması altmış gemiyle karanlıkta kıyıya doğru yaklaştı.",
+          "illustration": "A fleet of ancient wooden warships sailing across a dark sea at night.",
+          "visual": "ancient wooden warship sea"
+        },
+        {
+          "text": "Kanca ansızın gemilerin burnuna kenetlendi.",
+          "illustration": "A heavy iron grappling hook gripping the wooden bow of an ancient warship.",
+          "visual": "iron hook ship bow"
+        },
+        {
+          "text": "Gemiyi havaya kaldırıp kayalara veya suya bırakarak devirdi.",
+          "illustration": "An ancient wooden ship tilted vertically in mid-air above crashing waves and jagged rocks.",
+          "visual": "wooden ship capsizing water"
+        },
+        {
+          "text": "Tekneleri öyle sarstı ki askerler suya döküldü.",
+          "illustration": "Ancient soldiers falling from a violently shaken wooden deck into turbulent water.",
+          "visual": "ancient soldiers falling water"
+        },
+        {
+          "text": "Romalı komutan Marcellus, bu makineler yüzünden ağır kayıplar verdi.",
+          "illustration": "A Roman commander in ornate antique armor looking in shock toward a dark coast.",
+          "visual": "roman general ancient armor"
+        },
+        {
+          "text": "İşte bu pençe, gece vakti surlara yaklaşan gemileri sudan koparıyordu. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "An enormous wooden crane mechanism lifting an ancient warship high out of the water.",
+          "visual": "ancient crane lifting ship"
+        }
+      ],
+      "comment_question": "Sizce antik çağın en yaratıcı mühendislik icadı bu pençe olabilir mi?",
+      "source": {
+        "topic": "Claw of Archimedes",
+        "article": "Claw of Archimedes",
+        "url": "https://en.wikipedia.org/wiki/Claw_of_Archimedes"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796495315.422943
+  },
   "oncelikli": []
 }
