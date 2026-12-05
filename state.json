@@ -601,7 +601,86 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 10
+    "count": 11
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b145171754550b7d4f12c74",
+    "story": {
+      "source_index": 0,
+      "hook_text": "When Microwaves Fooled Radio Astronomers",
+      "title": "How a Microwave Created Astronomy's Perytons",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#astronomy",
+        "#oddorigins"
+      ],
+      "scenes": [
+        {
+          "text": "Mysterious radio pulses mimicking deep space once baffled radio astronomers.",
+          "illustration": "Astronomers in an observatory control room staring puzzled at glowing computer monitors displaying spike patterns.",
+          "visual": "astronomers in observatory"
+        },
+        {
+          "text": "Researchers gave these phantom millisecond sweeps a strange label.",
+          "illustration": "A scientist writing technical frequency charts across a clear glass board.",
+          "visual": "scientist writing data"
+        },
+        {
+          "text": "They called them perytons.",
+          "illustration": "Glowing frequency waveform lines glowing against an indigo starry sky.",
+          "visual": "digital signal waves"
+        },
+        {
+          "text": "A giant dish at Parkes Observatory recorded the descending frequency sweeps.",
+          "illustration": "A massive white radio telescope dish pointed toward a clear daytime sky.",
+          "visual": "radio telescope dish"
+        },
+        {
+          "text": "The pulses looked remarkably like distant fast radio bursts.",
+          "illustration": "A computerized spectrogram showing a bright curving burst of colorful radio frequencies.",
+          "visual": "audio frequency visualizer"
+        },
+        {
+          "text": "Yet these waves struck multiple telescope beams at the same instant.",
+          "illustration": "A technical sensor diagram displaying several circular beam detectors flashing simultaneously.",
+          "visual": "radar screen display"
+        },
+        {
+          "text": "That multi-beam pattern proved the strange bursts originated on Earth.",
+          "illustration": "Planet Earth viewed from space with concentric signal rings radiating from ground level.",
+          "visual": "planet earth orbit"
+        },
+        {
+          "text": "Telescope data confirmed the signal source was local.",
+          "illustration": "An engineer inspecting electronic monitoring equipment inside an observatory facility.",
+          "visual": "laboratory hallway walking"
+        },
+        {
+          "text": "The culprit was a microwave oven sitting nearby.",
+          "illustration": "A stainless steel microwave oven resting quietly on a laboratory breakroom counter.",
+          "visual": "microwave oven counter"
+        },
+        {
+          "text": "Opening its door prematurely released each sweeping radio pulse.",
+          "illustration": "A hand pulling open a microwave oven door while subtle glowing energy waves disperse.",
+          "visual": "opening microwave door"
+        },
+        {
+          "text": "A kitchen appliance had mimicked the deepest signals of space. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A compact microwave oven placed near a window framing the vast cosmos outside.",
+          "visual": "starry sky window"
+        }
+      ],
+      "comment_question": "What everyday object do you think could easily fool modern scientists?",
+      "source": {
+        "topic": "Peryton (astronomy)",
+        "article": "Peryton (astronomy)",
+        "url": "https://en.wikipedia.org/wiki/Peryton_(astronomy)"
+      },
+      "format": "classic"
+    },
+    "priority": null,
+    "created": 1796494410.0529497
+  }
 }
