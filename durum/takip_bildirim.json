@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T00:50:00Z",
+  "guncelleme": "2026-12-05T06:30:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -96,12 +96,13 @@
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 8/62, tr 4/40 (Aralik); Fliki 7 Aralik'ta yenilenir, yeterli"
     },
     "2026-12-05": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:28Z daily.yml (47438512631) yesil, Fliki siparisleri kaydedildi (en Crooked Forest, tr Argus Panoptes); 15:20Z long.yml yesil. Bekleyen siparisler icin 00:18Z elle tetiklendi (47453373456, yesil): en BmBYqouUPW4 (Crooked Forest, yayin 06T18:00Z), tr glT-0VrHOEg (Argus, yayin 06T17:00Z). Yeni en siparisi 6b1359df kaydedildi; tr kuyrugu 07T17:00Z'ye kadar dolu. W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin bugun 18:00Z). Claude 401 bilinen, is yesil. Kirmizi is yok, yayin kacmadi."
+      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:28Z daily.yml (47438512631) yesil, Fliki siparisleri kaydedildi (en Crooked Forest, tr Argus Panoptes); 15:20Z long.yml yesil. Bekleyen siparisler icin 00:18Z elle tetiklendi (47453373456, yesil): en BmBYqouUPW4 (Crooked Forest, yayin 06T18:00Z), tr glT-0VrHOEg (Argus, yayin 06T17:00Z). Yeni en siparisi 6b1359df kaydedildi; tr kuyrugu 07T17:00Z'ye kadar dolu. W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin bugun 18:00Z). Claude 401 bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+      "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 01:21Z long.yml yesil, W49 iki kanal kayitli (tr QXH8svoVpfY yayin 05T18:00Z, en ydu-GmJIsug 07T01:00Z). Bekleyen en siparisi 6b1359df (2. tur) icin 06:18Z'de kanal=en elle tetiklendi (47488213816, yesil): en widphVFd1wc (Traffic wave, yayin 07T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 07T18:00Z, tr 07T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi."
     }
   },
   "bekleyen_fliki": {
-    "en": "6b1359df5709bdae5d6fbcb7",
+    "en": null,
     "tr": null,
-    "not": "2026-12-05T00:25Z itibariyle (1. tur); 2 turdan uzun surerse elle tetikle"
+    "not": "2026-12-05T06:19Z itibariyle bekleyen siparis yok"
   }
 }
