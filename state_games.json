@@ -6,7 +6,8 @@
   "plants-vs-zombies-fusion-edition",
   "hidden-object-clues-and-mysteries",
   "deadly-descent",
-  "good-sort-master"
+  "good-sort-master",
+  "idol-livestream-doll-dress-up"
  ],
  "skipped": [],
  "uploads": [
@@ -55,7 +56,8 @@
    "slug": "deadly-descent",
    "title": "Deadly Descent Driving Simulator",
    "link": "https://hemen-oyna.com/en/game/deadly-descent/?src=yt-games",
-   "publish_at": "2026-12-05T18:00:00Z"
+   "publish_at": "2026-12-05T18:00:00Z",
+   "commented": true
   },
   {
    "id": "8jy4PD-5MUk",
@@ -63,6 +65,13 @@
    "title": "Good Sort Master: Triple Match",
    "link": "https://hemen-oyna.com/en/game/good-sort-master/?src=yt-games",
    "publish_at": "2026-12-06T18:00:00Z"
+  },
+  {
+   "id": "BjP1rNDQ-Nw",
+   "slug": "idol-livestream-doll-dress-up",
+   "title": "Idol Livestream: Doll Dress Up",
+   "link": "https://hemen-oyna.com/en/game/idol-livestream-doll-dress-up/?src=yt-games",
+   "publish_at": "2026-12-07T18:00:00Z"
   }
  ]
 }
