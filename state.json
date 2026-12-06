@@ -623,7 +623,82 @@
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 12
+    "count": 13
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b15a0beba0dc4ff9c19fa15",
+    "story": {
+      "source_index": 0,
+      "hook_text": "The Wonder Beneath the Harbor",
+      "title": "What Really Happened to the Lighthouse of Alexandria?",
+      "hashtags": [
+        "#shorts",
+        "#facts",
+        "#history",
+        "#ancientwonders"
+      ],
+      "scenes": [
+        {
+          "text": "A colossal beacon once guided sailors across the dark sea.",
+          "illustration": "A towering ancient stone lighthouse beaming light across a dark, stormy sea toward sailing ships.",
+          "visual": "ancient stone lighthouse"
+        },
+        {
+          "text": "It was the Lighthouse of Alexandria.",
+          "illustration": "A monumental multi-tiered stone lighthouse standing proudly at the edge of an ancient harbor.",
+          "visual": "alexandria harbor ruins"
+        },
+        {
+          "text": "Ancient builders raised it over one hundred meters high.",
+          "illustration": "Ancient Egyptian masons constructing the massive lower foundation blocks of an enormous stone tower.",
+          "visual": "ancient egyptian masonry"
+        },
+        {
+          "text": "For centuries, it remained one of the tallest structures on Earth.",
+          "illustration": "The soaring white stone tower dominating the ancient Mediterranean coastline under bright daylight.",
+          "visual": "ancient wonder tower"
+        },
+        {
+          "text": "Then three massive earthquakes shattered the giant stone tower.",
+          "illustration": "Violent tremors fracturing the stone walls of the ancient lighthouse as dust and debris fall.",
+          "visual": "earthquake stone ruins"
+        },
+        {
+          "text": "Workers later used its fallen blocks to build a coastal citadel.",
+          "illustration": "Medieval laborers placing heavy salvaged limestone blocks into the walls of a fortified seaside fortress.",
+          "visual": "citadel stone fortress"
+        },
+        {
+          "text": "Other fractured stones plunged into Alexandria's harbor waters.",
+          "illustration": "Massive carved stone blocks sinking through turquoise sea water toward the harbor floor.",
+          "visual": "underwater harbor stones"
+        },
+        {
+          "text": "Divers finally rediscovered those submerged ruins on the seabed.",
+          "illustration": "Scuba divers swimming over enormous fallen stone columns and carved blocks resting on the ocean floor.",
+          "visual": "scuba diver underwater"
+        },
+        {
+          "text": "Researchers recently brought carved entrance stones back to the surface.",
+          "illustration": "Heavy machinery and archaeologists hoisting a large ancient threshold stone dripping wet out of the harbor.",
+          "visual": "archaeologist stone slab"
+        },
+        {
+          "text": "Yet much of that ancient beacon still sleeps beneath the sea. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Ancient carved stone pillars half-buried in sea sand with shafts of sunlight filtering down from above.",
+          "visual": "sunken ancient ruins"
+        }
+      ],
+      "comment_question": "What would you feel diving among the sunken stones of this ancient wonder?",
+      "source": {
+        "topic": "Lighthouse of Alexandria",
+        "article": "Lighthouse of Alexandria",
+        "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+      },
+      "format": "classic",
+      "category": null
+    },
+    "priority": "Lighthouse of Alexandria",
+    "created": 1796580243.3769095
+  }
 }
