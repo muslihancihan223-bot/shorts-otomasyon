@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T00:25:00Z",
+  "guncelleme": "2026-12-06T06:32:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -104,11 +104,9 @@
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 11/62, tr 6/40; Fliki 7 Aralik'ta yenilenir, yeterli"
     },
     "2026-12-06": {
-      "not_0317": "03:17 TR kontrolu: 23:59Z daily.yml zamanlanmis is (47585315128) yesil: bekleyen siparisler yuklendi en K59Ilvshzfo (Perytons, yayin 07T18:00Z), tr ZXhZy3Bd4Lk (Arsimet pencesi, yayin 07T17:00Z). Yeni en siparisi 6b14a784 kaydedildi (siradaki bos slot en 08T01:00Z); tr kuyrugu 08T17:00Z bos slota kadar dolu. W49 uzun iki kanal kayitli. Gemini 503/Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok."
+      "not_0317": "03:17 TR kontrolu: 23:59Z daily.yml zamanlanmis is (47585315128) yesil: bekleyen siparisler yuklendi en K59Ilvshzfo (Perytons, yayin 07T18:00Z), tr ZXhZy3Bd4Lk (Arsimet pencesi, yayin 07T17:00Z). Yeni en siparisi 6b14a784 kaydedildi (siradaki bos slot en 08T01:00Z); tr kuyrugu 08T17:00Z bos slota kadar dolu. W49 uzun iki kanal kayitli. Gemini 503/Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
+      "not_0917": "09:17 TR kontrolu: 23:59Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 00:32Z long.yml yesil: tr W50 Gy6O6i85Ug8 (Dido, yayin 12T18:00Z) yuklendi, en W49 ydu-GmJIsug (yayin 07T01:00Z) kayitli. Bekleyen en siparisi 6b14a784 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47617209055, yesil): en vts57vCF5sM (yayin 08T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi."
     }
   },
-  "bekleyen_fliki": {
-    "en": "6b14a7840ab82a25095a58fa",
-    "not": "2026-12-06T00:20Z kaydedildi (1. tur); 09:17 turunda yuklenmeli"
-  }
+  "bekleyen_fliki": {}
 }
