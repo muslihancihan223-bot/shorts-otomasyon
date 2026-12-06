@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Zipper",
     "Voynich manuscript",
     "Socotra",
     "Kola Superdeep Borehole",
@@ -60,9 +59,10 @@
     "Blood Falls",
     "Anamorphosis",
     "Crooked Forest",
-    "Traffic wave"
+    "Traffic wave",
+    "Peryton (astronomy)"
   ],
-  "last_publish_at": "2026-12-07T01:00:00Z",
+  "last_publish_at": "2026-12-07T18:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -596,91 +596,96 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Have you ever experienced a sudden highway slowdown with no visible cause?"
+    },
+    {
+      "id": "K59Ilvshzfo",
+      "topic": "Peryton (astronomy)",
+      "article": "Peryton (astronomy)",
+      "url": "https://en.wikipedia.org/wiki/Peryton_(astronomy)",
+      "publish_at": "2026-12-07T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What everyday object do you think could easily fool modern scientists?"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 11
+    "count": 12
   },
   "fliki_pending": {
-    "file_id": "6b145171754550b7d4f12c74",
+    "file_id": "6b14a7840ab82a25095a58fa",
     "story": {
       "source_index": 0,
-      "hook_text": "When Microwaves Fooled Radio Astronomers",
-      "title": "How a Microwave Created Astronomy's Perytons",
+      "hook_text": "A Massive Hole in Deep Space",
+      "title": "The Boötes Void: The Great Nothing of Deep Space",
       "hashtags": [
         "#shorts",
-        "#facts",
+        "#space",
         "#astronomy",
-        "#oddorigins"
+        "#sciencefacts"
       ],
       "scenes": [
         {
-          "text": "Mysterious radio pulses mimicking deep space once baffled radio astronomers.",
-          "illustration": "Astronomers in an observatory control room staring puzzled at glowing computer monitors displaying spike patterns.",
-          "visual": "astronomers in observatory"
+          "text": "A massive sphere in deep space is almost completely deserted.",
+          "illustration": "A giant spherical pocket of pure pitch-black space surrounded by faint glowing stars.",
+          "visual": "deep space void"
         },
         {
-          "text": "Researchers gave these phantom millisecond sweeps a strange label.",
-          "illustration": "A scientist writing technical frequency charts across a clear glass board.",
-          "visual": "scientist writing data"
+          "text": "Astronomers named this cosmic desert the Boötes Void.",
+          "illustration": "The stars of the constellation Boötes shining against a deep velvet cosmos.",
+          "visual": "night sky constellation"
         },
         {
-          "text": "They called them perytons.",
-          "illustration": "Glowing frequency waveform lines glowing against an indigo starry sky.",
-          "visual": "digital signal waves"
+          "text": "A normal expanse of this size should contain two thousand glowing galaxies.",
+          "illustration": "A dense cosmic field packed with hundreds of colorful swirling spiral galaxies.",
+          "visual": "spiral galaxy cluster"
         },
         {
-          "text": "A giant dish at Parkes Observatory recorded the descending frequency sweeps.",
-          "illustration": "A massive white radio telescope dish pointed toward a clear daytime sky.",
-          "visual": "radio telescope dish"
+          "text": "Space surveys revealed only sixty isolated galaxies floating inside.",
+          "illustration": "A lone, tiny spiral galaxy adrift in a gigantic expanse of blackness.",
+          "visual": "isolated distant galaxy"
         },
         {
-          "text": "The pulses looked remarkably like distant fast radio bursts.",
-          "illustration": "A computerized spectrogram showing a bright curving burst of colorful radio frequencies.",
-          "visual": "audio frequency visualizer"
+          "text": "This giant supervoid stretches nearly two hundred million light-years in radius.",
+          "illustration": "A massive three-dimensional bubble of empty space dominating a starry map.",
+          "visual": "dark space bubble"
         },
         {
-          "text": "Yet these waves struck multiple telescope beams at the same instant.",
-          "illustration": "A technical sensor diagram displaying several circular beam detectors flashing simultaneously.",
-          "visual": "radar screen display"
-        },
-        {
-          "text": "That multi-beam pattern proved the strange bursts originated on Earth.",
-          "illustration": "Planet Earth viewed from space with concentric signal rings radiating from ground level.",
+          "text": "Its eerie center sits seven hundred million light-years away from Earth.",
+          "illustration": "Planet Earth seen from far orbit, glowing softly against the distant cosmos.",
           "visual": "planet earth orbit"
         },
         {
-          "text": "Telescope data confirmed the signal source was local.",
-          "illustration": "An engineer inspecting electronic monitoring equipment inside an observatory facility.",
-          "visual": "laboratory hallway walking"
+          "text": "Astronomer Robert Kirshner first mapped the dark region in nineteen eighty-one.",
+          "illustration": "A vintage astronomical observatory dome open under a clear starry night.",
+          "visual": "astronomer observatory telescope"
         },
         {
-          "text": "The culprit was a microwave oven sitting nearby.",
-          "illustration": "A stainless steel microwave oven resting quietly on a laboratory breakroom counter.",
-          "visual": "microwave oven counter"
+          "text": "Bright superclusters of galaxies gather tightly along its outer edges.",
+          "illustration": "Brilliant clusters of glowing galaxies outlining the perimeter of a dark void.",
+          "visual": "galaxy supercluster glowing"
         },
         {
-          "text": "Opening its door prematurely released each sweeping radio pulse.",
-          "illustration": "A hand pulling open a microwave oven door while subtle glowing energy waves disperse.",
-          "visual": "opening microwave door"
+          "text": "Observers often call this silent cosmic pocket the Great Nothing.",
+          "illustration": "An endless expanse of shadowy space with distant filaments of starlight.",
+          "visual": "dark universe abyss"
         },
         {
-          "text": "A kitchen appliance had mimicked the deepest signals of space. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A compact microwave oven placed near a window framing the vast cosmos outside.",
-          "visual": "starry sky window"
+          "text": "Vast darkness fills a place where thousands of galaxies should exist. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A wide cosmic web view showing a massive hollow cavity in space.",
+          "visual": "cosmic web void"
         }
       ],
-      "comment_question": "What everyday object do you think could easily fool modern scientists?",
+      "comment_question": "What would it feel like to look out into space and see almost no galaxies at all?",
       "source": {
-        "topic": "Peryton (astronomy)",
-        "article": "Peryton (astronomy)",
-        "url": "https://en.wikipedia.org/wiki/Peryton_(astronomy)"
+        "topic": "Boötes Void",
+        "article": "Boötes Void",
+        "url": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void"
       },
       "format": "classic"
     },
     "priority": null,
-    "created": 1796494410.0529497
+    "created": 1796516445.478403
   }
 }
