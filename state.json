@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Voynich manuscript",
     "Socotra",
     "Kola Superdeep Borehole",
     "Greek fire",
@@ -60,9 +59,10 @@
     "Anamorphosis",
     "Crooked Forest",
     "Traffic wave",
-    "Peryton (astronomy)"
+    "Peryton (astronomy)",
+    "Boötes Void"
   ],
-  "last_publish_at": "2026-12-07T18:00:00Z",
+  "last_publish_at": "2026-12-08T01:00:00Z",
   "uploads": [
     {
       "id": "RgMB3UufYSg",
@@ -606,6 +606,16 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What everyday object do you think could easily fool modern scientists?"
+    },
+    {
+      "id": "vts57vCF5sM",
+      "topic": "Boötes Void",
+      "article": "Boötes Void",
+      "url": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void",
+      "publish_at": "2026-12-08T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What would it feel like to look out into space and see almost no galaxies at all?"
     }
   ],
   "oncelikli": [],
@@ -613,79 +623,5 @@
     "month": "2026-12",
     "count": 12
   },
-  "fliki_pending": {
-    "file_id": "6b14a7840ab82a25095a58fa",
-    "story": {
-      "source_index": 0,
-      "hook_text": "A Massive Hole in Deep Space",
-      "title": "The Boötes Void: The Great Nothing of Deep Space",
-      "hashtags": [
-        "#shorts",
-        "#space",
-        "#astronomy",
-        "#sciencefacts"
-      ],
-      "scenes": [
-        {
-          "text": "A massive sphere in deep space is almost completely deserted.",
-          "illustration": "A giant spherical pocket of pure pitch-black space surrounded by faint glowing stars.",
-          "visual": "deep space void"
-        },
-        {
-          "text": "Astronomers named this cosmic desert the Boötes Void.",
-          "illustration": "The stars of the constellation Boötes shining against a deep velvet cosmos.",
-          "visual": "night sky constellation"
-        },
-        {
-          "text": "A normal expanse of this size should contain two thousand glowing galaxies.",
-          "illustration": "A dense cosmic field packed with hundreds of colorful swirling spiral galaxies.",
-          "visual": "spiral galaxy cluster"
-        },
-        {
-          "text": "Space surveys revealed only sixty isolated galaxies floating inside.",
-          "illustration": "A lone, tiny spiral galaxy adrift in a gigantic expanse of blackness.",
-          "visual": "isolated distant galaxy"
-        },
-        {
-          "text": "This giant supervoid stretches nearly two hundred million light-years in radius.",
-          "illustration": "A massive three-dimensional bubble of empty space dominating a starry map.",
-          "visual": "dark space bubble"
-        },
-        {
-          "text": "Its eerie center sits seven hundred million light-years away from Earth.",
-          "illustration": "Planet Earth seen from far orbit, glowing softly against the distant cosmos.",
-          "visual": "planet earth orbit"
-        },
-        {
-          "text": "Astronomer Robert Kirshner first mapped the dark region in nineteen eighty-one.",
-          "illustration": "A vintage astronomical observatory dome open under a clear starry night.",
-          "visual": "astronomer observatory telescope"
-        },
-        {
-          "text": "Bright superclusters of galaxies gather tightly along its outer edges.",
-          "illustration": "Brilliant clusters of glowing galaxies outlining the perimeter of a dark void.",
-          "visual": "galaxy supercluster glowing"
-        },
-        {
-          "text": "Observers often call this silent cosmic pocket the Great Nothing.",
-          "illustration": "An endless expanse of shadowy space with distant filaments of starlight.",
-          "visual": "dark universe abyss"
-        },
-        {
-          "text": "Vast darkness fills a place where thousands of galaxies should exist. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A wide cosmic web view showing a massive hollow cavity in space.",
-          "visual": "cosmic web void"
-        }
-      ],
-      "comment_question": "What would it feel like to look out into space and see almost no galaxies at all?",
-      "source": {
-        "topic": "Boötes Void",
-        "article": "Boötes Void",
-        "url": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void"
-      },
-      "format": "classic"
-    },
-    "priority": null,
-    "created": 1796516445.478403
-  }
+  "fliki_pending": null
 }
