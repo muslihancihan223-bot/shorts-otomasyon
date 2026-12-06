@@ -126,6 +126,10 @@ CHANNELS = {
             "Trojan War and Homeric epics", "Hittites and ancient Anatolia", "lost cities and ancient wonders",
             "legendary kings and queens of antiquity", "Book of Dede Korkut and Turkic epics",
             "mythical creatures around the world", "ancient battles and famous last stands",
+            # 6 Aralik 2026 haftalik degisiklik: filozof Short'lari 3/3 kanal ortalamasinin ustunde
+            # (Diogenes 1.217, Sokrates 1.249, Pythagoras 570; ayni donem tr ort. ~300-470). Etki 13 Aralik'ta:
+            # bu alandan gelen Short'lar (uploads[].category) kanal medyanina gore okunacak.
+            "famous ancient philosophers and their surprising lives",
         ],
     },
 }
@@ -378,9 +382,13 @@ def wikipedia_context(topic):
     return {"topic": topic, "article": pages[0]["title"],
             "url": pages[0].get("fullurl", ""), "text": pages[0]["extract"]}
 
+LAST_CATEGORY = None   # haftalik analiz icin: hangi alandan gelen Short nasil gitti
+
 def propose_topics(used):
     """Rastgele alandan genel kultur konusu ister. Donus: konu, Wikipedia basliklari."""
+    global LAST_CATEGORY
     category = random.choice(CATEGORIES)
+    LAST_CATEGORY = category
     print("[konu] alan:", category)
     data = parse_json_block(ask_ai(
         "Suggest 10 English Wikipedia article titles in the field of '" + category + "' that could "
@@ -540,6 +548,7 @@ def make_story(sources, fmt="story"):
     print("[main] secilen konu:", story["source"]["topic"], "| kaynak:", story["source"]["article"],
           "| format:", fmt)
     story["format"] = fmt
+    story["category"] = LAST_CATEGORY
     return add_series_closing(story)
 
 
@@ -1262,7 +1271,8 @@ def publish(story, mp4, engine, state, priority=None):
     state["uploads"] = (state.get("uploads", []) + [{
         "id": video_id, "topic": src["topic"], "article": src["article"],
         "url": src["url"], "publish_at": format_slot(slot), "engine": engine,
-        "format": story.get("format"), "question": story.get("comment_question") or None}])[-60:]
+        "format": story.get("format"), "question": story.get("comment_question") or None,
+        "category": story.get("category") or ("oncelikli" if priority else None)}])[-60:]
     save_state(state)
     print("[main] tamamlandi.")
 
