@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Socotra",
     "Kola Superdeep Borehole",
     "Greek fire",
     "Today (American TV program)",
@@ -60,17 +59,11 @@
     "Crooked Forest",
     "Traffic wave",
     "Peryton (astronomy)",
-    "Boötes Void"
+    "Boötes Void",
+    "Lighthouse of Alexandria"
   ],
-  "last_publish_at": "2026-12-08T01:00:00Z",
+  "last_publish_at": "2026-12-08T18:00:00Z",
   "uploads": [
-    {
-      "id": "RgMB3UufYSg",
-      "topic": "Socotra",
-      "article": "Socotra",
-      "url": "https://en.wikipedia.org/wiki/Socotra",
-      "publish_at": "2026-11-07T01:00:00Z"
-    },
     {
       "id": "maUf-XlPlHI",
       "topic": "Kola Superdeep Borehole",
@@ -616,89 +609,108 @@
       "engine": "fliki",
       "format": "classic",
       "question": "What would it feel like to look out into space and see almost no galaxies at all?"
+    },
+    {
+      "id": "udAGCOsRkc8",
+      "topic": "Lighthouse of Alexandria",
+      "article": "Lighthouse of Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+      "publish_at": "2026-12-08T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What would you feel diving among the sunken stones of this ancient wonder?",
+      "category": "oncelikli"
     }
   ],
-  "oncelikli": [
-    "Lighthouse of Alexandria"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 13
+    "count": 14
   },
   "fliki_pending": {
-    "file_id": "6b15a0beba0dc4ff9c19fa15",
+    "file_id": "6b15fb190f8011c0d994431e",
     "story": {
-      "source_index": 0,
-      "hook_text": "The Wonder Beneath the Harbor",
-      "title": "What Really Happened to the Lighthouse of Alexandria?",
+      "source_index": 2,
+      "hook_text": "Democracy's Strange Lottery Machine",
+      "title": "How the Kleroterion Chose Athenian Leaders",
       "hashtags": [
         "#shorts",
-        "#facts",
         "#history",
-        "#ancientwonders"
+        "#ancientgreece",
+        "#democracy"
       ],
       "scenes": [
         {
-          "text": "A colossal beacon once guided sailors across the dark sea.",
-          "illustration": "A towering ancient stone lighthouse beaming light across a dark, stormy sea toward sailing ships.",
-          "visual": "ancient stone lighthouse"
+          "text": "Ancient Athens chose its officials using a mysterious stone machine.",
+          "illustration": "A weathered stone monument standing in an open ancient Athenian square under sunlight.",
+          "visual": "ancient athens acropolis"
         },
         {
-          "text": "It was the Lighthouse of Alexandria.",
-          "illustration": "A monumental multi-tiered stone lighthouse standing proudly at the edge of an ancient harbor.",
-          "visual": "alexandria harbor ruins"
+          "text": "This ancient device was the kleroterion.",
+          "illustration": "A tall limestone slab carved with neat vertical lines and mechanical attachments.",
+          "visual": "ancient greek stone"
         },
         {
-          "text": "Ancient builders raised it over one hundred meters high.",
-          "illustration": "Ancient Egyptian masons constructing the massive lower foundation blocks of an enormous stone tower.",
-          "visual": "ancient egyptian masonry"
+          "text": "The carved stone slab featured rows of narrow cut slots.",
+          "illustration": "A close view of horizontal rows of thin slots chiseled into flat stone.",
+          "visual": "stone carving slots"
         },
         {
-          "text": "For centuries, it remained one of the tallest structures on Earth.",
-          "illustration": "The soaring white stone tower dominating the ancient Mediterranean coastline under bright daylight.",
-          "visual": "ancient wonder tower"
+          "text": "Citizens placed their small tokens directly into the slots.",
+          "illustration": "Hands slipping flat bronze citizen tokens into carved stone slots.",
+          "visual": "bronze tokens hands"
         },
         {
-          "text": "Then three massive earthquakes shattered the giant stone tower.",
-          "illustration": "Violent tremors fracturing the stone walls of the ancient lighthouse as dust and debris fall.",
-          "visual": "earthquake stone ruins"
+          "text": "Each vertical column held tokens from one Athenian tribe.",
+          "illustration": "Ten tall columns of metal tokens lined up neatly across the stone facade.",
+          "visual": "ancient stone column"
         },
         {
-          "text": "Workers later used its fallen blocks to build a coastal citadel.",
-          "illustration": "Medieval laborers placing heavy salvaged limestone blocks into the walls of a fortified seaside fortress.",
-          "visual": "citadel stone fortress"
+          "text": "An attached pipe was loaded with differently colored dice.",
+          "illustration": "A vertical metal tube fixed to the stone filled with dark and light dice.",
+          "visual": "antique bronze pipe"
         },
         {
-          "text": "Other fractured stones plunged into Alexandria's harbor waters.",
-          "illustration": "Massive carved stone blocks sinking through turquoise sea water toward the harbor floor.",
-          "visual": "underwater harbor stones"
+          "text": "A clever mechanism released these dice one by one.",
+          "illustration": "A small mechanical stop at the base of a bronze tube releasing a single die.",
+          "visual": "rolling ancient dice"
         },
         {
-          "text": "Divers finally rediscovered those submerged ruins on the seabed.",
-          "illustration": "Scuba divers swimming over enormous fallen stone columns and carved blocks resting on the ocean floor.",
-          "visual": "scuba diver underwater"
+          "text": "Each falling die determined an entire row of citizens.",
+          "illustration": "A colored die dropping beside a full horizontal row of inserted tokens.",
+          "visual": "dice falling table"
         },
         {
-          "text": "Researchers recently brought carved entrance stones back to the surface.",
-          "illustration": "Heavy machinery and archaeologists hoisting a large ancient threshold stone dripping wet out of the harbor.",
-          "visual": "archaeologist stone slab"
+          "text": "One color meant every person in that row was selected.",
+          "illustration": "Athenian men stepping forward with relief as their row of tokens is approved.",
+          "visual": "ancient greek citizens"
         },
         {
-          "text": "Yet much of that ancient beacon still sleeps beneath the sea. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Ancient carved stone pillars half-buried in sea sand with shafts of sunlight filtering down from above.",
-          "visual": "sunken ancient ruins"
+          "text": "The alternate color discarded all candidates in that row.",
+          "illustration": "A row of bronze tokens being removed from the stone slots after elimination.",
+          "visual": "antique bronze pieces"
+        },
+        {
+          "text": "This process appointed state officials and vast court juries.",
+          "illustration": "A large Athenian court chamber filled with randomly chosen citizen jurors.",
+          "visual": "ancient greek court"
+        },
+        {
+          "text": "Pure chance chose the leaders of Athenian democracy. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Sunlight illuminating the weathered stone lottery slab standing among ancient marble ruins.",
+          "visual": "athenian democracy ruins"
         }
       ],
-      "comment_question": "What would you feel diving among the sunken stones of this ancient wonder?",
+      "comment_question": "How would modern politics change if our leaders were chosen by a lottery machine?",
       "source": {
-        "topic": "Lighthouse of Alexandria",
-        "article": "Lighthouse of Alexandria",
-        "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+        "topic": "Kleroterion",
+        "article": "Kleroterion",
+        "url": "https://en.wikipedia.org/wiki/Kleroterion"
       },
       "format": "classic",
-      "category": null
+      "category": "ancient civilizations"
     },
-    "priority": "Lighthouse of Alexandria",
-    "created": 1796580243.3769095
+    "priority": null,
+    "created": 1796603373.5766366
   }
 }
