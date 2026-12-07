@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T18:32:00Z",
+  "guncelleme": "2026-12-07T00:40:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -110,16 +110,15 @@
       "not_2117": "21:17 TR kontrolu: 17:50Z daily.yml zamanlanmis is (47681504264) yesil: Fliki siparisleri kaydedildi en 6b15a0be (Lighthouse of Alexandria), tr 6b15a5a6 (1. tur, sonraki turda yuklenmeli); kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. 08:09Z long.yml yesil, en W49 / tr W50 kayitli; en W50 Persembe long.yml ile uretilecek. Claude 401 bilinen, is yesil. Kirmizi main isi yok, yayin riski yok.",
       "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-6: 47 kosu ~505 dk duvar suresi, tahmini ay sonu ~2700 dk, sinira yakin degil",
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 13/62, tr 6/40; bekleyen siparisler en 6b15a0be, tr 6b15a5a6 (1. tur); Fliki 7 Aralik'ta yenilenir, yeterli"
+    },
+    "2026-12-07": {
+      "not_0317": "03:17 TR kontrolu: 17:50Z daily.yml yesil, 20:54Z long.yml yesil (en W49 / tr W50 kayitli). 00:10Z daily.yml zamanlanmis is (47720604439) yesil: bekleyen siparisler (2. tur) yuklendi en udAGCOsRkc8 (Lighthouse of Alexandria, yayin 08T18:00Z), tr rCk7oOkKD1g (Idunn, yayin 08T17:00Z). Yeni en siparisi 6b15fb19 (Kleroterion) kaydedildi; tr kuyrugu 09T17:00Z bos slota kadar dolu. Kirmizi is yok, yayin riski yok."
     }
   },
   "bekleyen_fliki": {
     "en": {
-      "id": "6b15a0beba0dc4ff9c19fa15",
-      "ilk_tur": "2026-12-06T21:17+03"
-    },
-    "tr": {
-      "id": "6b15a5a6af05fe701a3ca5ac",
-      "ilk_tur": "2026-12-06T21:17+03"
+      "file_id": "6b15fb190f8011c0d994431e",
+      "ilk_tur": "2026-12-07T00:29Z"
     }
   }
 }
