@@ -366,8 +366,84 @@
   ],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 7
+    "count": 8
   },
-  "fliki_pending": null,
+  "fliki_pending": {
+    "file_id": "6b173ee33b14f064a5b925d3",
+    "story": {
+      "source_index": 4,
+      "hook_text": "Hem Kuşatan Hem Kuşatılan Ordu",
+      "title": "Alesia Kuşatması: Sezar'ın Çifte Duvar Taktiği",
+      "hashtags": [
+        "#tarih",
+        "#antikroma",
+        "#roma",
+        "#askeritarih",
+        "#shorts"
+      ],
+      "scenes": [
+        {
+          "text": "Bir ordu aynı anda hem kuşatan hem de kuşatılan oldu.",
+          "illustration": "An ancient army camp set on a vast hillside under a dark stormy sky.",
+          "visual": "roman army encampment"
+        },
+        {
+          "text": "Bu çarpışmanın adı Alesia'ydı.",
+          "illustration": "A massive fortified ancient hill settlement towering over a misty valley.",
+          "visual": "ancient hilltop fortress"
+        },
+        {
+          "text": "Jül Sezar, Galya savaşçılarını yüksek bir kaleye hapsetti.",
+          "illustration": "A Roman general in red cloak looking at a distant hilltop fortress.",
+          "visual": "roman general armor"
+        },
+        {
+          "text": "Sur arkasında kabile lideri Vercingetorix sonuna kadar direndi.",
+          "illustration": "A Celtic chieftain with long hair standing defiantly behind wooden ramparts.",
+          "visual": "celtic warrior shield"
+        },
+        {
+          "text": "Derken dışarıdan devasa bir Galya yardım birliği yaklaştı.",
+          "illustration": "Thousands of tribal warrior reinforcements marching across wide green plains.",
+          "visual": "ancient barbarian warriors"
+        },
+        {
+          "text": "İki ateş arasında kalan Sezar inanılmaz bir plan çizdi.",
+          "illustration": "A commander in a tent planning defenses over a rough parchment map.",
+          "visual": "ancient parchment map"
+        },
+        {
+          "text": "Lejyonlar, tepenin etrafına iki devasa ahşap duvar ördü.",
+          "illustration": "Roman legionaries rapidly building wooden palisades and tall guard towers.",
+          "visual": "ancient wooden fortification"
+        },
+        {
+          "text": "İçteki sur kaledekileri kilitledi, dıştaki sur ise gelenleri durdurdu.",
+          "illustration": "Two concentric lines of wooden fortifications facing opposite directions on the hillside.",
+          "visual": "fortified defensive wall"
+        },
+        {
+          "text": "İki duvar arasında çarpışan Romalılar, Galya'nın bağımsızlığına son verdi.",
+          "illustration": "Roman soldiers locked in shield formation between two timber battlements.",
+          "visual": "roman legionary shields"
+        },
+        {
+          "text": "İşte böylece tek bir ordu hem kuşattı hem de kuşatıldı. Yarın başka bir kayıp efsane, kaçırma.",
+          "illustration": "A high-angle vista of the concentric Roman siege walls encircling the hill.",
+          "visual": "ancient battlefield aerial"
+        }
+      ],
+      "comment_question": "Sizce Sezar'ın çifte duvar taktiği bir askeri deha mı yoksa büyük bir kumar mı?",
+      "source": {
+        "topic": "Battle of Alesia",
+        "article": "Battle of Alesia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia"
+      },
+      "format": "classic",
+      "category": "ancient battles and famous last stands"
+    },
+    "priority": null,
+    "created": 1796686267.4949424
+  },
   "oncelikli": []
 }
