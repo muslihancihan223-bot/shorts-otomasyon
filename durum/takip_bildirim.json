@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T06:25:00Z",
+  "guncelleme": "2026-12-07T12:20:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -113,7 +113,8 @@
     },
     "2026-12-07": {
       "not_0317": "03:17 TR kontrolu: 17:50Z daily.yml yesil, 20:54Z long.yml yesil (en W49 / tr W50 kayitli). 00:10Z daily.yml zamanlanmis is (47720604439) yesil: bekleyen siparisler (2. tur) yuklendi en udAGCOsRkc8 (Lighthouse of Alexandria, yayin 08T18:00Z), tr rCk7oOkKD1g (Idunn, yayin 08T17:00Z). Yeni en siparisi 6b15fb19 (Kleroterion) kaydedildi; tr kuyrugu 09T17:00Z bos slota kadar dolu. Kirmizi is yok, yayin riski yok.",
-      "not_0917": "09:17 TR kontrolu: 00:10Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b15fb19 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47762660307, yesil): en -b3Ao2OnHXk (Kleroterion, yayin 09T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 09T18:00Z, tr 09T17:00Z. W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi."
+      "not_0917": "09:17 TR kontrolu: 00:10Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b15fb19 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47762660307, yesil): en -b3Ao2OnHXk (Kleroterion, yayin 09T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 09T18:00Z, tr 09T17:00Z. W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+      "not_1517": "15:17 TR kontrolu: 07:59Z daily.yml zamanlanmis is (47776325814) yesil, kuyruk dolu (siradaki bos slot en 09T18:00Z, tr 09T17:00Z); 06:17Z elle is yesil (-b3Ao2OnHXk). W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin riski yok."
     }
   },
   "bekleyen_fliki": {}
