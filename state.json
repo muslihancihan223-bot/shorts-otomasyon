@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Kola Superdeep Borehole",
     "Greek fire",
     "Today (American TV program)",
     "Terracotta Army",
@@ -60,18 +59,11 @@
     "Traffic wave",
     "Peryton (astronomy)",
     "Boötes Void",
-    "Lighthouse of Alexandria"
+    "Lighthouse of Alexandria",
+    "Kleroterion"
   ],
-  "last_publish_at": "2026-12-08T18:00:00Z",
+  "last_publish_at": "2026-12-09T01:00:00Z",
   "uploads": [
-    {
-      "id": "maUf-XlPlHI",
-      "topic": "Kola Superdeep Borehole",
-      "article": "Kola Superdeep Borehole",
-      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
-      "publish_at": "2026-11-07T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "MobudJAfc60",
       "topic": "Greek fire",
@@ -620,6 +612,17 @@
       "format": "classic",
       "question": "What would you feel diving among the sunken stones of this ancient wonder?",
       "category": "oncelikli"
+    },
+    {
+      "id": "-b3Ao2OnHXk",
+      "topic": "Kleroterion",
+      "article": "Kleroterion",
+      "url": "https://en.wikipedia.org/wiki/Kleroterion",
+      "publish_at": "2026-12-09T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "How would modern politics change if our leaders were chosen by a lottery machine?",
+      "category": "ancient civilizations"
     }
   ],
   "oncelikli": [],
@@ -627,90 +630,5 @@
     "month": "2026-12",
     "count": 14
   },
-  "fliki_pending": {
-    "file_id": "6b15fb190f8011c0d994431e",
-    "story": {
-      "source_index": 2,
-      "hook_text": "Democracy's Strange Lottery Machine",
-      "title": "How the Kleroterion Chose Athenian Leaders",
-      "hashtags": [
-        "#shorts",
-        "#history",
-        "#ancientgreece",
-        "#democracy"
-      ],
-      "scenes": [
-        {
-          "text": "Ancient Athens chose its officials using a mysterious stone machine.",
-          "illustration": "A weathered stone monument standing in an open ancient Athenian square under sunlight.",
-          "visual": "ancient athens acropolis"
-        },
-        {
-          "text": "This ancient device was the kleroterion.",
-          "illustration": "A tall limestone slab carved with neat vertical lines and mechanical attachments.",
-          "visual": "ancient greek stone"
-        },
-        {
-          "text": "The carved stone slab featured rows of narrow cut slots.",
-          "illustration": "A close view of horizontal rows of thin slots chiseled into flat stone.",
-          "visual": "stone carving slots"
-        },
-        {
-          "text": "Citizens placed their small tokens directly into the slots.",
-          "illustration": "Hands slipping flat bronze citizen tokens into carved stone slots.",
-          "visual": "bronze tokens hands"
-        },
-        {
-          "text": "Each vertical column held tokens from one Athenian tribe.",
-          "illustration": "Ten tall columns of metal tokens lined up neatly across the stone facade.",
-          "visual": "ancient stone column"
-        },
-        {
-          "text": "An attached pipe was loaded with differently colored dice.",
-          "illustration": "A vertical metal tube fixed to the stone filled with dark and light dice.",
-          "visual": "antique bronze pipe"
-        },
-        {
-          "text": "A clever mechanism released these dice one by one.",
-          "illustration": "A small mechanical stop at the base of a bronze tube releasing a single die.",
-          "visual": "rolling ancient dice"
-        },
-        {
-          "text": "Each falling die determined an entire row of citizens.",
-          "illustration": "A colored die dropping beside a full horizontal row of inserted tokens.",
-          "visual": "dice falling table"
-        },
-        {
-          "text": "One color meant every person in that row was selected.",
-          "illustration": "Athenian men stepping forward with relief as their row of tokens is approved.",
-          "visual": "ancient greek citizens"
-        },
-        {
-          "text": "The alternate color discarded all candidates in that row.",
-          "illustration": "A row of bronze tokens being removed from the stone slots after elimination.",
-          "visual": "antique bronze pieces"
-        },
-        {
-          "text": "This process appointed state officials and vast court juries.",
-          "illustration": "A large Athenian court chamber filled with randomly chosen citizen jurors.",
-          "visual": "ancient greek court"
-        },
-        {
-          "text": "Pure chance chose the leaders of Athenian democracy. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Sunlight illuminating the weathered stone lottery slab standing among ancient marble ruins.",
-          "visual": "athenian democracy ruins"
-        }
-      ],
-      "comment_question": "How would modern politics change if our leaders were chosen by a lottery machine?",
-      "source": {
-        "topic": "Kleroterion",
-        "article": "Kleroterion",
-        "url": "https://en.wikipedia.org/wiki/Kleroterion"
-      },
-      "format": "classic",
-      "category": "ancient civilizations"
-    },
-    "priority": null,
-    "created": 1796603373.5766366
-  }
+  "fliki_pending": null
 }
