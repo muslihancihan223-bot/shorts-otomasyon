@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Cyclopes",
     "Hestia",
     "Cronus",
     "Gaia",
@@ -60,9 +59,10 @@
     "Pegasus",
     "Zenobia",
     "Argus Panoptes",
-    "Claw of Archimedes"
+    "Claw of Archimedes",
+    "Iðunn"
   ],
-  "last_publish_at": "2026-12-07T17:00:00Z",
+  "last_publish_at": "2026-12-08T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -351,93 +351,23 @@
       "engine": "fliki",
       "format": "classic",
       "question": "Sizce antik çağın en yaratıcı mühendislik icadı bu pençe olabilir mi?"
+    },
+    {
+      "id": "rCk7oOkKD1g",
+      "topic": "Iðunn",
+      "article": "Iðunn",
+      "url": "https://en.wikipedia.org/wiki/I%C3%B0unn",
+      "publish_at": "2026-12-08T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Sizce Loki bu büyük ihanetten sonra tanrıların arasında nasıl kalabildi?",
+      "category": "Norse mythology"
     }
   ],
   "fliki_usage": {
     "month": "2026-12",
     "count": 7
   },
-  "fliki_pending": {
-    "file_id": "6b15a5a6af05fe701a3ca5ac",
-    "story": {
-      "source_index": 5,
-      "hook_text": "Tanrıların Yaşlandığı O Gün",
-      "title": "İskandinav Tanrılarını Yaşlandıran Kaçırılma: İðunn Efsanesi",
-      "hashtags": [
-        "#mitoloji",
-        "#iskandinavmitolojisi",
-        "#efsaneler",
-        "#tarih",
-        "#shorts"
-      ],
-      "scenes": [
-        {
-          "text": "İskandinav tanrılarının hiç yaşlanmamasının ardında tek bir tanrıça vardı.",
-          "illustration": "A serene Norse goddess standing in an ethereal golden orchard holding a woven basket.",
-          "visual": "mythical golden orchard"
-        },
-        {
-          "text": "Adı İðunn'du.",
-          "illustration": "Close-up portrait of goddess Idunn with a gentle expression and glowing golden aura.",
-          "visual": "goddess portrait mythology"
-        },
-        {
-          "text": "Tanrılara sonsuz gençlik veren sihirli elmaları sepetinde saklıyordu.",
-          "illustration": "Golden enchanted apples glowing softly inside a rustic wooden basket.",
-          "visual": "golden apples basket"
-        },
-        {
-          "text": "Kurnaz Loki onu kandırıp ormanın derinliklerine çekti.",
-          "illustration": "The trickster Loki leading Idunn through a shadowy ancient pine forest.",
-          "visual": "dark nordic forest"
-        },
-        {
-          "text": "Dev Þjazi devasa bir kartal kılığında inip tanrıçayı kaçırdı.",
-          "illustration": "A gigantic mythical eagle with sharp talons snatching the goddess from the trees.",
-          "visual": "giant eagle flying"
-        },
-        {
-          "text": "Onun yokluğunda yüce tanrıların saçları ağardı, yüzleri çöktü.",
-          "illustration": "Mighty Norse gods sitting on thrones suddenly looking frail with grey hair.",
-          "visual": "old medieval king"
-        },
-        {
-          "text": "Köşeye sıkışan Loki bir doğan kılığına büründü.",
-          "illustration": "Loki transforming into a swift peregrine falcon soaring through the snowy sky.",
-          "visual": "falcon flying sky"
-        },
-        {
-          "text": "İðunn'u minik bir fındığa çevirip pençelerinde taşıdı.",
-          "illustration": "A flying falcon clutching a glowing enchanted nut tightly in its talons.",
-          "visual": "falcon talons flying"
-        },
-        {
-          "text": "Asgard avlusundaki tanrılar peşlerindeki dev kartal için büyük bir ateş yaktı.",
-          "illustration": "Norse gods lighting a massive blazing bonfire inside the stone fortress walls.",
-          "visual": "giant bonfire night"
-        },
-        {
-          "text": "Kartal alevlere kapılırken İðunn saraya sağ salim ulaştı.",
-          "illustration": "The giant pursuing eagle engulfed in bright flames above the fortress courtyard.",
-          "visual": "flames rising fortress"
-        },
-        {
-          "text": "Ve tanrılar, gençliklerini koruyan o elmalara yeniden kavuştu. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "Restored youthful gods in radiant armor celebrating with golden apples in hand.",
-          "visual": "ancient hall celebration"
-        }
-      ],
-      "comment_question": "Sizce Loki bu büyük ihanetten sonra tanrıların arasında nasıl kalabildi?",
-      "source": {
-        "topic": "Iðunn",
-        "article": "Iðunn",
-        "url": "https://en.wikipedia.org/wiki/I%C3%B0unn"
-      },
-      "format": "classic",
-      "category": "Norse mythology"
-    },
-    "priority": null,
-    "created": 1796581498.2848132
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
