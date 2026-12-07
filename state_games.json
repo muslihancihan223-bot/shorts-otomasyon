@@ -8,7 +8,8 @@
   "deadly-descent",
   "good-sort-master",
   "idol-livestream-doll-dress-up",
-  "mahjong-lines"
+  "mahjong-lines",
+  "plants-vs-zombies-fusion-mode"
  ],
  "skipped": [],
  "uploads": [
@@ -73,7 +74,8 @@
    "slug": "idol-livestream-doll-dress-up",
    "title": "Idol Livestream: Doll Dress Up",
    "link": "https://hemen-oyna.com/en/game/idol-livestream-doll-dress-up/?src=yt-games",
-   "publish_at": "2026-12-07T18:00:00Z"
+   "publish_at": "2026-12-07T18:00:00Z",
+   "commented": true
   },
   {
    "id": "OskpnSDh6T8",
@@ -81,6 +83,13 @@
    "title": "Mahjong Lines: Matching Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/mahjong-lines/?src=yt-games",
    "publish_at": "2026-12-08T18:00:00Z"
+  },
+  {
+   "id": "B5p1bzYWdvI",
+   "slug": "plants-vs-zombies-fusion-mode",
+   "title": "Plants vs Zombies Fusion Mode",
+   "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-mode/?src=yt-games",
+   "publish_at": "2026-12-09T18:00:00Z"
   }
  ]
 }
