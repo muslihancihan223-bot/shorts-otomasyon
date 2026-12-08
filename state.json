@@ -634,7 +634,77 @@
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 16
+    "count": 17
   },
-  "fliki_pending": null
+  "fliki_pending": {
+    "file_id": "6b18945c22e4ff584a32d08a",
+    "story": {
+      "source_index": 2,
+      "hook_text": "An aircraft carrier made of ice",
+      "title": "Why Pykrete Was Proposed for an Ice Warship",
+      "hashtags": [
+        "#shorts",
+        "#history",
+        "#pykrete",
+        "#oddorigins"
+      ],
+      "scenes": [
+        {
+          "text": "During wartime, an inventor proposed building an aircraft carrier from ice.",
+          "illustration": "A large experimental aircraft carrier made of ice floating in cold ocean water.",
+          "visual": "ice ship arctic ocean"
+        },
+        {
+          "text": "This frozen composite was named pykrete.",
+          "illustration": "A solid rectangular block of frozen composite resting on a metal workshop table.",
+          "visual": "frozen ice block"
+        },
+        {
+          "text": "Inventor Geoffrey Pyke mixed sawdust and wood pulp into water.",
+          "illustration": "An inventor pouring fine sawdust and wood pulp into a metal vat of water.",
+          "visual": "wood pulp sawdust"
+        },
+        {
+          "text": "The added pulp gave the frozen ice the toughness of concrete.",
+          "illustration": "A heavy iron hammer striking a block of frozen composite without breaking it.",
+          "visual": "concrete stone block"
+        },
+        {
+          "text": "The dense frozen block melted slowly due to low thermal conductivity.",
+          "illustration": "Sunlight falling onto a pale frozen block with only faint droplets of meltwater.",
+          "visual": "melting ice sunlight"
+        },
+        {
+          "text": "Workers could mould the thick mixture into any required shape.",
+          "illustration": "Workers pressing thick slush into a large wooden casting frame.",
+          "visual": "construction workers mould"
+        },
+        {
+          "text": "Naval crews could even repair damaged sections using plain seawater.",
+          "illustration": "Sailors spraying cold ocean water onto a notched section of a frozen hull.",
+          "visual": "ocean waves spray"
+        },
+        {
+          "text": "The frozen material resisted sagging at minus fifteen degrees.",
+          "illustration": "A thick slab of frozen composite held rigidly flat inside a cold refrigeration chamber.",
+          "visual": "frost ice chamber"
+        },
+        {
+          "text": "Ordinary sawdust had turned fragile ice into a proposed aircraft carrier. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Blueprints of a gigantic ice aircraft carrier displayed on a wooden naval drafting desk.",
+          "visual": "vintage ship blueprints"
+        }
+      ],
+      "comment_question": "How do you think an aircraft carrier made of frozen pulp would have held up in combat?",
+      "source": {
+        "topic": "Pykrete",
+        "article": "Pykrete",
+        "url": "https://en.wikipedia.org/wiki/Pykrete"
+      },
+      "format": "classic",
+      "category": "famous inventions"
+    },
+    "priority": null,
+    "created": 1796773683.7197275
+  }
 }
