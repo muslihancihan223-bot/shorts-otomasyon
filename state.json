@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Greek fire",
     "Today (American TV program)",
     "Terracotta Army",
     "Chained library",
@@ -60,18 +59,11 @@
     "Peryton (astronomy)",
     "Boötes Void",
     "Lighthouse of Alexandria",
-    "Kleroterion"
+    "Kleroterion",
+    "Blue field entoptic phenomenon"
   ],
-  "last_publish_at": "2026-12-09T01:00:00Z",
+  "last_publish_at": "2026-12-09T18:00:00Z",
   "uploads": [
-    {
-      "id": "MobudJAfc60",
-      "topic": "Greek fire",
-      "article": "Greek fire",
-      "url": "https://en.wikipedia.org/wiki/Greek_fire",
-      "publish_at": "2026-11-08T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "Bzx2RFkr1Ak",
       "topic": "Today (American TV program)",
@@ -623,88 +615,98 @@
       "format": "classic",
       "question": "How would modern politics change if our leaders were chosen by a lottery machine?",
       "category": "ancient civilizations"
+    },
+    {
+      "id": "wcnOMeCiMZ8",
+      "topic": "Blue field entoptic phenomenon",
+      "article": "Blue field entoptic phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Blue_field_entoptic_phenomenon",
+      "publish_at": "2026-12-09T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "When was the first time you noticed these strange sparks in the sky?",
+      "category": "the human body"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 15
+    "count": 16
   },
   "fliki_pending": {
-    "file_id": "6b173a5312837196da7db05f",
+    "file_id": "6b174e4488a194665fb3d4ce",
     "story": {
-      "source_index": 3,
-      "hook_text": "Those Glowing Dots in the Sky",
-      "title": "What Are the Blue-Sky Sprites in Your Eyes?",
+      "source_index": 5,
+      "hook_text": "The Battleships Painted to Be Seen",
+      "title": "Why Navies Painted Warships in Dazzle Camouflage",
       "hashtags": [
         "#shorts",
         "#facts",
-        "#vision",
-        "#sciencefacts",
-        "#optics"
+        "#history",
+        "#military"
       ],
       "scenes": [
         {
-          "text": "Look at a bright blue sky, and tiny glowing dots dart around.",
-          "illustration": "A person gazing upward at a radiant clear blue sky filled with tiny glowing specks.",
-          "visual": "bright blue sky"
+          "text": "In the First World War, navies painted warships in bold geometric patterns.",
+          "illustration": "A massive steel warship navigating rough ocean waters with bold, jagged black and white stripes across its entire hull.",
+          "visual": "vintage warship ocean"
         },
         {
-          "text": "Observers call these darting sparks blue-sky sprites.",
-          "illustration": "Luminous points of light tracing faint shimmering lines across an open summer sky.",
-          "visual": "sunny clear sky"
+          "text": "This strange disguise was called dazzle camouflage.",
+          "illustration": "A close view of a historic warship hull covered in contrasting triangular and diagonal painted shapes.",
+          "visual": "dazzle camouflage ship"
         },
         {
-          "text": "They are actually white blood cells flowing in front of your retina.",
-          "illustration": "A rounded white blood cell illuminated within a microscopic eye tissue layer.",
-          "visual": "microscopic cell view"
+          "text": "British marine artist Norman Wilkinson designed these striking visual schemes.",
+          "illustration": "A painter in an early twentieth-century studio standing beside miniature wooden ship models painted in abstract designs.",
+          "visual": "artist painting canvas"
         },
         {
-          "text": "Smaller red blood cells usually absorb the blue light.",
-          "illustration": "Dense clusters of red blood cells flowing in a neat line through a channel.",
-          "visual": "red blood cells"
+          "text": "These clashing shapes were never meant to conceal a ship at sea.",
+          "illustration": "A massive armored warship standing out prominently against an open grey seascape under daylight.",
+          "visual": "large naval battleship"
         },
         {
-          "text": "Larger white blood cells displace them inside your tiny capillaries.",
-          "illustration": "A large pale cell nudging red cells aside inside a narrow microscopic vessel.",
-          "visual": "capillary blood flow"
+          "text": "Instead, contrasting geometric blocks misled observers about the vessel's course.",
+          "illustration": "A painted warship cutting through waves, its optical angles creating an illusion of heading in another direction.",
+          "visual": "geometric paint patterns"
         },
         {
-          "text": "These bright dots travel along undulating paths for less than a second.",
-          "illustration": "A glowing speck tracing a short, curving wave against a deep blue background.",
-          "visual": "light streak motion"
+          "text": "The enemy struggled to determine the target's speed, heading, and range.",
+          "illustration": "A round view through naval optics looking across choppy ocean water toward a confusing striped warship.",
+          "visual": "ocean horizon binoculars"
         },
         {
-          "text": "Some appear elongated like tiny worms following an identical path.",
-          "illustration": "Elongated luminous trails moving one after another along the same curving path.",
-          "visual": "abstract glowing lines"
+          "text": "The British Admiralty gave every individual ship a unique pattern.",
+          "illustration": "Workers standing on wooden scaffolding in a dry dock painting distinct geometric patterns onto a hull.",
+          "visual": "shipyard dry dock"
         },
         {
-          "text": "With every beat of your heart, the racing dots briefly accelerate.",
-          "illustration": "A human heart pulsing rhythmically beside a network of glowing microvessels.",
-          "visual": "pulsing human heart"
+          "text": "Soon, the United States Navy also painted vessels in contrasting colours.",
+          "illustration": "A line of American battleships at sea, each bearing a different bold pattern of intersecting shapes.",
+          "visual": "american naval fleet"
         },
         {
-          "text": "Each of your eyes sees a completely different pattern of sparks.",
-          "illustration": "Two human eyes viewed in close-up with differing patterns of light reflected within.",
-          "visual": "human eyes closeup"
+          "text": "Yet the evidence for their wartime success remained, at best, mixed.",
+          "illustration": "Naval officers in vintage uniforms leaning over a table examining navigational charts and archival mission logs.",
+          "visual": "vintage military documents"
         },
         {
-          "text": "Looking at the bright blue sky reveals your own moving blood cells. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A silhouette of a person looking up toward the vast azure sky overhead.",
-          "visual": "person looking skyward"
+          "text": "That is why entire battle fleets sailed in bold geometric patterns. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "Multiple naval cruisers with wild geometric camouflage advancing together across a calm open ocean.",
+          "visual": "historic warships sailing"
         }
       ],
-      "comment_question": "When was the first time you noticed these strange sparks in the sky?",
+      "comment_question": "What do you think would be the most effective way to disguise a giant warship?",
       "source": {
-        "topic": "Blue field entoptic phenomenon",
-        "article": "Blue field entoptic phenomenon",
-        "url": "https://en.wikipedia.org/wiki/Blue_field_entoptic_phenomenon"
+        "topic": "Dazzle camouflage",
+        "article": "Dazzle camouflage",
+        "url": "https://en.wikipedia.org/wiki/Dazzle_camouflage"
       },
       "format": "classic",
-      "category": "the human body"
+      "category": "world history curiosities"
     },
     "priority": null,
-    "created": 1796685100.7995262
+    "created": 1796690202.4006908
   }
 }
