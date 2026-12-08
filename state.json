@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Today (American TV program)",
     "Terracotta Army",
     "Chained library",
     "Mechanical Turk",
@@ -60,18 +59,11 @@
     "Boötes Void",
     "Lighthouse of Alexandria",
     "Kleroterion",
-    "Blue field entoptic phenomenon"
+    "Blue field entoptic phenomenon",
+    "Dazzle camouflage"
   ],
-  "last_publish_at": "2026-12-09T18:00:00Z",
+  "last_publish_at": "2026-12-10T01:00:00Z",
   "uploads": [
-    {
-      "id": "Bzx2RFkr1Ak",
-      "topic": "Today (American TV program)",
-      "article": "Today (American TV program)",
-      "url": "https://en.wikipedia.org/wiki/Today_(American_TV_program)",
-      "publish_at": "2026-11-08T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "hSfqLIw0qsc",
       "topic": "Terracotta Army",
@@ -626,6 +618,17 @@
       "format": "classic",
       "question": "When was the first time you noticed these strange sparks in the sky?",
       "category": "the human body"
+    },
+    {
+      "id": "ZuOeAlNeQFc",
+      "topic": "Dazzle camouflage",
+      "article": "Dazzle camouflage",
+      "url": "https://en.wikipedia.org/wiki/Dazzle_camouflage",
+      "publish_at": "2026-12-10T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "What do you think would be the most effective way to disguise a giant warship?",
+      "category": "world history curiosities"
     }
   ],
   "oncelikli": [],
@@ -633,80 +636,5 @@
     "month": "2026-12",
     "count": 16
   },
-  "fliki_pending": {
-    "file_id": "6b174e4488a194665fb3d4ce",
-    "story": {
-      "source_index": 5,
-      "hook_text": "The Battleships Painted to Be Seen",
-      "title": "Why Navies Painted Warships in Dazzle Camouflage",
-      "hashtags": [
-        "#shorts",
-        "#facts",
-        "#history",
-        "#military"
-      ],
-      "scenes": [
-        {
-          "text": "In the First World War, navies painted warships in bold geometric patterns.",
-          "illustration": "A massive steel warship navigating rough ocean waters with bold, jagged black and white stripes across its entire hull.",
-          "visual": "vintage warship ocean"
-        },
-        {
-          "text": "This strange disguise was called dazzle camouflage.",
-          "illustration": "A close view of a historic warship hull covered in contrasting triangular and diagonal painted shapes.",
-          "visual": "dazzle camouflage ship"
-        },
-        {
-          "text": "British marine artist Norman Wilkinson designed these striking visual schemes.",
-          "illustration": "A painter in an early twentieth-century studio standing beside miniature wooden ship models painted in abstract designs.",
-          "visual": "artist painting canvas"
-        },
-        {
-          "text": "These clashing shapes were never meant to conceal a ship at sea.",
-          "illustration": "A massive armored warship standing out prominently against an open grey seascape under daylight.",
-          "visual": "large naval battleship"
-        },
-        {
-          "text": "Instead, contrasting geometric blocks misled observers about the vessel's course.",
-          "illustration": "A painted warship cutting through waves, its optical angles creating an illusion of heading in another direction.",
-          "visual": "geometric paint patterns"
-        },
-        {
-          "text": "The enemy struggled to determine the target's speed, heading, and range.",
-          "illustration": "A round view through naval optics looking across choppy ocean water toward a confusing striped warship.",
-          "visual": "ocean horizon binoculars"
-        },
-        {
-          "text": "The British Admiralty gave every individual ship a unique pattern.",
-          "illustration": "Workers standing on wooden scaffolding in a dry dock painting distinct geometric patterns onto a hull.",
-          "visual": "shipyard dry dock"
-        },
-        {
-          "text": "Soon, the United States Navy also painted vessels in contrasting colours.",
-          "illustration": "A line of American battleships at sea, each bearing a different bold pattern of intersecting shapes.",
-          "visual": "american naval fleet"
-        },
-        {
-          "text": "Yet the evidence for their wartime success remained, at best, mixed.",
-          "illustration": "Naval officers in vintage uniforms leaning over a table examining navigational charts and archival mission logs.",
-          "visual": "vintage military documents"
-        },
-        {
-          "text": "That is why entire battle fleets sailed in bold geometric patterns. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Multiple naval cruisers with wild geometric camouflage advancing together across a calm open ocean.",
-          "visual": "historic warships sailing"
-        }
-      ],
-      "comment_question": "What do you think would be the most effective way to disguise a giant warship?",
-      "source": {
-        "topic": "Dazzle camouflage",
-        "article": "Dazzle camouflage",
-        "url": "https://en.wikipedia.org/wiki/Dazzle_camouflage"
-      },
-      "format": "classic",
-      "category": "world history curiosities"
-    },
-    "priority": null,
-    "created": 1796690202.4006908
-  }
+  "fliki_pending": null
 }
