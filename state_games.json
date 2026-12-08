@@ -9,7 +9,8 @@
   "good-sort-master",
   "idol-livestream-doll-dress-up",
   "mahjong-lines",
-  "plants-vs-zombies-fusion-mode"
+  "plants-vs-zombies-fusion-mode",
+  "hidden-object-street-of-secrets"
  ],
  "skipped": [],
  "uploads": [
@@ -82,7 +83,8 @@
    "slug": "mahjong-lines",
    "title": "Mahjong Lines: Matching Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/mahjong-lines/?src=yt-games",
-   "publish_at": "2026-12-08T18:00:00Z"
+   "publish_at": "2026-12-08T18:00:00Z",
+   "commented": true
   },
   {
    "id": "B5p1bzYWdvI",
@@ -90,6 +92,13 @@
    "title": "Plants vs Zombies Fusion Mode",
    "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-mode/?src=yt-games",
    "publish_at": "2026-12-09T18:00:00Z"
+  },
+  {
+   "id": "Zgkh_8-WJ7Y",
+   "slug": "hidden-object-street-of-secrets",
+   "title": "Hidden Object: Street Of Secrets - Free Online Game",
+   "link": "https://hemen-oyna.com/en/game/hidden-object-street-of-secrets/?src=yt-games",
+   "publish_at": "2026-12-10T18:00:00Z"
   }
  ]
 }
