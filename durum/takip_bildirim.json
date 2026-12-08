@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T00:50:00Z",
+  "guncelleme": "2026-12-08T06:30:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -120,7 +120,8 @@
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 14/62, tr 7/40; Fliki bugun (7 Aralik) yenileniyor, yeterli; bekleyen siparis yok"
     },
     "2026-12-08": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:48Z daily.yml zamanlanmis is (47937986858) yesil, Fliki siparisleri kaydedildi (en 6b173a53 blue-sky sprites, tr 6b173ee3 Alesia). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:18Z elle tetiklendi (47952508780, yesil): en wcnOMeCiMZ8, tr lVv7ed28coQ yuklendi. Yeni en siparisi 6b174e44 kaydedildi. Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Claude 401/Gemini 503 bilinen, is yesil. Kirmizi is yok, yayin riski yok."
+      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:48Z daily.yml zamanlanmis is (47937986858) yesil, Fliki siparisleri kaydedildi (en 6b173a53 blue-sky sprites, tr 6b173ee3 Alesia). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:18Z elle tetiklendi (47952508780, yesil): en wcnOMeCiMZ8, tr lVv7ed28coQ yuklendi. Yeni en siparisi 6b174e44 kaydedildi. Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Claude 401/Gemini 503 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
+      "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b174e44 (Dazzle camouflage, 2. tur) icin 06:17Z'de kanal=en elle tetiklendi (48001073649, yesil): en ZuOeAlNeQFc (yayin 10T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 10T18:00Z, tr 10T17:00Z (tr kuyrugu 09T17:00Z'ye kadar dolu). Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi."
     }
   },
   "bekleyen_fliki": {}
