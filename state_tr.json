@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Cronus",
     "Gaia",
     "Uranus (mythology)",
     "Chaos (cosmogony)",
@@ -60,9 +59,10 @@
     "Argus Panoptes",
     "Claw of Archimedes",
     "Iðunn",
-    "Battle of Alesia"
+    "Battle of Alesia",
+    "Anzû"
   ],
-  "last_publish_at": "2026-12-09T17:00:00Z",
+  "last_publish_at": "2026-12-10T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -373,82 +373,23 @@
       "format": "classic",
       "question": "Sizce Sezar'ın çifte duvar taktiği bir askeri deha mı yoksa büyük bir kumar mı?",
       "category": "ancient battles and famous last stands"
+    },
+    {
+      "id": "qJaBVDPoZLQ",
+      "topic": "Anzû",
+      "article": "Anzû",
+      "url": "https://en.wikipedia.org/wiki/Anz%C3%BB",
+      "publish_at": "2026-12-10T17:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Sizce kader tabletini çalan Anzû gibi bir canavarla yüzleşmek nasıl bir cesaret gerektirirdi?",
+      "category": "Mesopotamian mythology and epics"
     }
   ],
   "fliki_usage": {
     "month": "2026-12",
     "count": 9
   },
-  "fliki_pending": {
-    "file_id": "6b18987ec4e3ecedacc1ec33",
-    "story": {
-      "source_index": 4,
-      "hook_text": "Kader Tabletini Çalan Yaratık",
-      "title": "Kader Tabletini Çalan Canavar: Anzû",
-      "hashtags": [
-        "#mitoloji",
-        "#tarih",
-        "#mezopotamya",
-        "#shorts"
-      ],
-      "scenes": [
-        {
-          "text": "Göklerde hem alev hem de su püskürten devasa bir yaratık uçuyordu.",
-          "illustration": "A colossal mythical beast soaring through dark storm clouds while breathing fire and water.",
-          "visual": "stormy clouds flying monster"
-        },
-        {
-          "text": "Adı Anzû idi.",
-          "illustration": "An ancient Mesopotamian stone relief showing a fearsome winged creature with an eagle body and lion head.",
-          "visual": "ancient stone carving relief"
-        },
-        {
-          "text": "Onu kozmik tatlı su okyanusu Abzu ile toprak ana Mami yarattı.",
-          "illustration": "A primordial cosmic freshwater sea meeting glowing earthy shores under celestial light.",
-          "visual": "ocean waves meeting land"
-        },
-        {
-          "text": "Aslan başlı bu dev kartal, fırtınaları taşıyan yarı insan bir iblisti.",
-          "illustration": "A towering storm bird with a roaring lion head standing amidst dark thunderclouds.",
-          "visual": "eagle lion stone statue"
-        },
-        {
-          "text": "Tanrı Enlil, Mezopotamya’ya tarım sağlayan diğer tanrıların düzenini yönetiyordu.",
-          "illustration": "An ancient Mesopotamian deity wearing a horned headdress overlooking fertile agricultural plains.",
-          "visual": "ancient mesopotamian temple ruins"
-        },
-        {
-          "text": "Fakat Anzû cüretkâr bir hamleyle kader tabletini çaldı.",
-          "illustration": "The giant winged creature snatching an inscribed glowing clay cuneiform tablet with its talons.",
-          "visual": "ancient clay cuneiform tablet"
-        },
-        {
-          "text": "Böylece Enlil’in tanrılar meclisi üzerindeki iktidarına açıkça meydan okudu.",
-          "illustration": "The fearsome winged beast perching high on a sacred mountain peak spreading its wings defiantly.",
-          "visual": "mountain peak storm lightning"
-        },
-        {
-          "text": "Eski Babil anlatılarında onun karşısına kahraman Ningirsu dikildi.",
-          "illustration": "An ancient Mesopotamian warrior hero brandishing a battle weapon against a stormy horizon.",
-          "visual": "ancient warrior relief carving"
-        },
-        {
-          "text": "Babil destanlarında kahraman Ninurta, kader tabletini geri almak için bu canavarın peşine düştü. Yarın başka bir kayıp efsane, kaçırma.",
-          "illustration": "A heroic warrior god aiming a bow upward toward a massive flying winged lion beast.",
-          "visual": "ancient battle stone carving"
-        }
-      ],
-      "comment_question": "Sizce kader tabletini çalan Anzû gibi bir canavarla yüzleşmek nasıl bir cesaret gerektirirdi?",
-      "source": {
-        "topic": "Anzû",
-        "article": "Anzû",
-        "url": "https://en.wikipedia.org/wiki/Anz%C3%BB"
-      },
-      "format": "classic",
-      "category": "Mesopotamian mythology and epics"
-    },
-    "priority": null,
-    "created": 1796774742.2099948
-  },
+  "fliki_pending": null,
   "oncelikli": []
 }
