@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Terracotta Army",
     "Chained library",
     "Mechanical Turk",
     "Snake Island (Brazil)",
@@ -60,18 +59,11 @@
     "Lighthouse of Alexandria",
     "Kleroterion",
     "Blue field entoptic phenomenon",
-    "Dazzle camouflage"
+    "Dazzle camouflage",
+    "Pykrete"
   ],
-  "last_publish_at": "2026-12-10T01:00:00Z",
+  "last_publish_at": "2026-12-10T18:00:00Z",
   "uploads": [
-    {
-      "id": "hSfqLIw0qsc",
-      "topic": "Terracotta Army",
-      "article": "Terracotta Army",
-      "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
-      "publish_at": "2026-11-09T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "CrHX67U2G08",
       "topic": "Chained library",
@@ -629,82 +621,97 @@
       "format": "classic",
       "question": "What do you think would be the most effective way to disguise a giant warship?",
       "category": "world history curiosities"
+    },
+    {
+      "id": "0_U4MZaNsqs",
+      "topic": "Pykrete",
+      "article": "Pykrete",
+      "url": "https://en.wikipedia.org/wiki/Pykrete",
+      "publish_at": "2026-12-10T18:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "How do you think an aircraft carrier made of frozen pulp would have held up in combat?",
+      "category": "famous inventions"
     }
   ],
   "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
-    "count": 17
+    "count": 18
   },
   "fliki_pending": {
-    "file_id": "6b18945c22e4ff584a32d08a",
+    "file_id": "6b19390991734660bdd81df6",
     "story": {
-      "source_index": 2,
-      "hook_text": "An aircraft carrier made of ice",
-      "title": "Why Pykrete Was Proposed for an Ice Warship",
+      "source_index": 1,
+      "hook_text": "Poured Shampoo Can Shoot Upward",
+      "title": "Why Poured Shampoo Can Shoot Upward: The Kaye Effect",
       "hashtags": [
         "#shorts",
-        "#history",
-        "#pykrete",
-        "#oddorigins"
+        "#sciencefacts",
+        "#physics"
       ],
       "scenes": [
         {
-          "text": "During wartime, an inventor proposed building an aircraft carrier from ice.",
-          "illustration": "A large experimental aircraft carrier made of ice floating in cold ocean water.",
-          "visual": "ice ship arctic ocean"
+          "text": "Pouring thick shampoo can suddenly launch a liquid jet straight back upward.",
+          "illustration": "A thick ribbon of amber shampoo pours into a bowl and suddenly arcs upward like a fountain.",
+          "visual": "pouring shampoo closeup"
         },
         {
-          "text": "This frozen composite was named pykrete.",
-          "illustration": "A solid rectangular block of frozen composite resting on a metal workshop table.",
-          "visual": "frozen ice block"
+          "text": "This fleeting liquid bounce is the Kaye effect.",
+          "illustration": "A stream of viscous soap striking a puddle and forming a sharp upward ricocheting jet.",
+          "visual": "viscous liquid jet"
         },
         {
-          "text": "Inventor Geoffrey Pyke mixed sawdust and wood pulp into water.",
-          "illustration": "An inventor pouring fine sawdust and wood pulp into a metal vat of water.",
-          "visual": "wood pulp sawdust"
+          "text": "British engineer Alan Kaye first documented the strange phenomenon in nineteen sixty-three.",
+          "illustration": "A male engineer in a nineteen sixties chemistry laboratory pouring liquid into a glass dish.",
+          "visual": "vintage laboratory experiment"
         },
         {
-          "text": "The added pulp gave the frozen ice the toughness of concrete.",
-          "illustration": "A heavy iron hammer striking a block of frozen composite without breaking it.",
-          "visual": "concrete stone block"
+          "text": "He watched a descending stream strike a surface and immediately spout upward.",
+          "illustration": "A downward stream of clear liquid hitting a flat plate and spouting a reverse jet.",
+          "visual": "fluid stream collision"
         },
         {
-          "text": "The dense frozen block melted slowly due to low thermal conductivity.",
-          "illustration": "Sunlight falling onto a pale frozen block with only faint droplets of meltwater.",
-          "visual": "melting ice sunlight"
+          "text": "Everyday fluids like liquid hand soap and non-drip paint perform this trick.",
+          "illustration": "Bottles of colorful liquid soap and open cans of thick paint sitting on a table.",
+          "visual": "liquid soap bottles"
         },
         {
-          "text": "Workers could mould the thick mixture into any required shape.",
-          "illustration": "Workers pressing thick slush into a large wooden casting frame.",
-          "visual": "construction workers mould"
+          "text": "The upward jet normally strikes the falling stream and vanishes within milliseconds.",
+          "illustration": "Two colliding streams of viscous fluid colliding mid-air and splashing apart.",
+          "visual": "colliding water streams"
         },
         {
-          "text": "Naval crews could even repair damaged sections using plain seawater.",
-          "illustration": "Sailors spraying cold ocean water onto a notched section of a frozen hull.",
-          "visual": "ocean waves spray"
+          "text": "Tilting the target surface prevents that collision and sustains the leaping stream.",
+          "illustration": "A continuous liquid stream pouring onto a slanted glass surface and deflecting smoothly away.",
+          "visual": "liquid slanted surface"
         },
         {
-          "text": "The frozen material resisted sagging at minus fifteen degrees.",
-          "illustration": "A thick slab of frozen composite held rigidly flat inside a cold refrigeration chamber.",
-          "visual": "frost ice chamber"
+          "text": "Scientists examined the liquid in vacuum chambers using high-speed video cameras.",
+          "illustration": "A metal vacuum chamber surrounded by high-speed digital cameras and scientific lighting.",
+          "visual": "vacuum chamber laboratory"
         },
         {
-          "text": "Ordinary sawdust had turned fragile ice into a proposed aircraft carrier. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "Blueprints of a gigantic ice aircraft carrier displayed on a wooden naval drafting desk.",
-          "visual": "vintage ship blueprints"
+          "text": "A microscopic layer of trapped air acts as a smooth, sliding lubricant.",
+          "illustration": "A microscopic close-up diagram showing an ultra-thin layer of air under a liquid stream.",
+          "visual": "microscopic air layer"
+        },
+        {
+          "text": "That invisible cushion lets poured shampoo rebound cleanly into the air. Tomorrow, another odd origin. Don't miss it.",
+          "illustration": "A bright yellow liquid jet bouncing off a puddle without touching the surface below.",
+          "visual": "liquid bouncing macro"
         }
       ],
-      "comment_question": "How do you think an aircraft carrier made of frozen pulp would have held up in combat?",
+      "comment_question": "Have you ever noticed liquid soap or paint jumping when you pour it?",
       "source": {
-        "topic": "Pykrete",
-        "article": "Pykrete",
-        "url": "https://en.wikipedia.org/wiki/Pykrete"
+        "topic": "Kaye effect",
+        "article": "Kaye effect",
+        "url": "https://en.wikipedia.org/wiki/Kaye_effect"
       },
       "format": "classic",
-      "category": "famous inventions"
+      "category": "physics in daily life"
     },
     "priority": null,
-    "created": 1796773683.7197275
+    "created": 1796815837.9628117
   }
 }
