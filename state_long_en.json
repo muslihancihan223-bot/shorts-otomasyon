@@ -4,7 +4,8 @@
     "Terracotta Army",
     "Adipocere",
     "Baghdad Battery",
-    "Chand Baori"
+    "Chand Baori",
+    "Surtsey"
   ],
   "uploads": [
     {
@@ -41,6 +42,13 @@
       "article": "Chand Baori",
       "title": "The Ancient Depths of Chand Baori | Calm History for Sleep",
       "publish_at": "2026-12-07T01:00:00Z"
+    },
+    {
+      "id": "35r2HXocYso",
+      "week": "2026-W50",
+      "article": "Surtsey",
+      "title": "The Quiet Birth of Surtsey from the Ocean Depths | Calm History for Sleep",
+      "publish_at": "2026-12-14T01:00:00Z"
     }
   ],
   "retired": [
