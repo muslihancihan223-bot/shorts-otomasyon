@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Mechanical Turk",
     "Snake Island (Brazil)",
     "Eucalyptus deglupta",
     "Action Park",
@@ -60,18 +59,11 @@
     "Blue field entoptic phenomenon",
     "Dazzle camouflage",
     "Pykrete",
-    "Kaye effect"
+    "Kaye effect",
+    "Ghost word"
   ],
-  "last_publish_at": "2026-12-11T01:00:00Z",
+  "last_publish_at": "2026-12-11T18:00:00Z",
   "uploads": [
-    {
-      "id": "9DHK3cfzr-4",
-      "topic": "Mechanical Turk",
-      "article": "Mechanical Turk",
-      "url": "https://en.wikipedia.org/wiki/Mechanical_Turk",
-      "publish_at": "2026-11-10T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "Y8XRKV4QqC4",
       "topic": "Snake Island (Brazil)",
@@ -635,6 +627,17 @@
       "format": "classic",
       "question": "Have you ever noticed liquid soap or paint jumping when you pour it?",
       "category": "physics in daily life"
+    },
+    {
+      "id": "m6qaYE9mj_E",
+      "topic": "Ghost word",
+      "article": "Ghost word",
+      "url": "https://en.wikipedia.org/wiki/Ghost_word",
+      "publish_at": "2026-12-11T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What is the strangest mistake you have ever seen printed in a book",
+      "category": "origins of words and languages"
     }
   ],
   "oncelikli": [],
