@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Chained library",
     "Mechanical Turk",
     "Snake Island (Brazil)",
     "Eucalyptus deglupta",
@@ -60,18 +59,11 @@
     "Kleroterion",
     "Blue field entoptic phenomenon",
     "Dazzle camouflage",
-    "Pykrete"
+    "Pykrete",
+    "Kaye effect"
   ],
-  "last_publish_at": "2026-12-10T18:00:00Z",
+  "last_publish_at": "2026-12-11T01:00:00Z",
   "uploads": [
-    {
-      "id": "CrHX67U2G08",
-      "topic": "Chained library",
-      "article": "Chained library",
-      "url": "https://en.wikipedia.org/wiki/Chained_library",
-      "publish_at": "2026-11-09T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "9DHK3cfzr-4",
       "topic": "Mechanical Turk",
@@ -632,6 +624,17 @@
       "format": "classic",
       "question": "How do you think an aircraft carrier made of frozen pulp would have held up in combat?",
       "category": "famous inventions"
+    },
+    {
+      "id": "uuJRdUb0Cu8",
+      "topic": "Kaye effect",
+      "article": "Kaye effect",
+      "url": "https://en.wikipedia.org/wiki/Kaye_effect",
+      "publish_at": "2026-12-11T01:00:00Z",
+      "engine": "fliki",
+      "format": "classic",
+      "question": "Have you ever noticed liquid soap or paint jumping when you pour it?",
+      "category": "physics in daily life"
     }
   ],
   "oncelikli": [],
@@ -639,79 +642,5 @@
     "month": "2026-12",
     "count": 18
   },
-  "fliki_pending": {
-    "file_id": "6b19390991734660bdd81df6",
-    "story": {
-      "source_index": 1,
-      "hook_text": "Poured Shampoo Can Shoot Upward",
-      "title": "Why Poured Shampoo Can Shoot Upward: The Kaye Effect",
-      "hashtags": [
-        "#shorts",
-        "#sciencefacts",
-        "#physics"
-      ],
-      "scenes": [
-        {
-          "text": "Pouring thick shampoo can suddenly launch a liquid jet straight back upward.",
-          "illustration": "A thick ribbon of amber shampoo pours into a bowl and suddenly arcs upward like a fountain.",
-          "visual": "pouring shampoo closeup"
-        },
-        {
-          "text": "This fleeting liquid bounce is the Kaye effect.",
-          "illustration": "A stream of viscous soap striking a puddle and forming a sharp upward ricocheting jet.",
-          "visual": "viscous liquid jet"
-        },
-        {
-          "text": "British engineer Alan Kaye first documented the strange phenomenon in nineteen sixty-three.",
-          "illustration": "A male engineer in a nineteen sixties chemistry laboratory pouring liquid into a glass dish.",
-          "visual": "vintage laboratory experiment"
-        },
-        {
-          "text": "He watched a descending stream strike a surface and immediately spout upward.",
-          "illustration": "A downward stream of clear liquid hitting a flat plate and spouting a reverse jet.",
-          "visual": "fluid stream collision"
-        },
-        {
-          "text": "Everyday fluids like liquid hand soap and non-drip paint perform this trick.",
-          "illustration": "Bottles of colorful liquid soap and open cans of thick paint sitting on a table.",
-          "visual": "liquid soap bottles"
-        },
-        {
-          "text": "The upward jet normally strikes the falling stream and vanishes within milliseconds.",
-          "illustration": "Two colliding streams of viscous fluid colliding mid-air and splashing apart.",
-          "visual": "colliding water streams"
-        },
-        {
-          "text": "Tilting the target surface prevents that collision and sustains the leaping stream.",
-          "illustration": "A continuous liquid stream pouring onto a slanted glass surface and deflecting smoothly away.",
-          "visual": "liquid slanted surface"
-        },
-        {
-          "text": "Scientists examined the liquid in vacuum chambers using high-speed video cameras.",
-          "illustration": "A metal vacuum chamber surrounded by high-speed digital cameras and scientific lighting.",
-          "visual": "vacuum chamber laboratory"
-        },
-        {
-          "text": "A microscopic layer of trapped air acts as a smooth, sliding lubricant.",
-          "illustration": "A microscopic close-up diagram showing an ultra-thin layer of air under a liquid stream.",
-          "visual": "microscopic air layer"
-        },
-        {
-          "text": "That invisible cushion lets poured shampoo rebound cleanly into the air. Tomorrow, another odd origin. Don't miss it.",
-          "illustration": "A bright yellow liquid jet bouncing off a puddle without touching the surface below.",
-          "visual": "liquid bouncing macro"
-        }
-      ],
-      "comment_question": "Have you ever noticed liquid soap or paint jumping when you pour it?",
-      "source": {
-        "topic": "Kaye effect",
-        "article": "Kaye effect",
-        "url": "https://en.wikipedia.org/wiki/Kaye_effect"
-      },
-      "format": "classic",
-      "category": "physics in daily life"
-    },
-    "priority": null,
-    "created": 1796815837.9628117
-  }
+  "fliki_pending": null
 }
