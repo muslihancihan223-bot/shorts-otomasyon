@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Uranus (mythology)",
     "Chaos (cosmogony)",
     "Oceanus",
     "Crius",
@@ -60,9 +59,10 @@
     "Iðunn",
     "Battle of Alesia",
     "Anzû",
-    "Apkallu"
+    "Apkallu",
+    "Kelpie"
   ],
-  "last_publish_at": "2026-12-11T17:00:00Z",
+  "last_publish_at": "2026-12-12T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -395,6 +395,17 @@
       "format": "classic",
       "question": "Sizce antik Mezopotamyalılar bilgeliğin insan aklından değil de sulardan çıktığına neden inandı?",
       "category": "Mesopotamian mythology and epics"
+    },
+    {
+      "id": "LTZpJSDM4bM",
+      "topic": "Kelpie",
+      "article": "Kelpie",
+      "url": "https://en.wikipedia.org/wiki/Kelpie",
+      "publish_at": "2026-12-12T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce bu tür efsaneler çocukları tehlikelerden korumak için mi ortaya çıkmıştı",
+      "category": "mythical creatures around the world"
     }
   ],
   "fliki_usage": {
