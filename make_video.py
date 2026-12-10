@@ -361,6 +361,22 @@ def parse_json_block(text):
         raise ValueError("JSON bulunamadi")
     return json.JSONDecoder().raw_decode(text[start:])[0]
 
+def ask_json(prompt, max_tokens=5000, prefer=None, tries=3):
+    """ask_ai + parse_json_block; bozuk JSON gelirse onarmayi dener, olmazsa yeniden sorar."""
+    last = None
+    for n in range(tries):
+        text = ask_ai(prompt, max_tokens=max_tokens, prefer=prefer)
+        try:
+            return parse_json_block(text)
+        except ValueError as e:  # JSONDecodeError de ValueError
+            last = e
+            fixed = re.sub(r",\s*([}\]])", r"\1", re.sub(r"```json|```", "", text))
+            try:
+                return parse_json_block(fixed)
+            except ValueError:
+                print("[ai] bozuk JSON (%s), yeniden soruluyor %d/%d" % (e, n + 1, tries), flush=True)
+    raise last
+
 # ---------------------------------------------------------------- konu + kaynak
 def is_blocked(topic):
     t = " " + topic.lower() + " "
@@ -390,13 +406,13 @@ def propose_topics(used):
     category = random.choice(CATEGORIES)
     LAST_CATEGORY = category
     print("[konu] alan:", category)
-    data = parse_json_block(ask_ai(
+    data = ask_json(
         "Suggest 10 English Wikipedia article titles in the field of '" + category + "' that could "
         "become fascinating short videos for " + CFG["audience"] + ". Favor concrete subjects "
         "with a surprising story and strong visual possibilities. Avoid living people, politics, "
         "graphic violence, medical topics, and overused trivia.\n"
         "Do not suggest any of these: " + json.dumps(used[-60:]) + "\n"
-        'Return ONLY JSON: {"topics": ["Exact article title", "..."]}'))
+        'Return ONLY JSON: {"topics": ["Exact article title", "..."]}')
     topics = [str(t).strip() for t in data.get("topics", []) if str(t).strip()]
     random.shuffle(topics)
     return topics
@@ -587,7 +603,7 @@ def review_story(story):
     print("[kontrol] kaynakla birebir benzerlik: %%%d" % round(overlap * 100))
     if overlap > MAX_SOURCE_OVERLAP:
         problems.append("Too much wording is copied from the source. Rewrite in original words.")
-    verdict = parse_json_block(ask_ai(
+    verdict = ask_json(
         "You are a strict fact checker and editor reviewing a YouTube Short before publication.\n\n"
         "SOURCE TEXT:\n" + source + "\n\nTITLE: " + story["title"] + "\nON-SCREEN HOOK: "
         + story.get("hook_text", "") + "\nSCRIPT:\n" + script + "\n\n"
@@ -601,7 +617,7 @@ def review_story(story):
         "Natural storytelling, fair paraphrase and light figurative language are acceptable. "
         "Do not reject for nuance or word choice when the overall meaning is accurate.\n"
         'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix", "..."]}',
-        prefer="gemini"))
+        prefer="gemini")
     print("[kontrol] denetim:", verdict)
     if not verdict.get("approved"):
         problems.extend(str(x) for x in verdict.get("problems", [])) 
@@ -855,7 +871,7 @@ def rejected_visuals(scenes, items):
         "misleading and must be listed. Attractive imagery that clearly evokes the subject is acceptable. "
         'Return ONLY JSON: {"bad_scenes": [scene numbers]}'})
     try:
-        bad = [int(x) - 1 for x in parse_json_block(ask_ai(content)).get("bad_scenes", [])]
+        bad = [int(x) - 1 for x in ask_json(content).get("bad_scenes", [])]
         return [i for i in indexes if i in bad]
     except Exception as e:
         print("[gorsel] kare kontrolu atlandi:", e)

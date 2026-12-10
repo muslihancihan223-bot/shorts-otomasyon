@@ -183,10 +183,10 @@ def best_recent_short(done_articles):
 
 
 def propose_topic(done_articles):
-    data = mv.parse_json_block(mv.ask_ai(
+    data = mv.ask_json(
         "Suggest 8 English Wikipedia article titles that are " + LONG["topic_brief"] + ".\n"
         "Do not suggest any of these: " + json.dumps(done_articles[-40:]) + "\n"
-        'Return ONLY JSON: {"topics": ["Exact article title", "..."]}'))
+        'Return ONLY JSON: {"topics": ["Exact article title", "..."]}')
     return [str(t).strip() for t in data.get("topics", []) if str(t).strip()]
 
 
@@ -256,7 +256,7 @@ def make_outline(src):
     # Yedek modeller zaman zaman bozuk yapi donduruyor (bolumler sozluk yerine ic ice liste):
     # bu durumda cokmek yerine plani yeniden iste.
     for attempt in range(3):
-        data = mv.parse_json_block(mv.ask_ai(prompt, max_tokens=4000))
+        data = mv.ask_json(prompt, max_tokens=4000)
         if not isinstance(data, dict):
             data = {}
         chapters = [c for c in data.get("chapters") or [] if isinstance(c, dict) and c.get("heading") and c.get("plan")]
@@ -299,7 +299,7 @@ def chapter_prompt(src, outline, i, problems=None, previous=None):
 def review_chapter(src, heading, text):
     if LONG["lang"] != "tr":
         return review_chapter_en(src, heading, text)
-    verdict = mv.parse_json_block(mv.ask_ai(
+    verdict = mv.ask_json(
         "You are a strict fact checker and Turkish editor for a calm mythology retelling.\n\n"
         + SOURCE_BLOCK(src) + "\n\nTEXT TO CHECK (section '" + heading + "' of our retelling; it is NOT part of "
         "any source section, ignore the source's own headings when judging where it belongs):\n"
@@ -311,14 +311,14 @@ def review_chapter(src, heading, text):
         "listener as 'sen' instead of 'siz'.\n"
         "(5) encyclopedic or textbook tone instead of a warm oral storyteller's voice.\n"
         "Fair paraphrase and gentle storytelling language are acceptable.\n"
-        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}'))
+        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}')
     if verdict.get("approved"):
         return []
     return [str(x) for x in verdict.get("problems", [])] or ["Improve accuracy and Turkish phrasing."]
 
 
 def review_chapter_en(src, heading, text):
-    verdict = mv.parse_json_block(mv.ask_ai(
+    verdict = mv.ask_json(
         "You are a strict fact checker and English editor for a calm bedtime history retelling.\n\n"
         + SOURCE_BLOCK(src) + "\n\nTEXT TO CHECK (section '" + heading + "' of our retelling; it is NOT part of "
         "any source section, ignore the source's own headings when judging where it belongs):\n"
@@ -327,7 +327,7 @@ def review_chapter_en(src, heading, text):
         "(names, events, dates, numbers); (2) grammar mistakes or awkward English a native listener would "
         "notice; (3) graphic violence; (4) a dry encyclopedic or lecture tone instead of a warm storyteller's voice.\n"
         "Fair paraphrase and gentle storytelling language are acceptable.\n"
-        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}'))
+        'Return ONLY JSON: {"approved": true or false, "problems": ["specific fix with corrected wording", "..."]}')
     if verdict.get("approved"):
         return []
     return [str(x) for x in verdict.get("problems", [])] or ["Improve accuracy and phrasing."]
@@ -341,7 +341,7 @@ def write_chapter(src, outline, i):
     heading = outline["chapters"][i]["heading"]
     draft, problems, expansions = None, None, 0
     for attempt in range(mv.MAX_REVISIONS + 3):
-        data = mv.parse_json_block(mv.ask_ai(chapter_prompt(src, outline, i, problems, draft), max_tokens=6000))
+        data = mv.ask_json(chapter_prompt(src, outline, i, problems, draft), max_tokens=6000)
         paras = [{"text": re.sub(r"\s+", " ", str(p.get("text", ""))).strip(),
                   "visual": str(p.get("visual", "")).strip() or "ancient ruins sunset"}
                  for p in data.get("paragraphs", []) if str(p.get("text", "")).strip()]
@@ -796,10 +796,10 @@ def main():
             if not probs:
                 break
             log("%s duzeltiliyor: %s" % (part, probs))
-            outline[part] = mv.parse_json_block(mv.ask_ai(
+            outline[part] = mv.ask_json(
                 "Rewrite this short " + LONG["language"] + " " + part + " for a calm bedtime retelling of " + src["article"]
                 + ", fixing these problems:\n- " + "\n- ".join(probs) + "\n\nText:\n" + outline[part]
-                + "\n\n" + STYLE + '\nReturn ONLY JSON: {"text": "..."}')).get("text", outline[part]).strip()
+                + "\n\n" + STYLE + '\nReturn ONLY JSON: {"text": "..."}').get("text", outline[part]).strip()
         else:
             raise RuntimeError(part + " denetimi gecemedi")
     log("baslik:", outline["title"], "| bolumler:", [c["heading"] for c in outline["chapters"]])
