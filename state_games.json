@@ -10,7 +10,8 @@
   "idol-livestream-doll-dress-up",
   "mahjong-lines",
   "plants-vs-zombies-fusion-mode",
-  "hidden-object-street-of-secrets"
+  "hidden-object-street-of-secrets",
+  "sprunki-sandbox-ragdoll-playground-mode-d3fe-1"
  ],
  "skipped": [],
  "uploads": [
@@ -91,7 +92,8 @@
    "slug": "plants-vs-zombies-fusion-mode",
    "title": "Plants vs Zombies Fusion Mode",
    "link": "https://hemen-oyna.com/en/game/plants-vs-zombies-fusion-mode/?src=yt-games",
-   "publish_at": "2026-12-09T18:00:00Z"
+   "publish_at": "2026-12-09T18:00:00Z",
+   "commented": true
   },
   {
    "id": "Zgkh_8-WJ7Y",
@@ -99,6 +101,13 @@
    "title": "Hidden Object: Street Of Secrets - Free Online Game",
    "link": "https://hemen-oyna.com/en/game/hidden-object-street-of-secrets/?src=yt-games",
    "publish_at": "2026-12-10T18:00:00Z"
+  },
+  {
+   "id": "ZR7mqqbFKn0",
+   "slug": "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
+   "title": "Sprunki Sandbox: Ragdoll Playground Mode",
+   "link": "https://hemen-oyna.com/en/game/sprunki-sandbox-ragdoll-playground-mode-d3fe-1/?src=yt-games",
+   "publish_at": "2026-12-11T18:00:00Z"
   }
  ]
 }
