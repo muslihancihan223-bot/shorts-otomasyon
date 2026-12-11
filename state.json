@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Snake Island (Brazil)",
     "Eucalyptus deglupta",
     "Action Park",
     "Frankenstein",
@@ -60,18 +59,11 @@
     "Dazzle camouflage",
     "Pykrete",
     "Kaye effect",
-    "Ghost word"
+    "Ghost word",
+    "Living root bridge"
   ],
-  "last_publish_at": "2026-12-11T18:00:00Z",
+  "last_publish_at": "2026-12-12T01:00:00Z",
   "uploads": [
-    {
-      "id": "Y8XRKV4QqC4",
-      "topic": "Snake Island (Brazil)",
-      "article": "Ilha da Queimada Grande",
-      "url": "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
-      "publish_at": "2026-11-11T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "Lp6k1--Y8Kc",
       "topic": "Eucalyptus deglupta",
@@ -638,6 +630,17 @@
       "format": "classic",
       "question": "What is the strangest mistake you have ever seen printed in a book",
       "category": "origins of words and languages"
+    },
+    {
+      "id": "9UXfdr2jq7w",
+      "topic": "Living root bridge",
+      "article": "Living root bridge",
+      "url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+      "publish_at": "2026-12-12T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What other modern structures do you think could be replaced by living plants?",
+      "category": "architecture wonders"
     }
   ],
   "oncelikli": [],
