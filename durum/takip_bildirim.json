@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T06:20:00Z",
+  "guncelleme": "2026-12-11T18:50:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -28,6 +28,13 @@
       "tarih": "2026-12-11",
       "durum": "Cihan'a bildirildi: Fliki API 403 (Premium plan gerekli), kod ucretsiz yonteme dusuyor, yayin aksamiyor; plan Cihan'in isi",
       "not": "10 Aralik 03:04Z'den beri tr, 18:11Z'den beri en. Yayinlar yuklendi (m6qaYE9mj_E, LTZpJSDM4bM, NeKrTyaww1o). Long W50 iki kanal kayitli (en 35r2HXocYso)."
+    },
+    {
+      "anahtar": "en-daily-gemini503-2026-12-11",
+      "tarih": "2026-12-11",
+      "durum": "cozuldu: 09:12Z en isi Gemini 503 yuzunden kirmizi; 18:18Z elle tetiklemeyle telafi edildi (en yuklendi)",
+      "telafi": "https://youtube.com/shorts/9UXfdr2jq7w",
+      "not": "ayni kosuda tr 60.6 sn sure asimi (kuyruk dolu, yayin kacmadi); kontrol gevsetilmedi. Cihan'a mesaj atilmadi (kural: sessiz cozum bildirimi icin tek mesaj gerekir; bu rutin kucuk olay)."
     }
   ],
   "gunluk_kontrol": {
