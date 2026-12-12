@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T18:50:00Z",
+  "guncelleme": "2026-12-12T06:20:00Z",
   "bildirilenler": [
     {
       "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -137,6 +137,9 @@
       "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b174e44 (Dazzle camouflage, 2. tur) icin 06:17Z'de kanal=en elle tetiklendi (48001073649, yesil): en ZuOeAlNeQFc (yayin 10T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 10T18:00Z, tr 10T17:00Z (tr kuyrugu 09T17:00Z'ye kadar dolu). Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
       "not_2117": "21:17 TR kontrolu: 10:53Z daily.yml zamanlanmis is (48044261591) yesil, kuyruk dolu (siradaki bos slot en 10T18:00Z, tr 10T17:00Z); sonraki zamanlamalar baslamadi ama yayin riski yok, elle tetiklenmedi. 06:17Z elle is ZuOeAlNeQFc yuklemisti. Uzun: en W49 / tr W50 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
       "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 16/62, tr 8/40; bekleyen siparis yok"
+    },
+    "2026-12-12": {
+      "not_0917": "09:17 TR kontrolu: 02:25Z daily.yml yesil; tr _xAuHMMkYCg (Typhon, yayin 13T17:00Z), en OflpndPUz2g (Snake Island, yayin 12T18:00Z) yuklendi. 18:18Z elle kosuda en yuklendi, tr 60.6 sn reddi zaten kayitli (kuyruk doluydu). Uzun: W50 iki kanal kayitli (tr Gy6O6i85Ug8, en 35r2HXocYso). en siradaki bos slot 13T01:00Z (21:17 turunda kontrol edilecek). Fliki 403 bilinen, ucretsiz yontem. en kosusunda 2 SVG cizimi bozuk geldi, video yine yuklendi. Kirmizi yeni is yok."
     }
   },
   "bekleyen_fliki": {}
