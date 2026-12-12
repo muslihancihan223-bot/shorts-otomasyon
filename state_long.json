@@ -5,7 +5,8 @@
     "Anubis",
     "Epic of Gilgamesh",
     "Book of Dede Korkut",
-    "Dido"
+    "Dido",
+    "Kelpie"
   ],
   "uploads": [
     {
@@ -49,6 +50,13 @@
       "article": "Dido",
       "title": "Kartaca'nın Kurucusu Kraliçe Dido'nun Hikâyesi | Uyumadan Önce Dinle",
       "publish_at": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": "1Y8SPQMo4Jo",
+      "week": "2026-W51",
+      "article": "Kelpie",
+      "title": "İskoç Sularının Kadim Muhafızı: Kelpie Efsanesi | Uyumadan Önce Dinle",
+      "publish_at": "2026-12-19T18:00:00Z"
     }
   ],
   "retired": [
