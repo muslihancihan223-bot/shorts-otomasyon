@@ -1,146 +1,147 @@
 {
-  "guncelleme": "2026-12-12T06:20:00Z",
-  "bildirilenler": [
-    {
-      "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
-      "tarih": "2026-11-23",
-      "durum": "cozuldu: elle tetiklemeyle telafi edildi, kalici duzeltme PR #1 ile main'e alindi",
-      "telafi": "https://youtube.com/shorts/G9FyxLYH_m4"
-    },
-    {
-      "anahtar": "fliki-sure-asimi-kredi-kaybi",
-      "tarih": "2026-11-23",
-      "durum": "cozuldu: 58 sn'yi en fazla %10 asan Fliki videosu hizlandirilip kullaniliyor (fdb3e68), en senaryo ust siniri 110 kelime",
-      "not": "13:04 isi bu yuzden 30 dk zaman asimina dustu; video Bp5spwT3XGU yine de yuklendi, yayin kacmadi"
-    },
-    {
-      "anahtar": "daily-kirmizi-gemini503-ve-zamanlayici-boslugu-2026-12-03",
-      "tarih": "2026-12-04",
-      "durum": "cozuldu: 03 Aralik 02:05Z en isi Gemini 503 (gecici) yuzunden kirmizi, sonra zamanlayici ~22 saat daily.yml/long.yml baslatmadi; elle tetiklendi",
-      "telafi": [
-        "https://youtube.com/shorts/-V3mqMY2s0I",
-        "https://youtube.com/shorts/sWy09M27USM",
-        "https://youtu.be/ydu-GmJIsug"
-      ]
-    },
-    {
-      "anahtar": "fliki-api-plan-403-2026-12-10",
-      "tarih": "2026-12-11",
-      "durum": "Cihan'a bildirildi: Fliki API 403 (Premium plan gerekli), kod ucretsiz yonteme dusuyor, yayin aksamiyor; plan Cihan'in isi",
-      "not": "10 Aralik 03:04Z'den beri tr, 18:11Z'den beri en. Yayinlar yuklendi (m6qaYE9mj_E, LTZpJSDM4bM, NeKrTyaww1o). Long W50 iki kanal kayitli (en 35r2HXocYso)."
-    },
-    {
-      "anahtar": "en-daily-gemini503-2026-12-11",
-      "tarih": "2026-12-11",
-      "durum": "cozuldu: 09:12Z en isi Gemini 503 yuzunden kirmizi; 18:18Z elle tetiklemeyle telafi edildi (en yuklendi)",
-      "telafi": "https://youtube.com/shorts/9UXfdr2jq7w",
-      "not": "ayni kosuda tr 60.6 sn sure asimi (kuyruk dolu, yayin kacmadi); kontrol gevsetilmedi. Cihan'a mesaj atilmadi (kural: sessiz cozum bildirimi icin tek mesaj gerekir; bu rutin kucuk olay)."
-    }
-  ],
-  "gunluk_kontrol": {
-    "2026-11-23": {
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, API kapali); depo kosu sureleri ~2380 dk/23 gun, tahmini ay sonu ~3100 dk",
-      "fliki": "kredi/kota hatasi yok; aylik sayac en 33/62, tr 17/40"
-    },
-    "2026-11-24": {
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, billing API kapsam disi); depo is sureleri ~2680 dk/24 gun, tahmini ay sonu ~3350 dk (20 $ sinirinin cok altinda)",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 36/62, tr 18/40; bekleyen siparis yok",
-      "not": "13:37 isinde en ikinci video Gemini 503 nedeniyle uretilemedi (gecici); en kuyrugu 2026-11-25T18:00Z'ye kadar dolu, sonraki bos slot 2026-11-26T01:00Z. en W48 uzun video Persembe'den itibaren long.yml ile uretilecek."
-    },
-    "2026-11-25": {
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); onceki olcume gore ~2800 dk/25 gun, tahmini ay sonu ~3400 dk (ozel depo, 20 $ sinirinin altinda)",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 39/62, tr 19/40",
-      "not": "GitHub zamanlayicisi 08:25Z'den sonra ~10 saat daily.yml calistirmadi; 18:19Z'de elle tetiklendi, bekleyen en siparisi 6b06a10 yuklendi (g3EXnkjwEUU, yayin 2026-11-27T01:00Z). Ikinci video Gemini/Groq yanit vermedigi icin uretilemedi (gecici). Yayin kacmadi."
-    },
-    "2026-11-26": {
-      "not": "03:17 TR kontrolu: zamanlayici 19:13Z'den sonra daily.yml calistirmadi (21:17Z ve 00:17Z atlandi); 00:19Z'de elle tetiklendi (45727869717, yesil). Bekleyen siparisler yuklendi: en Pnq55VtDM4k (yayin 2026-11-27T18:00Z), tr Md-lOusp-OQ. Yeni en siparisi 6b077b5ffed523d553a456e7 kaydedildi. Yayin kacmadi. en W48 uzun video henuz yok; long.yml Persembe 00:41Z zamanlamasi henuz calismadi, sonraki turda kontrol edilecek.",
-      "not_0917": "09:17 TR kontrolu: 03:32Z daily.yml yesil, en 0EJIzbvJbKA yuklendi (yayin 2026-11-28T01:00Z), en siparisi 6b077b5 tamamlandi; kuyruk en 2026-11-28T18:00Z'ye, tr 2026-11-27T17:00Z'ye kadar dolu. long.yml Persembe 00:41Z zamanlamasi calismadi; 06:18Z'de kanal=en elle tetiklendi (45767272985, yesil), en W48 uzun video Vl--Mh49eKg yuklendi (yayin 2026-11-30T01:00Z). tr W48 cRFO4jD5A74 zaten kayitli. Yayin kacmadi."
-    },
-    "2026-11-27": {
-      "not_0317": "03:17 TR kontrolu: zamanlayici 16:49Z'den sonra daily.yml calistirmadi (18:17Z, 21:17Z atlandi); 00:18Z'de elle tetiklendi (45915947998, yesil). Bekleyen siparisler yuklendi: en 1oQxkxDu2Cg (yayin 2026-11-28T18:00Z), tr wc7yQD35We0 (yayin 2026-11-28T17:00Z). Yeni en siparisi 6b08cd41 kaydedildi. W48 uzun videolar iki kanal icin kayitli (long.yml 21:54Z: uretim gerekli degil). Yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 01:41Z daily.yml yesil; bekleyen en siparisi yuklendi cYXiAt9pT5Y (yayin 2026-11-29T01:00Z), tr kuyrugu dolu. Kuyruk en 2026-11-29T01:00Z, tr 2026-11-28T17:00Z'ye kadar dolu. 03:17Z zamanlamasi calismadi ama kuyruk dolu oldugu icin yayin riski yok, elle tetiklenmedi. W48 uzun videolar kayitli. Kirmizi is yok.",
-      "not_1517": "15:17 TR kontrolu: 12:09Z daily.yml yesil (kuyruk dolu: en 2026-11-29T18:00Z, tr 2026-11-29T17:00Z bos slot); 09:03Z long.yml yesil, W48 uzun videolar kayitli. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
-      "not_2117": "21:17 TR kontrolu: son 8 saatte 12:09Z daily.yml yesil (kuyruk dolu), 15:17Z zamanlamasi calismadi ama kuyruk en 2026-11-29T01:00Z, tr 2026-11-28T17:00Z'ye kadar dolu (sonraki bos slot en 29T18:00Z, tr 29T17:00Z), elle tetiklenmedi. W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2730 dk/27 gun (271 kosu), tahmini ay sonu ~3030 dk, onceki olcumlerle uyumlu, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 43/62, tr 21/40; bekleyen siparis yok"
-    },
-    "2026-11-28": {
-      "not_0317": "03:17 TR kontrolu: zamanlayici 21:11Z'den sonra daily.yml calistirmadi (00:17Z atlandi); bekleyen iki Fliki siparisi icin 00:18Z'de elle tetiklendi (46087162025, yesil). Yuklendi: en YC7Gc3mecQg (yayin 2026-11-29T18:00Z), tr sweKfVd1s0w (yayin 2026-11-29T17:00Z). Yeni en siparisi 6b0a1fe7 kaydedildi. W48 uzun videolar kayitli (long.yml 21:37Z yesil). Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 03:16Z daily.yml yesil; bekleyen en siparisi 6b0a1fe7 yuklendi TRq8TnTNeY0 (yayin 2026-11-30T01:00Z). Kuyruk en 2026-11-30T01:00Z, tr 2026-11-29T17:00Z'ye kadar dolu. W48 uzun videolar kayitli (tr cRFO4jD5A74, en Vl--Mh49eKg). Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "not_1517": "15:17 TR kontrolu: 11:52Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-11-30T18:00Z, tr 2026-11-30T17:00Z); 08:25Z long.yml yesil, W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 11:52Z daily.yml calisti (yesil, kuyruk dolu: siradaki bos slot en 2026-11-30T18:00Z, tr 2026-11-30T17:00Z); 15:17Z zamanlamasi calismadi ama yayin riski yok, elle tetiklenmedi. W48 uzun videolar kayitli (tr cRFO4jD5A74 state_long.json, en Vl--Mh49eKg state_long_en.json). Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2795 dk/277 kosu, tahmini ay sonu ~3020 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
-      "fliki": "kredi/kota hatasi yok (429'lar yalniz Gemini), ucretsiz Fliki disi yonteme dusus yok; aylik sayac en 45/62, tr 22/40; bekleyen siparis yok"
-    },
-    "2026-11-29": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 19:57Z daily.yml (yesil, en/tr Fliki siparisleri kaydedildi) ve 20:32Z long.yml (yesil, tr W49 QXH8svoVpfY yuklendi, yayin 2026-12-05T18:00Z; en W48 kayitli, uretim gerekmedi). 00:17Z zamanlamasi baslamamisti; bekleyen siparisler icin 00:18Z'de elle tetiklendi (46205773636, yesil). Yuklendi: en kpCvui_9r6Y (yayin 2026-11-30T18:00Z), tr wtRZ2pQpDYA (yayin 2026-11-30T17:00Z). Yeni en siparisi 6b0b7256 kaydedildi. Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 02:01Z daily.yml yesil; bekleyen en siparisi 6b0b7256 yuklendi afykmwP9a5o (yayin 2026-12-01T01:00Z). Kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z. W49 tr uzun kayitli, en W49 Cumartesiden once uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "not_1517": "15:17 TR kontrolu: 11:50Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z); 07:56Z long.yml yesil (tr W49 kayitli, en W48 yayin 30 Kasim; uretim gerekmedi). Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 11:50Z daily.yml calisti (yesil, kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z); 15:17Z zamanlamasi calismadi ama yayin riski yok, elle tetiklenmedi. Uzun videolar: tr W49 QXH8svoVpfY kayitli, en W48 Vl--Mh49eKg (yayin 30 Kasim), en W49 Cumartesiden once uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2920 dk/288 kosu, tahmini ay sonu ~2945 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 47/62, tr 23/40; bekleyen siparis yok. Not: sayac 1 Aralik'ta sifirlanir, Fliki 7 Aralik'ta yenilenir; kredi biterse kod ucretsiz yonteme duser (yayin aksamaz)."
-    },
-    "2026-11-30": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 20:27Z daily.yml (yesil, en/tr Fliki siparisleri kaydedildi) ve 20:52Z long.yml (yesil, W48 en / W49 tr kayitli, uretim gerekmedi). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:19Z'de elle tetiklendi (46328172550, yesil). Yuklendi: en EV9iZPera_M (yayin 2026-12-01T18:00Z), tr HcmLc6Irf3Q (yayin 2026-12-01T17:00Z). Yeni en siparisi 6b0cc4f4 kaydedildi. Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 02:42Z daily.yml yesil; bekleyen en siparisi 6b0cc4f4 yuklendi fh0nQTA4bww (yayin 2026-12-02T01:00Z), tr kuyrugu dolu. Kuyruk en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar dolu. W48 iki kanal kayitli, tr W49 kayitli, en W49 Persembe long.yml ile uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
-      "not_1517": "15:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (03:17Z, 06:17Z, 09:17Z zamanlamalari baslamadi); yalniz 12:11Z iki Kanal Yonetimi isi (yesil). Kuyruk dolu: en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar; bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Kirmizi is yok.",
-      "not_2117": "21:17 TR kontrolu: son 8 saatte 13:29Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-12-02T18:00Z, tr 2026-12-02T17:00Z); 15:17Z/18:17Z zamanlamalari baslamadi ama yayin riski yok, elle tetiklenmedi. token.yml push isi (13:23Z) kirmiziydi, oyun kanali is akisi; YAML duzeltmesinden sonra elle calistirmalar yesil, Shorts yayinini etkilemiyor. Uzun videolar: W48 iki kanal, tr W49 QXH8svoVpfY kayitli; en W49 Persembe long.yml ile uretilecek. Bekleyen Fliki siparisi yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~3004 dk/302 kosu (oyun kanali isleri dahil), ay sonu ~3000 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 49/62, tr 24/40 (1 Aralik'ta sifirlanir); bekleyen siparis yok"
-    },
-    "2026-12-01": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (18:17Z, 21:17Z zamanlamalari baslamadi); son is 13:29Z daily.yml yesil. Kuyruk dolu: en 2026-12-02T01:00Z (EV9iZPera_M 01T18:00Z, fh0nQTA4bww 02T01:00Z), tr 2026-12-01T17:00Z (HcmLc6Irf3Q); bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. HemenOyna TWA kirmizilari oyun kanali isi, son calisma yesil. Kirmizi Shorts isi yok.",
-      "not_0917": "09:17 TR kontrolu: 05:45Z daily.yml (46585352900) yesil; Fliki siparisleri kaydedildi: en 6b0e6388 (Phineas Gage), tr 6b0e677c. Kuyruk dolu: en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar; siparisler sonraki turda yuklenecek (siradaki slot en 02T18:00Z, tr 02T17:00Z). Gemini 503 gecici, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 05:45Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen Fliki siparisleri icin 12:19Z'de elle tetiklendi (46644912116, yesil). Yuklendi: en iOYCv7uH-vM (Phineas Gage), tr lW0Rj9WQcRk (Arkhimedes). Yeni en siparisi 6b0ebec6 kaydedildi; tr kuyrugu 2026-12-03T17:00Z'ye kadar dolu. Uzun: W48 iki kanal, tr W49 kayitli, en W49 Persembe long.yml ile. Kirmizi is yok, yayin kacmadi.",
-      "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 12:19Z elle daily.yml (yesil); zamanlayici sonra baslatmadi. Bekleyen en siparisi 6b0ebec6 icin 18:18Z'de kanal=en elle tetiklendi (46713239807, yesil): s1n9T3o-S8k (Buffon's needle, yayin 2026-12-03T01:00Z) yuklendi, yeni en siparisi 6b0f1237 kaydedildi. tr kuyrugu 2026-12-02T17:00Z'ye kadar dolu. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. Gemini 503/429 gecici, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1. gun 4 kosu ~75 dk, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 3/62, tr 1/40 (Aralik); Fliki 7 Aralik'ta yenilenir"
-    },
-    "2026-12-02": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte yalniz 18:18Z elle daily.yml (yesil); 21:17Z zamanlamasi baslamadi. Bekleyen en siparisi 6b0f1237 (2. tur) icin 00:18Z'de elle tetiklendi (46777779256, yesil): __JEAObTO4U (Castrati, yayin 2026-12-03T18:00Z) yuklendi. Yeni siparisler kaydedildi: en 6b0f6572 (The Treachery of Images), tr 6b0f68e6 (Lighthouse of Alexandria; tr siradaki slot 03T17:00Z, sonraki turda yuklenmeli). Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile. Gemini 503/Claude bakiye hatalari gecici/bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 02:13Z daily.yml zamanlanmis is (46793431009) yesil; bekleyen siparisler yuklendi: en sPHV8VXekc8 (The Treachery of Images), tr eb_q-dGKMeg (Lighthouse of Alexandria). Kuyruk dolu: siradaki bos slot en 2026-12-04T18:00Z, tr 2026-12-04T17:00Z. Uzun: W48 iki kanal, tr W49 QXH8svoVpfY kayitli; en W49 Persembe long.yml ile uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok, yayin kacmadi."
-    },
-    "2026-12-04": {
-      "not_0317": "03:17 TR kontrolu: 47016955404 (03T02:05Z) en isi kirmizi: Gemini 503 sonrasi 'uygun konu bulamadi' (gecici, kod hatasi yok); tr Pegasus siparisi 6b10d3e3 kaydedilmisti. Sonra zamanlayici 22 saat daily.yml calistirmadi, long.yml Persembe hic calismadi (en W49 eksikti). 00:18Z elle tetiklendi: daily 47235157780 yesil -> tr -V3mqMY2s0I (Pegasus, yayin 04T17:00Z), yeni siparisler en 6b1209e7 / tr 6b120e57 (Zenobia); long 47235172667 yesil -> en W49 ydu-GmJIsug (yayin 07T01:00Z); daily kanal=en 47240610356 yesil -> en sWy09M27USM (Vasa, yayin 04T18:00Z), yeni en siparisi 6b121362 (The Night Watch). Yayin kacmadi. Bekleyen: en 6b121362 (05T01:00Z icin), tr 6b120e57 (05T17:00Z icin) - 09:17 turunda yuklenmeli.",
-      "not_0917": "09:17 TR kontrolu: 04:10Z daily.yml zamanlanmis is (47264543493) yesil; bekleyen siparisler yuklendi: en MfcUNvcYvZc (The Night Watch, yayin 05T01:00Z), tr JWJjMoXGBuA (Zenobya, yayin 05T17:00Z). Yeni en siparisi 6b123e21 (Blood Falls) kaydedildi, siradaki slot en 05T18:00Z; tr kuyrugu 06T17:00Z bos slota kadar dolu. 01:27Z long.yml yesil, W49 iki kanal kayitli. Gemini 429/Claude bakiye hatalari bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 04:10Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen en siparisi 6b123e21 (2. tur) icin 12:18Z'de elle tetiklendi (47333022594, yesil): en 9r1brzB6ZT8 (Blood Falls, yayin 05T18:00Z) yuklendi, yeni en siparisi 6b12b0dc (Anamorphosis) kaydedildi. tr kuyrugu dolu (siradaki bos slot 06T17:00Z). W49 uzun iki kanal kayitli. Claude bakiye hatasi bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_2117": "21:17 TR kontrolu: 14:44Z daily.yml zamanlanmis is (47357177410) yesil: bekleyen en siparisi 6b12b0dc yuklendi _FF-ue_siO4 (Anamorphosis, yayin 06T01:00Z); kuyruk dolu, siradaki bos slot en 06T18:00Z, tr 06T17:00Z. 15:20Z long.yml yesil, W49 iki kanal kayitli. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-4: 24 kosu ~330 dk duvar suresi, tahmini ay sonu ~2550 dk, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 8/62, tr 4/40 (Aralik); Fliki 7 Aralik'ta yenilenir, yeterli"
-    },
-    "2026-12-05": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:28Z daily.yml (47438512631) yesil, Fliki siparisleri kaydedildi (en Crooked Forest, tr Argus Panoptes); 15:20Z long.yml yesil. Bekleyen siparisler icin 00:18Z elle tetiklendi (47453373456, yesil): en BmBYqouUPW4 (Crooked Forest, yayin 06T18:00Z), tr glT-0VrHOEg (Argus, yayin 06T17:00Z). Yeni en siparisi 6b1359df kaydedildi; tr kuyrugu 07T17:00Z'ye kadar dolu. W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin bugun 18:00Z). Claude 401 bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
-      "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 01:21Z long.yml yesil, W49 iki kanal kayitli (tr QXH8svoVpfY yayin 05T18:00Z, en ydu-GmJIsug 07T01:00Z). Bekleyen en siparisi 6b1359df (2. tur) icin 06:18Z'de kanal=en elle tetiklendi (47488213816, yesil): en widphVFd1wc (Traffic wave, yayin 07T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 07T18:00Z, tr 07T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 07:38Z daily.yml zamanlanmis is (47495044943) yesil, kuyruk dolu (siradaki bos slot en 07T18:00Z, tr 07T17:00Z); 06:18Z elle is yesil (widphVFd1wc). W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin 05T18:00Z, en ydu-GmJIsug 07T01:00Z). Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin riski yok.",
-      "not_2117": "21:17 TR kontrolu: 15:55Z long.yml yesil (W49 iki kanal kayitli, uretim gerekmedi); 17:55Z daily.yml zamanlanmis is (47550673831) yesil: Fliki siparisleri kaydedildi en 6b145171 (Perytons), tr 6b1454fe (Arsimet pencesi); kuyruk dolu, siradaki bos slot en 07T18:00Z, tr 07T17:00Z. Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-5: 32 kosu ~390 dk duvar suresi, tahmini ay sonu ~2100 dk, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 11/62, tr 6/40; Fliki 7 Aralik'ta yenilenir, yeterli"
-    },
-    "2026-12-06": {
-      "not_0317": "03:17 TR kontrolu: 23:59Z daily.yml zamanlanmis is (47585315128) yesil: bekleyen siparisler yuklendi en K59Ilvshzfo (Perytons, yayin 07T18:00Z), tr ZXhZy3Bd4Lk (Arsimet pencesi, yayin 07T17:00Z). Yeni en siparisi 6b14a784 kaydedildi (siradaki bos slot en 08T01:00Z); tr kuyrugu 08T17:00Z bos slota kadar dolu. W49 uzun iki kanal kayitli. Gemini 503/Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
-      "not_0917": "09:17 TR kontrolu: 23:59Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 00:32Z long.yml yesil: tr W50 Gy6O6i85Ug8 (Dido, yayin 12T18:00Z) yuklendi, en W49 ydu-GmJIsug (yayin 07T01:00Z) kayitli. Bekleyen en siparisi 6b14a784 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47617209055, yesil): en vts57vCF5sM (yayin 08T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 07:25Z daily.yml zamanlanmis is (47622814086) yesil, kuyruk dolu (siradaki bos slot en 08T18:00Z, tr 08T17:00Z); 08:09Z long.yml yesil, en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli. main'e 53bd729 (tr antik filozoflar kategorisi) eklendi, deneme-filozof dalinda dry_run yesil (47624968953). Bekleyen Fliki siparisi yok. Kirmizi main isi yok, yayin riski yok.",
-      "not_2117": "21:17 TR kontrolu: 17:50Z daily.yml zamanlanmis is (47681504264) yesil: Fliki siparisleri kaydedildi en 6b15a0be (Lighthouse of Alexandria), tr 6b15a5a6 (1. tur, sonraki turda yuklenmeli); kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. 08:09Z long.yml yesil, en W49 / tr W50 kayitli; en W50 Persembe long.yml ile uretilecek. Claude 401 bilinen, is yesil. Kirmizi main isi yok, yayin riski yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-6: 47 kosu ~505 dk duvar suresi, tahmini ay sonu ~2700 dk, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 13/62, tr 6/40; bekleyen siparisler en 6b15a0be, tr 6b15a5a6 (1. tur); Fliki 7 Aralik'ta yenilenir, yeterli"
-    },
-    "2026-12-07": {
-      "not_0317": "03:17 TR kontrolu: 17:50Z daily.yml yesil, 20:54Z long.yml yesil (en W49 / tr W50 kayitli). 00:10Z daily.yml zamanlanmis is (47720604439) yesil: bekleyen siparisler (2. tur) yuklendi en udAGCOsRkc8 (Lighthouse of Alexandria, yayin 08T18:00Z), tr rCk7oOkKD1g (Idunn, yayin 08T17:00Z). Yeni en siparisi 6b15fb19 (Kleroterion) kaydedildi; tr kuyrugu 09T17:00Z bos slota kadar dolu. Kirmizi is yok, yayin riski yok.",
-      "not_0917": "09:17 TR kontrolu: 00:10Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b15fb19 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47762660307, yesil): en -b3Ao2OnHXk (Kleroterion, yayin 09T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 09T18:00Z, tr 09T17:00Z. W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
-      "not_1517": "15:17 TR kontrolu: 07:59Z daily.yml zamanlanmis is (47776325814) yesil, kuyruk dolu (siradaki bos slot en 09T18:00Z, tr 09T17:00Z); 06:17Z elle is yesil (-b3Ao2OnHXk). W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin riski yok.",
-      "not_2117": "21:17 TR kontrolu: 07:59Z'den sonra zamanlayici daily.yml/long.yml baslatmadi (09:17Z, 12:17Z, 15:17Z atlandi) ama kuyruk dolu: en 09T01:00Z (-b3Ao2OnHXk), tr 08T17:00Z (rCk7oOkKD1g)'e kadar; siradaki bos slot en 09T18:00Z, tr 09T17:00Z. Yayin riski yok, elle tetiklenmedi. Uzun: en W49 / tr W50 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
-      "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-7: 52 kosu ~550 dk duvar suresi, tahmini ay sonu ~2500 dk, sinira yakin degil",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 14/62, tr 7/40; Fliki bugun (7 Aralik) yenileniyor, yeterli; bekleyen siparis yok"
-    },
-    "2026-12-08": {
-      "not_0317": "03:17 TR kontrolu: son 8 saatte 22:48Z daily.yml zamanlanmis is (47937986858) yesil, Fliki siparisleri kaydedildi (en 6b173a53 blue-sky sprites, tr 6b173ee3 Alesia). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:18Z elle tetiklendi (47952508780, yesil): en wcnOMeCiMZ8, tr lVv7ed28coQ yuklendi. Yeni en siparisi 6b174e44 kaydedildi. Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Claude 401/Gemini 503 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
-      "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b174e44 (Dazzle camouflage, 2. tur) icin 06:17Z'de kanal=en elle tetiklendi (48001073649, yesil): en ZuOeAlNeQFc (yayin 10T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 10T18:00Z, tr 10T17:00Z (tr kuyrugu 09T17:00Z'ye kadar dolu). Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
-      "not_2117": "21:17 TR kontrolu: 10:53Z daily.yml zamanlanmis is (48044261591) yesil, kuyruk dolu (siradaki bos slot en 10T18:00Z, tr 10T17:00Z); sonraki zamanlamalar baslamadi ama yayin riski yok, elle tetiklenmedi. 06:17Z elle is ZuOeAlNeQFc yuklemisti. Uzun: en W49 / tr W50 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
-      "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 16/62, tr 8/40; bekleyen siparis yok"
-    },
-    "2026-12-12": {
-      "not_0917": "09:17 TR kontrolu: 02:25Z daily.yml yesil; tr _xAuHMMkYCg (Typhon, yayin 13T17:00Z), en OflpndPUz2g (Snake Island, yayin 12T18:00Z) yuklendi. 18:18Z elle kosuda en yuklendi, tr 60.6 sn reddi zaten kayitli (kuyruk doluydu). Uzun: W50 iki kanal kayitli (tr Gy6O6i85Ug8, en 35r2HXocYso). en siradaki bos slot 13T01:00Z (21:17 turunda kontrol edilecek). Fliki 403 bilinen, ucretsiz yontem. en kosusunda 2 SVG cizimi bozuk geldi, video yine yuklendi. Kirmizi yeni is yok."
-    }
+ "guncelleme": "2026-12-12T19:02:00Z",
+ "bildirilenler": [
+  {
+   "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
+   "tarih": "2026-11-23",
+   "durum": "cozuldu: elle tetiklemeyle telafi edildi, kalici duzeltme PR #1 ile main'e alindi",
+   "telafi": "https://youtube.com/shorts/G9FyxLYH_m4"
   },
-  "bekleyen_fliki": {}
+  {
+   "anahtar": "fliki-sure-asimi-kredi-kaybi",
+   "tarih": "2026-11-23",
+   "durum": "cozuldu: 58 sn'yi en fazla %10 asan Fliki videosu hizlandirilip kullaniliyor (fdb3e68), en senaryo ust siniri 110 kelime",
+   "not": "13:04 isi bu yuzden 30 dk zaman asimina dustu; video Bp5spwT3XGU yine de yuklendi, yayin kacmadi"
+  },
+  {
+   "anahtar": "daily-kirmizi-gemini503-ve-zamanlayici-boslugu-2026-12-03",
+   "tarih": "2026-12-04",
+   "durum": "cozuldu: 03 Aralik 02:05Z en isi Gemini 503 (gecici) yuzunden kirmizi, sonra zamanlayici ~22 saat daily.yml/long.yml baslatmadi; elle tetiklendi",
+   "telafi": [
+    "https://youtube.com/shorts/-V3mqMY2s0I",
+    "https://youtube.com/shorts/sWy09M27USM",
+    "https://youtu.be/ydu-GmJIsug"
+   ]
+  },
+  {
+   "anahtar": "fliki-api-plan-403-2026-12-10",
+   "tarih": "2026-12-11",
+   "durum": "Cihan'a bildirildi: Fliki API 403 (Premium plan gerekli), kod ucretsiz yonteme dusuyor, yayin aksamiyor; plan Cihan'in isi",
+   "not": "10 Aralik 03:04Z'den beri tr, 18:11Z'den beri en. Yayinlar yuklendi (m6qaYE9mj_E, LTZpJSDM4bM, NeKrTyaww1o). Long W50 iki kanal kayitli (en 35r2HXocYso)."
+  },
+  {
+   "anahtar": "en-daily-gemini503-2026-12-11",
+   "tarih": "2026-12-11",
+   "durum": "cozuldu: 09:12Z en isi Gemini 503 yuzunden kirmizi; 18:18Z elle tetiklemeyle telafi edildi (en yuklendi)",
+   "telafi": "https://youtube.com/shorts/9UXfdr2jq7w",
+   "not": "ayni kosuda tr 60.6 sn sure asimi (kuyruk dolu, yayin kacmadi); kontrol gevsetilmedi. Cihan'a mesaj atilmadi (kural: sessiz cozum bildirimi icin tek mesaj gerekir; bu rutin kucuk olay)."
+  }
+ ],
+ "gunluk_kontrol": {
+  "2026-11-23": {
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, API kapali); depo kosu sureleri ~2380 dk/23 gun, tahmini ay sonu ~3100 dk",
+   "fliki": "kredi/kota hatasi yok; aylik sayac en 33/62, tr 17/40"
+  },
+  "2026-11-24": {
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, billing API kapsam disi); depo is sureleri ~2680 dk/24 gun, tahmini ay sonu ~3350 dk (20 $ sinirinin cok altinda)",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 36/62, tr 18/40; bekleyen siparis yok",
+   "not": "13:37 isinde en ikinci video Gemini 503 nedeniyle uretilemedi (gecici); en kuyrugu 2026-11-25T18:00Z'ye kadar dolu, sonraki bos slot 2026-11-26T01:00Z. en W48 uzun video Persembe'den itibaren long.yml ile uretilecek."
+  },
+  "2026-11-25": {
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); onceki olcume gore ~2800 dk/25 gun, tahmini ay sonu ~3400 dk (ozel depo, 20 $ sinirinin altinda)",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 39/62, tr 19/40",
+   "not": "GitHub zamanlayicisi 08:25Z'den sonra ~10 saat daily.yml calistirmadi; 18:19Z'de elle tetiklendi, bekleyen en siparisi 6b06a10 yuklendi (g3EXnkjwEUU, yayin 2026-11-27T01:00Z). Ikinci video Gemini/Groq yanit vermedigi icin uretilemedi (gecici). Yayin kacmadi."
+  },
+  "2026-11-26": {
+   "not": "03:17 TR kontrolu: zamanlayici 19:13Z'den sonra daily.yml calistirmadi (21:17Z ve 00:17Z atlandi); 00:19Z'de elle tetiklendi (45727869717, yesil). Bekleyen siparisler yuklendi: en Pnq55VtDM4k (yayin 2026-11-27T18:00Z), tr Md-lOusp-OQ. Yeni en siparisi 6b077b5ffed523d553a456e7 kaydedildi. Yayin kacmadi. en W48 uzun video henuz yok; long.yml Persembe 00:41Z zamanlamasi henuz calismadi, sonraki turda kontrol edilecek.",
+   "not_0917": "09:17 TR kontrolu: 03:32Z daily.yml yesil, en 0EJIzbvJbKA yuklendi (yayin 2026-11-28T01:00Z), en siparisi 6b077b5 tamamlandi; kuyruk en 2026-11-28T18:00Z'ye, tr 2026-11-27T17:00Z'ye kadar dolu. long.yml Persembe 00:41Z zamanlamasi calismadi; 06:18Z'de kanal=en elle tetiklendi (45767272985, yesil), en W48 uzun video Vl--Mh49eKg yuklendi (yayin 2026-11-30T01:00Z). tr W48 cRFO4jD5A74 zaten kayitli. Yayin kacmadi."
+  },
+  "2026-11-27": {
+   "not_0317": "03:17 TR kontrolu: zamanlayici 16:49Z'den sonra daily.yml calistirmadi (18:17Z, 21:17Z atlandi); 00:18Z'de elle tetiklendi (45915947998, yesil). Bekleyen siparisler yuklendi: en 1oQxkxDu2Cg (yayin 2026-11-28T18:00Z), tr wc7yQD35We0 (yayin 2026-11-28T17:00Z). Yeni en siparisi 6b08cd41 kaydedildi. W48 uzun videolar iki kanal icin kayitli (long.yml 21:54Z: uretim gerekli degil). Yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 01:41Z daily.yml yesil; bekleyen en siparisi yuklendi cYXiAt9pT5Y (yayin 2026-11-29T01:00Z), tr kuyrugu dolu. Kuyruk en 2026-11-29T01:00Z, tr 2026-11-28T17:00Z'ye kadar dolu. 03:17Z zamanlamasi calismadi ama kuyruk dolu oldugu icin yayin riski yok, elle tetiklenmedi. W48 uzun videolar kayitli. Kirmizi is yok.",
+   "not_1517": "15:17 TR kontrolu: 12:09Z daily.yml yesil (kuyruk dolu: en 2026-11-29T18:00Z, tr 2026-11-29T17:00Z bos slot); 09:03Z long.yml yesil, W48 uzun videolar kayitli. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
+   "not_2117": "21:17 TR kontrolu: son 8 saatte 12:09Z daily.yml yesil (kuyruk dolu), 15:17Z zamanlamasi calismadi ama kuyruk en 2026-11-29T01:00Z, tr 2026-11-28T17:00Z'ye kadar dolu (sonraki bos slot en 29T18:00Z, tr 29T17:00Z), elle tetiklenmedi. W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2730 dk/27 gun (271 kosu), tahmini ay sonu ~3030 dk, onceki olcumlerle uyumlu, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 43/62, tr 21/40; bekleyen siparis yok"
+  },
+  "2026-11-28": {
+   "not_0317": "03:17 TR kontrolu: zamanlayici 21:11Z'den sonra daily.yml calistirmadi (00:17Z atlandi); bekleyen iki Fliki siparisi icin 00:18Z'de elle tetiklendi (46087162025, yesil). Yuklendi: en YC7Gc3mecQg (yayin 2026-11-29T18:00Z), tr sweKfVd1s0w (yayin 2026-11-29T17:00Z). Yeni en siparisi 6b0a1fe7 kaydedildi. W48 uzun videolar kayitli (long.yml 21:37Z yesil). Kirmizi is yok, yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 03:16Z daily.yml yesil; bekleyen en siparisi 6b0a1fe7 yuklendi TRq8TnTNeY0 (yayin 2026-11-30T01:00Z). Kuyruk en 2026-11-30T01:00Z, tr 2026-11-29T17:00Z'ye kadar dolu. W48 uzun videolar kayitli (tr cRFO4jD5A74, en Vl--Mh49eKg). Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "not_1517": "15:17 TR kontrolu: 11:52Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-11-30T18:00Z, tr 2026-11-30T17:00Z); 08:25Z long.yml yesil, W48 uzun videolar kayitli. Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 11:52Z daily.yml calisti (yesil, kuyruk dolu: siradaki bos slot en 2026-11-30T18:00Z, tr 2026-11-30T17:00Z); 15:17Z zamanlamasi calismadi ama yayin riski yok, elle tetiklenmedi. W48 uzun videolar kayitli (tr cRFO4jD5A74 state_long.json, en Vl--Mh49eKg state_long_en.json). Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2795 dk/277 kosu, tahmini ay sonu ~3020 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
+   "fliki": "kredi/kota hatasi yok (429'lar yalniz Gemini), ucretsiz Fliki disi yonteme dusus yok; aylik sayac en 45/62, tr 22/40; bekleyen siparis yok"
+  },
+  "2026-11-29": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte 19:57Z daily.yml (yesil, en/tr Fliki siparisleri kaydedildi) ve 20:32Z long.yml (yesil, tr W49 QXH8svoVpfY yuklendi, yayin 2026-12-05T18:00Z; en W48 kayitli, uretim gerekmedi). 00:17Z zamanlamasi baslamamisti; bekleyen siparisler icin 00:18Z'de elle tetiklendi (46205773636, yesil). Yuklendi: en kpCvui_9r6Y (yayin 2026-11-30T18:00Z), tr wtRZ2pQpDYA (yayin 2026-11-30T17:00Z). Yeni en siparisi 6b0b7256 kaydedildi. Kirmizi is yok, yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 02:01Z daily.yml yesil; bekleyen en siparisi 6b0b7256 yuklendi afykmwP9a5o (yayin 2026-12-01T01:00Z). Kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z. W49 tr uzun kayitli, en W49 Cumartesiden once uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "not_1517": "15:17 TR kontrolu: 11:50Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z); 07:56Z long.yml yesil (tr W49 kayitli, en W48 yayin 30 Kasim; uretim gerekmedi). Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 11:50Z daily.yml calisti (yesil, kuyruk dolu: siradaki bos slot en 2026-12-01T18:00Z, tr 2026-12-01T17:00Z); 15:17Z zamanlamasi calismadi ama yayin riski yok, elle tetiklenmedi. Uzun videolar: tr W49 QXH8svoVpfY kayitli, en W48 Vl--Mh49eKg (yayin 30 Kasim), en W49 Cumartesiden once uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~2920 dk/288 kosu, tahmini ay sonu ~2945 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 47/62, tr 23/40; bekleyen siparis yok. Not: sayac 1 Aralik'ta sifirlanir, Fliki 7 Aralik'ta yenilenir; kredi biterse kod ucretsiz yonteme duser (yayin aksamaz)."
+  },
+  "2026-11-30": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte 20:27Z daily.yml (yesil, en/tr Fliki siparisleri kaydedildi) ve 20:52Z long.yml (yesil, W48 en / W49 tr kayitli, uretim gerekmedi). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:19Z'de elle tetiklendi (46328172550, yesil). Yuklendi: en EV9iZPera_M (yayin 2026-12-01T18:00Z), tr HcmLc6Irf3Q (yayin 2026-12-01T17:00Z). Yeni en siparisi 6b0cc4f4 kaydedildi. Kirmizi is yok, yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 02:42Z daily.yml yesil; bekleyen en siparisi 6b0cc4f4 yuklendi fh0nQTA4bww (yayin 2026-12-02T01:00Z), tr kuyrugu dolu. Kuyruk en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar dolu. W48 iki kanal kayitli, tr W49 kayitli, en W49 Persembe long.yml ile uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok.",
+   "not_1517": "15:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (03:17Z, 06:17Z, 09:17Z zamanlamalari baslamadi); yalniz 12:11Z iki Kanal Yonetimi isi (yesil). Kuyruk dolu: en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar; bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Kirmizi is yok.",
+   "not_2117": "21:17 TR kontrolu: son 8 saatte 13:29Z daily.yml yesil (kuyruk dolu: siradaki bos slot en 2026-12-02T18:00Z, tr 2026-12-02T17:00Z); 15:17Z/18:17Z zamanlamalari baslamadi ama yayin riski yok, elle tetiklenmedi. token.yml push isi (13:23Z) kirmiziydi, oyun kanali is akisi; YAML duzeltmesinden sonra elle calistirmalar yesil, Shorts yayinini etkilemiyor. Uzun videolar: W48 iki kanal, tr W49 QXH8svoVpfY kayitli; en W49 Persembe long.yml ile uretilecek. Bekleyen Fliki siparisi yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Kasim kosu sureleri ~3004 dk/302 kosu (oyun kanali isleri dahil), ay sonu ~3000 dk, onceki olcumlerle uyumlu, 20 $ sinirina yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 49/62, tr 24/40 (1 Aralik'ta sifirlanir); bekleyen siparis yok"
+  },
+  "2026-12-01": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte daily.yml/long.yml calismasi yok (18:17Z, 21:17Z zamanlamalari baslamadi); son is 13:29Z daily.yml yesil. Kuyruk dolu: en 2026-12-02T01:00Z (EV9iZPera_M 01T18:00Z, fh0nQTA4bww 02T01:00Z), tr 2026-12-01T17:00Z (HcmLc6Irf3Q); bekleyen Fliki siparisi yok, yayin riski yok, elle tetiklenmedi. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. HemenOyna TWA kirmizilari oyun kanali isi, son calisma yesil. Kirmizi Shorts isi yok.",
+   "not_0917": "09:17 TR kontrolu: 05:45Z daily.yml (46585352900) yesil; Fliki siparisleri kaydedildi: en 6b0e6388 (Phineas Gage), tr 6b0e677c. Kuyruk dolu: en 2026-12-02T01:00Z, tr 2026-12-01T17:00Z'ye kadar; siparisler sonraki turda yuklenecek (siradaki slot en 02T18:00Z, tr 02T17:00Z). Gemini 503 gecici, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "not_1517": "15:17 TR kontrolu: 05:45Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen Fliki siparisleri icin 12:19Z'de elle tetiklendi (46644912116, yesil). Yuklendi: en iOYCv7uH-vM (Phineas Gage), tr lW0Rj9WQcRk (Arkhimedes). Yeni en siparisi 6b0ebec6 kaydedildi; tr kuyrugu 2026-12-03T17:00Z'ye kadar dolu. Uzun: W48 iki kanal, tr W49 kayitli, en W49 Persembe long.yml ile. Kirmizi is yok, yayin kacmadi.",
+   "not_2117": "21:17 TR kontrolu: son 8 saatte yalniz 12:19Z elle daily.yml (yesil); zamanlayici sonra baslatmadi. Bekleyen en siparisi 6b0ebec6 icin 18:18Z'de kanal=en elle tetiklendi (46713239807, yesil): s1n9T3o-S8k (Buffon's needle, yayin 2026-12-03T01:00Z) yuklendi, yeni en siparisi 6b0f1237 kaydedildi. tr kuyrugu 2026-12-02T17:00Z'ye kadar dolu. Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile uretilecek. Gemini 503/429 gecici, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1. gun 4 kosu ~75 dk, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 3/62, tr 1/40 (Aralik); Fliki 7 Aralik'ta yenilenir"
+  },
+  "2026-12-02": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte yalniz 18:18Z elle daily.yml (yesil); 21:17Z zamanlamasi baslamadi. Bekleyen en siparisi 6b0f1237 (2. tur) icin 00:18Z'de elle tetiklendi (46777779256, yesil): __JEAObTO4U (Castrati, yayin 2026-12-03T18:00Z) yuklendi. Yeni siparisler kaydedildi: en 6b0f6572 (The Treachery of Images), tr 6b0f68e6 (Lighthouse of Alexandria; tr siradaki slot 03T17:00Z, sonraki turda yuklenmeli). Uzun: W48 iki kanal, tr W49 kayitli; en W49 Persembe long.yml ile. Gemini 503/Claude bakiye hatalari gecici/bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 02:13Z daily.yml zamanlanmis is (46793431009) yesil; bekleyen siparisler yuklendi: en sPHV8VXekc8 (The Treachery of Images), tr eb_q-dGKMeg (Lighthouse of Alexandria). Kuyruk dolu: siradaki bos slot en 2026-12-04T18:00Z, tr 2026-12-04T17:00Z. Uzun: W48 iki kanal, tr W49 QXH8svoVpfY kayitli; en W49 Persembe long.yml ile uretilecek. Kirmizi is yok, bekleyen Fliki siparisi yok, yayin kacmadi."
+  },
+  "2026-12-04": {
+   "not_0317": "03:17 TR kontrolu: 47016955404 (03T02:05Z) en isi kirmizi: Gemini 503 sonrasi 'uygun konu bulamadi' (gecici, kod hatasi yok); tr Pegasus siparisi 6b10d3e3 kaydedilmisti. Sonra zamanlayici 22 saat daily.yml calistirmadi, long.yml Persembe hic calismadi (en W49 eksikti). 00:18Z elle tetiklendi: daily 47235157780 yesil -> tr -V3mqMY2s0I (Pegasus, yayin 04T17:00Z), yeni siparisler en 6b1209e7 / tr 6b120e57 (Zenobia); long 47235172667 yesil -> en W49 ydu-GmJIsug (yayin 07T01:00Z); daily kanal=en 47240610356 yesil -> en sWy09M27USM (Vasa, yayin 04T18:00Z), yeni en siparisi 6b121362 (The Night Watch). Yayin kacmadi. Bekleyen: en 6b121362 (05T01:00Z icin), tr 6b120e57 (05T17:00Z icin) - 09:17 turunda yuklenmeli.",
+   "not_0917": "09:17 TR kontrolu: 04:10Z daily.yml zamanlanmis is (47264543493) yesil; bekleyen siparisler yuklendi: en MfcUNvcYvZc (The Night Watch, yayin 05T01:00Z), tr JWJjMoXGBuA (Zenobya, yayin 05T17:00Z). Yeni en siparisi 6b123e21 (Blood Falls) kaydedildi, siradaki slot en 05T18:00Z; tr kuyrugu 06T17:00Z bos slota kadar dolu. 01:27Z long.yml yesil, W49 iki kanal kayitli. Gemini 429/Claude bakiye hatalari bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "not_1517": "15:17 TR kontrolu: 04:10Z'den sonra zamanlayici daily.yml baslatmadi; bekleyen en siparisi 6b123e21 (2. tur) icin 12:18Z'de elle tetiklendi (47333022594, yesil): en 9r1brzB6ZT8 (Blood Falls, yayin 05T18:00Z) yuklendi, yeni en siparisi 6b12b0dc (Anamorphosis) kaydedildi. tr kuyrugu dolu (siradaki bos slot 06T17:00Z). W49 uzun iki kanal kayitli. Claude bakiye hatasi bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "not_2117": "21:17 TR kontrolu: 14:44Z daily.yml zamanlanmis is (47357177410) yesil: bekleyen en siparisi 6b12b0dc yuklendi _FF-ue_siO4 (Anamorphosis, yayin 06T01:00Z); kuyruk dolu, siradaki bos slot en 06T18:00Z, tr 06T17:00Z. 15:20Z long.yml yesil, W49 iki kanal kayitli. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-4: 24 kosu ~330 dk duvar suresi, tahmini ay sonu ~2550 dk, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 8/62, tr 4/40 (Aralik); Fliki 7 Aralik'ta yenilenir, yeterli"
+  },
+  "2026-12-05": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte 22:28Z daily.yml (47438512631) yesil, Fliki siparisleri kaydedildi (en Crooked Forest, tr Argus Panoptes); 15:20Z long.yml yesil. Bekleyen siparisler icin 00:18Z elle tetiklendi (47453373456, yesil): en BmBYqouUPW4 (Crooked Forest, yayin 06T18:00Z), tr glT-0VrHOEg (Argus, yayin 06T17:00Z). Yeni en siparisi 6b1359df kaydedildi; tr kuyrugu 07T17:00Z'ye kadar dolu. W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin bugun 18:00Z). Claude 401 bilinen, is yesil. Kirmizi is yok, yayin kacmadi.",
+   "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 01:21Z long.yml yesil, W49 iki kanal kayitli (tr QXH8svoVpfY yayin 05T18:00Z, en ydu-GmJIsug 07T01:00Z). Bekleyen en siparisi 6b1359df (2. tur) icin 06:18Z'de kanal=en elle tetiklendi (47488213816, yesil): en widphVFd1wc (Traffic wave, yayin 07T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 07T18:00Z, tr 07T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+   "not_1517": "15:17 TR kontrolu: 07:38Z daily.yml zamanlanmis is (47495044943) yesil, kuyruk dolu (siradaki bos slot en 07T18:00Z, tr 07T17:00Z); 06:18Z elle is yesil (widphVFd1wc). W49 uzun iki kanal kayitli (tr QXH8svoVpfY yayin 05T18:00Z, en ydu-GmJIsug 07T01:00Z). Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin riski yok.",
+   "not_2117": "21:17 TR kontrolu: 15:55Z long.yml yesil (W49 iki kanal kayitli, uretim gerekmedi); 17:55Z daily.yml zamanlanmis is (47550673831) yesil: Fliki siparisleri kaydedildi en 6b145171 (Perytons), tr 6b1454fe (Arsimet pencesi); kuyruk dolu, siradaki bos slot en 07T18:00Z, tr 07T17:00Z. Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-5: 32 kosu ~390 dk duvar suresi, tahmini ay sonu ~2100 dk, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 11/62, tr 6/40; Fliki 7 Aralik'ta yenilenir, yeterli"
+  },
+  "2026-12-06": {
+   "not_0317": "03:17 TR kontrolu: 23:59Z daily.yml zamanlanmis is (47585315128) yesil: bekleyen siparisler yuklendi en K59Ilvshzfo (Perytons, yayin 07T18:00Z), tr ZXhZy3Bd4Lk (Arsimet pencesi, yayin 07T17:00Z). Yeni en siparisi 6b14a784 kaydedildi (siradaki bos slot en 08T01:00Z); tr kuyrugu 08T17:00Z bos slota kadar dolu. W49 uzun iki kanal kayitli. Gemini 503/Claude 401 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
+   "not_0917": "09:17 TR kontrolu: 23:59Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi); 00:32Z long.yml yesil: tr W50 Gy6O6i85Ug8 (Dido, yayin 12T18:00Z) yuklendi, en W49 ydu-GmJIsug (yayin 07T01:00Z) kayitli. Bekleyen en siparisi 6b14a784 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47617209055, yesil): en vts57vCF5sM (yayin 08T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+   "not_1517": "15:17 TR kontrolu: 07:25Z daily.yml zamanlanmis is (47622814086) yesil, kuyruk dolu (siradaki bos slot en 08T18:00Z, tr 08T17:00Z); 08:09Z long.yml yesil, en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli. main'e 53bd729 (tr antik filozoflar kategorisi) eklendi, deneme-filozof dalinda dry_run yesil (47624968953). Bekleyen Fliki siparisi yok. Kirmizi main isi yok, yayin riski yok.",
+   "not_2117": "21:17 TR kontrolu: 17:50Z daily.yml zamanlanmis is (47681504264) yesil: Fliki siparisleri kaydedildi en 6b15a0be (Lighthouse of Alexandria), tr 6b15a5a6 (1. tur, sonraki turda yuklenmeli); kuyruk dolu, siradaki bos slot en 08T18:00Z, tr 08T17:00Z. 08:09Z long.yml yesil, en W49 / tr W50 kayitli; en W50 Persembe long.yml ile uretilecek. Claude 401 bilinen, is yesil. Kirmizi main isi yok, yayin riski yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-6: 47 kosu ~505 dk duvar suresi, tahmini ay sonu ~2700 dk, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 13/62, tr 6/40; bekleyen siparisler en 6b15a0be, tr 6b15a5a6 (1. tur); Fliki 7 Aralik'ta yenilenir, yeterli"
+  },
+  "2026-12-07": {
+   "not_0317": "03:17 TR kontrolu: 17:50Z daily.yml yesil, 20:54Z long.yml yesil (en W49 / tr W50 kayitli). 00:10Z daily.yml zamanlanmis is (47720604439) yesil: bekleyen siparisler (2. tur) yuklendi en udAGCOsRkc8 (Lighthouse of Alexandria, yayin 08T18:00Z), tr rCk7oOkKD1g (Idunn, yayin 08T17:00Z). Yeni en siparisi 6b15fb19 (Kleroterion) kaydedildi; tr kuyrugu 09T17:00Z bos slota kadar dolu. Kirmizi is yok, yayin riski yok.",
+   "not_0917": "09:17 TR kontrolu: 00:10Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b15fb19 (2. tur) icin 06:17Z'de kanal=en elle tetiklendi (47762660307, yesil): en -b3Ao2OnHXk (Kleroterion, yayin 09T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 09T18:00Z, tr 09T17:00Z. W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+   "not_1517": "15:17 TR kontrolu: 07:59Z daily.yml zamanlanmis is (47776325814) yesil, kuyruk dolu (siradaki bos slot en 09T18:00Z, tr 09T17:00Z); 06:17Z elle is yesil (-b3Ao2OnHXk). W49 en / W50 tr uzun kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin riski yok.",
+   "not_2117": "21:17 TR kontrolu: 07:59Z'den sonra zamanlayici daily.yml/long.yml baslatmadi (09:17Z, 12:17Z, 15:17Z atlandi) ama kuyruk dolu: en 09T01:00Z (-b3Ao2OnHXk), tr 08T17:00Z (rCk7oOkKD1g)'e kadar; siradaki bos slot en 09T18:00Z, tr 09T17:00Z. Yayin riski yok, elle tetiklenmedi. Uzun: en W49 / tr W50 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
+   "actions_butce": "faturalama sayfasi okunamadi (Chrome yok); Aralik 1-7: 52 kosu ~550 dk duvar suresi, tahmini ay sonu ~2500 dk, sinira yakin degil",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 14/62, tr 7/40; Fliki bugun (7 Aralik) yenileniyor, yeterli; bekleyen siparis yok"
+  },
+  "2026-12-08": {
+   "not_0317": "03:17 TR kontrolu: son 8 saatte 22:48Z daily.yml zamanlanmis is (47937986858) yesil, Fliki siparisleri kaydedildi (en 6b173a53 blue-sky sprites, tr 6b173ee3 Alesia). 00:17Z zamanlamasi baslamadi; bekleyen siparisler icin 00:18Z elle tetiklendi (47952508780, yesil): en wcnOMeCiMZ8, tr lVv7ed28coQ yuklendi. Yeni en siparisi 6b174e44 kaydedildi. Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Claude 401/Gemini 503 bilinen, is yesil. Kirmizi is yok, yayin riski yok.",
+   "not_0917": "09:17 TR kontrolu: 00:18Z'den sonra zamanlayici daily.yml baslatmadi (03:17Z atlandi). Bekleyen en siparisi 6b174e44 (Dazzle camouflage, 2. tur) icin 06:17Z'de kanal=en elle tetiklendi (48001073649, yesil): en ZuOeAlNeQFc (yayin 10T01:00Z) yuklendi; kuyruk dolu, siradaki bos slot en 10T18:00Z, tr 10T17:00Z (tr kuyrugu 09T17:00Z'ye kadar dolu). Uzun: en W49 ydu-GmJIsug / tr W50 Gy6O6i85Ug8 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok, yayin kacmadi.",
+   "not_2117": "21:17 TR kontrolu: 10:53Z daily.yml zamanlanmis is (48044261591) yesil, kuyruk dolu (siradaki bos slot en 10T18:00Z, tr 10T17:00Z); sonraki zamanlamalar baslamadi ama yayin riski yok, elle tetiklenmedi. 06:17Z elle is ZuOeAlNeQFc yuklemisti. Uzun: en W49 / tr W50 kayitli; en W50 Persembe long.yml ile. Bekleyen Fliki siparisi yok. Kirmizi is yok.",
+   "fliki": "kredi/kota hatasi yok, ucretsiz yonteme dusus yok; aylik sayac en 16/62, tr 8/40; bekleyen siparis yok"
+  },
+  "2026-12-12": {
+   "not_0917": "09:17 TR kontrolu: 02:25Z daily.yml yesil; tr _xAuHMMkYCg (Typhon, yayin 13T17:00Z), en OflpndPUz2g (Snake Island, yayin 12T18:00Z) yuklendi. 18:18Z elle kosuda en yuklendi, tr 60.6 sn reddi zaten kayitli (kuyruk doluydu). Uzun: W50 iki kanal kayitli (tr Gy6O6i85Ug8, en 35r2HXocYso). en siradaki bos slot 13T01:00Z (21:17 turunda kontrol edilecek). Fliki 403 bilinen, ucretsiz yontem. en kosusunda 2 SVG cizimi bozuk geldi, video yine yuklendi. Kirmizi yeni is yok.",
+   "not_2117": "21:17 TR kontrolu: 18:02Z daily.yml (49007428254) yesil: en PxdgUY7u94I (Silbo Gomero, yayin 13T01:00Z), tr O4EvRoxAiwU (Enkidu, yayin 14T17:00Z) yuklendi. 06:08Z long.yml yesil, W50 iki kanal kayitli. Fliki 403 bilinen (bildirilmis), ucretsiz yontem. Onleyici duzeltme: en isi 27.7 dk surdu (yavas Gemini/503), daily.yml is zaman asimi 30->45 dk (fix/is-suresi, dry_run 49012815226 yesil; ilk dry_run 49012009700 'yeterli gorsel bulunamadi' ile kirmizi, konuya bagli, kontrol gevsetilmedi). Aksama olmadigi icin Cihan'a mesaj atilmadi."
+  }
+ },
+ "bekleyen_fliki": {}
 }
