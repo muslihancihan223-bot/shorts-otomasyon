@@ -12,7 +12,8 @@
   "plants-vs-zombies-fusion-mode",
   "hidden-object-street-of-secrets",
   "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
-  "my-town-home-family-playhouse"
+  "my-town-home-family-playhouse",
+  "sprunki-world-online-rp--play-with-friends"
  ],
  "skipped": [],
  "uploads": [
@@ -109,7 +110,8 @@
    "slug": "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
    "title": "Sprunki Sandbox: Ragdoll Playground Mode",
    "link": "https://hemen-oyna.com/en/game/sprunki-sandbox-ragdoll-playground-mode-d3fe-1/?src=yt-games",
-   "publish_at": "2026-12-11T18:00:00Z"
+   "publish_at": "2026-12-11T18:00:00Z",
+   "commented": true
   },
   {
    "id": "DuhD-n7Y4Pg",
@@ -117,6 +119,13 @@
    "title": "My Town Home: Family Playhouse",
    "link": "https://hemen-oyna.com/en/game/my-town-home-family-playhouse/?src=yt-games",
    "publish_at": "2026-12-12T18:00:00Z"
+  },
+  {
+   "id": "1UW0Y4lTFJY",
+   "slug": "sprunki-world-online-rp--play-with-friends",
+   "title": "Sprunki World Online RP - Play with Friends!",
+   "link": "https://hemen-oyna.com/en/game/sprunki-world-online-rp--play-with-friends/?src=yt-games",
+   "publish_at": "2026-12-13T18:00:00Z"
   }
  ]
 }
