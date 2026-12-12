@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Action Park",
     "Frankenstein",
     "Corpse wax",
     "Phaistos Disc",
@@ -60,18 +59,11 @@
     "Kaye effect",
     "Ghost word",
     "Living root bridge",
-    "Snake Island (Brazil)"
+    "Snake Island (Brazil)",
+    "Silbo Gomero"
   ],
-  "last_publish_at": "2026-12-12T18:00:00Z",
+  "last_publish_at": "2026-12-13T01:00:00Z",
   "uploads": [
-    {
-      "id": "glUcTs5oaqw",
-      "topic": "Action Park",
-      "article": "Action Park",
-      "url": "https://en.wikipedia.org/wiki/Action_Park",
-      "publish_at": "2026-11-12T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "VMcnV-h4NH4",
       "topic": "Frankenstein",
@@ -644,6 +636,17 @@
       "format": "classic",
       "question": "Would you ever dare to visit an island completely overrun by venomous snakes",
       "category": "world geography"
+    },
+    {
+      "id": "PxdgUY7u94I",
+      "topic": "Silbo Gomero",
+      "article": "Silbo Gomero",
+      "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+      "publish_at": "2026-12-13T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "If you had to send a message across a giant canyon without modern technology, how would you do it?",
+      "category": "origins of words and languages"
     }
   ],
   "oncelikli": [],
