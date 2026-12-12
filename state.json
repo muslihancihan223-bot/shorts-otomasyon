@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Eucalyptus deglupta",
     "Action Park",
     "Frankenstein",
     "Corpse wax",
@@ -60,18 +59,11 @@
     "Pykrete",
     "Kaye effect",
     "Ghost word",
-    "Living root bridge"
+    "Living root bridge",
+    "Snake Island (Brazil)"
   ],
-  "last_publish_at": "2026-12-12T01:00:00Z",
+  "last_publish_at": "2026-12-12T18:00:00Z",
   "uploads": [
-    {
-      "id": "Lp6k1--Y8Kc",
-      "topic": "Eucalyptus deglupta",
-      "article": "Eucalyptus deglupta",
-      "url": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta",
-      "publish_at": "2026-11-11T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "glUcTs5oaqw",
       "topic": "Action Park",
@@ -641,6 +633,17 @@
       "format": "classic",
       "question": "What other modern structures do you think could be replaced by living plants?",
       "category": "architecture wonders"
+    },
+    {
+      "id": "OflpndPUz2g",
+      "topic": "Snake Island (Brazil)",
+      "article": "Ilha da Queimada Grande",
+      "url": "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
+      "publish_at": "2026-12-12T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Would you ever dare to visit an island completely overrun by venomous snakes",
+      "category": "world geography"
     }
   ],
   "oncelikli": [],
