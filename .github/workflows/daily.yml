@@ -37,7 +37,8 @@ jobs:
       matrix:
         channel: [en, tr]
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # yavas Gemini yanitlarinda en isi 27.7 dk surdu (12 Aralik); iptal olursa video ve state kaybolur
+    timeout-minutes: 45
     steps:
       - name: Kanal secimi
         id: sec
