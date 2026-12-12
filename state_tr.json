@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Chaos (cosmogony)",
     "Oceanus",
     "Crius",
     "Battle of Thermopylae",
@@ -60,9 +59,10 @@
     "Battle of Alesia",
     "Anzû",
     "Apkallu",
-    "Kelpie"
+    "Kelpie",
+    "Typhon"
   ],
-  "last_publish_at": "2026-12-12T17:00:00Z",
+  "last_publish_at": "2026-12-13T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -406,6 +406,17 @@
       "format": "classic",
       "question": "Sizce bu tür efsaneler çocukları tehlikelerden korumak için mi ortaya çıkmıştı",
       "category": "mythical creatures around the world"
+    },
+    {
+      "id": "_xAuHMMkYCg",
+      "topic": "Typhon",
+      "article": "Typhon",
+      "url": "https://en.wikipedia.org/wiki/Typhon",
+      "publish_at": "2026-12-13T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce Zeus bu korkunç canavarı yıldırımlarıyla yenebilmeseydi evrenin sonu nasıl olurdu",
+      "category": "Greek mythology gods and titans"
     }
   ],
   "fliki_usage": {
