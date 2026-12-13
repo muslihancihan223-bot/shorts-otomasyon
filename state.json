@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Frankenstein",
     "Corpse wax",
     "Phaistos Disc",
     "Derinkuyu underground city",
@@ -60,18 +59,11 @@
     "Ghost word",
     "Living root bridge",
     "Snake Island (Brazil)",
-    "Silbo Gomero"
+    "Silbo Gomero",
+    "Antikythera mechanism"
   ],
-  "last_publish_at": "2026-12-13T01:00:00Z",
+  "last_publish_at": "2026-12-13T18:00:00Z",
   "uploads": [
-    {
-      "id": "VMcnV-h4NH4",
-      "topic": "Frankenstein",
-      "article": "Frankenstein",
-      "url": "https://en.wikipedia.org/wiki/Frankenstein",
-      "publish_at": "2026-11-12T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "Tnl4k6Y0PgY",
       "topic": "Corpse wax",
@@ -647,6 +639,17 @@
       "format": "classic",
       "question": "If you had to send a message across a giant canyon without modern technology, how would you do it?",
       "category": "origins of words and languages"
+    },
+    {
+      "id": "gH2s5s16nzc",
+      "topic": "Antikythera mechanism",
+      "article": "Antikythera mechanism",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "publish_at": "2026-12-13T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What other modern technology do you think might have ancient origins?",
+      "category": "ancient civilizations"
     }
   ],
   "oncelikli": [],
