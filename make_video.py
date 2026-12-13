@@ -125,7 +125,11 @@ CHANNELS = {
             "Mesopotamian mythology and epics", "Roman history curiosities", "ancient Greek history",
             "Trojan War and Homeric epics", "Hittites and ancient Anatolia", "lost cities and ancient wonders",
             "legendary kings and queens of antiquity", "Book of Dede Korkut and Turkic epics",
-            "mythical creatures around the world", "ancient battles and famous last stands",
+            # 13 Aralik 2026 haftalik degisiklik: savas/kusatma konulu Short'lar dagitim almiyor (Alesia 2,
+            # Arsimet pencesi 1, Arsimet isini 0, Truva Ati 3, Tyre 62 izl.), mitolojik varlik konulari iyi
+            # (Kelpie 1155, Apkallu 951, Argos 552, Anzu 419; 6-12 Aralik medyani 479). "ancient battles and famous
+            # last stands" cikarildi, yerine "mythical creatures" ikinci kez (2 kat agirlik). Olcum: 20 Aralik.
+            "mythical creatures around the world", "mythical creatures around the world",
             # 6 Aralik 2026 haftalik degisiklik: filozof Short'lari 3/3 kanal ortalamasinin ustunde
             # (Diogenes 1.217, Sokrates 1.249, Pythagoras 570; ayni donem tr ort. ~300-470). Etki 13 Aralik'ta:
             # bu alandan gelen Short'lar (uploads[].category) kanal medyanina gore okunacak.
