@@ -142,7 +142,7 @@ CFG = CHANNELS[CHANNEL]
 STATE_FILE = os.path.join(ROOT, CFG["state"])
 VOICE = CFG["voice"]                 # kanal kimligi icin her videoda ayni ses
 CHANNEL_NAME = CFG["name"]
-CATEGORIES = CFG["categories"]
+CATEGORIES = ["mythical creatures around the world"] if CHANNEL == "tr" else CFG["categories"]  # DENEME
 ILLUSTRATION_STYLE = random.choice(CFG["styles"])   # bir videoda tek stil, videolar arasi cesitlilik
 VOICE_RATE = CFG["rate"]
 HOOK_SECONDS = 3.0
