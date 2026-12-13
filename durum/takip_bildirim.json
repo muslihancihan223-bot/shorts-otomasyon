@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T06:30:00Z",
+ "guncelleme": "2026-12-13T18:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -143,7 +143,8 @@
    "not_2117": "21:17 TR kontrolu: 18:02Z daily.yml (49007428254) yesil: en PxdgUY7u94I (Silbo Gomero, yayin 13T01:00Z), tr O4EvRoxAiwU (Enkidu, yayin 14T17:00Z) yuklendi. 06:08Z long.yml yesil, W50 iki kanal kayitli. Fliki 403 bilinen (bildirilmis), ucretsiz yontem. Onleyici duzeltme: en isi 27.7 dk surdu (yavas Gemini/503), daily.yml is zaman asimi 30->45 dk (fix/is-suresi, dry_run 49012815226 yesil; ilk dry_run 49012009700 'yeterli gorsel bulunamadi' ile kirmizi, konuya bagli, kontrol gevsetilmedi). Aksama olmadigi icin Cihan'a mesaj atilmadi."
   },
   "2026-12-13": {
-   "not_0917": "09:17 TR kontrolu: 18:02Z daily.yml (en, tr yuklendi) ve 22:42Z long.yml (tr W51 1Y8SPQMo4Jo, yayin 19T18:00Z) yesil; en W50 kayitli. 18:02Z'den sonra zamanlayici daily.yml baslatmadi; en 13T18:00Z bos oldugu icin 06:18Z elle tetiklendi (49075965425, yesil): en gH2s5s16nzc (Antikythera) yuklendi. tr 14T17:00Z'ye kadar dolu. Kirmizi is yok, yayin kacmadi, mesaj atilmadi."
+   "not_0917": "09:17 TR kontrolu: 18:02Z daily.yml (en, tr yuklendi) ve 22:42Z long.yml (tr W51 1Y8SPQMo4Jo, yayin 19T18:00Z) yesil; en W50 kayitli. 18:02Z'den sonra zamanlayici daily.yml baslatmadi; en 13T18:00Z bos oldugu icin 06:18Z elle tetiklendi (49075965425, yesil): en gH2s5s16nzc (Antikythera) yuklendi. tr 14T17:00Z'ye kadar dolu. Kirmizi is yok, yayin kacmadi, mesaj atilmadi.",
+   "not_2117": "21:17 TR kontrolu: 06:18Z, 07:31Z daily.yml ve 13:51Z long.yml yesil; en gH2s5s16nzc (yayin 13T18:00Z), AC-QCLzViSo (yayin 14T01:00Z) yuklendi. Kuyruk: en 14T01:00Z'ye, tr 14T17:00Z'ye kadar dolu. Uzun: en W50, tr W51 kayitli. 18:25Z itibariyla 18:00Z cron'u henuz baslamamisti (acil degil). Fliki yalniz bilinen 403 plan hatasi, kredi hatasi yok. Mesaj atilmadi."
   }
  },
  "bekleyen_fliki": {}
