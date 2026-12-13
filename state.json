@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Corpse wax",
     "Phaistos Disc",
     "Derinkuyu underground city",
     "Göbekli Tepe",
@@ -60,18 +59,11 @@
     "Living root bridge",
     "Snake Island (Brazil)",
     "Silbo Gomero",
-    "Antikythera mechanism"
+    "Antikythera mechanism",
+    "Volcanic lightning"
   ],
-  "last_publish_at": "2026-12-13T18:00:00Z",
+  "last_publish_at": "2026-12-14T01:00:00Z",
   "uploads": [
-    {
-      "id": "Tnl4k6Y0PgY",
-      "topic": "Corpse wax",
-      "article": "Adipocere",
-      "url": "https://en.wikipedia.org/wiki/Adipocere",
-      "publish_at": "2026-11-13T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "rjoVyMMpVPo",
       "topic": "Phaistos Disc",
@@ -650,6 +642,17 @@
       "format": "classic",
       "question": "What other modern technology do you think might have ancient origins?",
       "category": "ancient civilizations"
+    },
+    {
+      "id": "AC-QCLzViSo",
+      "topic": "Volcanic lightning",
+      "article": "Volcanic lightning",
+      "url": "https://en.wikipedia.org/wiki/Volcanic_lightning",
+      "publish_at": "2026-12-14T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Why do you think ancient observers were so terrified of volcanic lightning?",
+      "category": "oceans and earth science"
     }
   ],
   "oncelikli": [],
