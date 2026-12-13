@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T19:02:00Z",
+ "guncelleme": "2026-12-13T06:30:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -141,6 +141,9 @@
   "2026-12-12": {
    "not_0917": "09:17 TR kontrolu: 02:25Z daily.yml yesil; tr _xAuHMMkYCg (Typhon, yayin 13T17:00Z), en OflpndPUz2g (Snake Island, yayin 12T18:00Z) yuklendi. 18:18Z elle kosuda en yuklendi, tr 60.6 sn reddi zaten kayitli (kuyruk doluydu). Uzun: W50 iki kanal kayitli (tr Gy6O6i85Ug8, en 35r2HXocYso). en siradaki bos slot 13T01:00Z (21:17 turunda kontrol edilecek). Fliki 403 bilinen, ucretsiz yontem. en kosusunda 2 SVG cizimi bozuk geldi, video yine yuklendi. Kirmizi yeni is yok.",
    "not_2117": "21:17 TR kontrolu: 18:02Z daily.yml (49007428254) yesil: en PxdgUY7u94I (Silbo Gomero, yayin 13T01:00Z), tr O4EvRoxAiwU (Enkidu, yayin 14T17:00Z) yuklendi. 06:08Z long.yml yesil, W50 iki kanal kayitli. Fliki 403 bilinen (bildirilmis), ucretsiz yontem. Onleyici duzeltme: en isi 27.7 dk surdu (yavas Gemini/503), daily.yml is zaman asimi 30->45 dk (fix/is-suresi, dry_run 49012815226 yesil; ilk dry_run 49012009700 'yeterli gorsel bulunamadi' ile kirmizi, konuya bagli, kontrol gevsetilmedi). Aksama olmadigi icin Cihan'a mesaj atilmadi."
+  },
+  "2026-12-13": {
+   "not_0917": "09:17 TR kontrolu: 18:02Z daily.yml (en, tr yuklendi) ve 22:42Z long.yml (tr W51 1Y8SPQMo4Jo, yayin 19T18:00Z) yesil; en W50 kayitli. 18:02Z'den sonra zamanlayici daily.yml baslatmadi; en 13T18:00Z bos oldugu icin 06:18Z elle tetiklendi (49075965425, yesil): en gH2s5s16nzc (Antikythera) yuklendi. tr 14T17:00Z'ye kadar dolu. Kirmizi is yok, yayin kacmadi, mesaj atilmadi."
   }
  },
  "bekleyen_fliki": {}
