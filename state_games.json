@@ -13,7 +13,8 @@
   "hidden-object-street-of-secrets",
   "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
   "my-town-home-family-playhouse",
-  "sprunki-world-online-rp--play-with-friends"
+  "sprunki-world-online-rp--play-with-friends",
+  "hedgies"
  ],
  "skipped": [],
  "uploads": [
@@ -118,7 +119,8 @@
    "slug": "my-town-home-family-playhouse",
    "title": "My Town Home: Family Playhouse",
    "link": "https://hemen-oyna.com/en/game/my-town-home-family-playhouse/?src=yt-games",
-   "publish_at": "2026-12-12T18:00:00Z"
+   "publish_at": "2026-12-12T18:00:00Z",
+   "commented": true
   },
   {
    "id": "1UW0Y4lTFJY",
@@ -126,6 +128,13 @@
    "title": "Sprunki World Online RP - Play with Friends!",
    "link": "https://hemen-oyna.com/en/game/sprunki-world-online-rp--play-with-friends/?src=yt-games",
    "publish_at": "2026-12-13T18:00:00Z"
+  },
+  {
+   "id": "8llECnayAfo",
+   "slug": "hedgies",
+   "title": "Hedgies: Farming and Building Game",
+   "link": "https://hemen-oyna.com/en/game/hedgies/?src=yt-games",
+   "publish_at": "2026-12-14T18:00:00Z"
   }
  ]
 }
