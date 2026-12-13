@@ -655,7 +655,9 @@
       "category": "oceans and earth science"
     }
   ],
-  "oncelikli": [],
+  "oncelikli": [
+    "Kelpie"
+  ],
   "fliki_usage": {
     "month": "2026-12",
     "count": 18
