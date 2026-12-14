@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Phaistos Disc",
     "Derinkuyu underground city",
     "Göbekli Tepe",
     "Roman concrete",
@@ -60,18 +59,11 @@
     "Snake Island (Brazil)",
     "Silbo Gomero",
     "Antikythera mechanism",
-    "Volcanic lightning"
+    "Volcanic lightning",
+    "Kelpie"
   ],
-  "last_publish_at": "2026-12-14T01:00:00Z",
+  "last_publish_at": "2026-12-14T18:00:00Z",
   "uploads": [
-    {
-      "id": "rjoVyMMpVPo",
-      "topic": "Phaistos Disc",
-      "article": "Phaistos Disc",
-      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc",
-      "publish_at": "2026-11-14T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "01F_9pkCUzs",
       "topic": "Derinkuyu underground city",
@@ -653,11 +645,20 @@
       "format": "classic",
       "question": "Why do you think ancient observers were so terrified of volcanic lightning?",
       "category": "oceans and earth science"
+    },
+    {
+      "id": "A-7n9H2dqwA",
+      "topic": "Kelpie",
+      "article": "Kelpie",
+      "url": "https://en.wikipedia.org/wiki/Kelpie",
+      "publish_at": "2026-12-14T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Which mythical water creature from your region frightened you the most?",
+      "category": "oncelikli"
     }
   ],
-  "oncelikli": [
-    "Kelpie"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
     "count": 18
