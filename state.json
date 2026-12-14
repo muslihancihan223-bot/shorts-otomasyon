@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Göbekli Tepe",
     "Roman concrete",
     "Damascus steel",
     "Baghdad Battery",
@@ -60,18 +59,11 @@
     "Antikythera mechanism",
     "Volcanic lightning",
     "Kelpie",
-    "Tea leaf paradox"
+    "Tea leaf paradox",
+    "Waitomo Glowworm Caves"
   ],
-  "last_publish_at": "2026-12-15T01:00:00Z",
+  "last_publish_at": "2026-12-15T18:00:00Z",
   "uploads": [
-    {
-      "id": "D4TpD___X7Q",
-      "topic": "Göbekli Tepe",
-      "article": "Göbekli Tepe",
-      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
-      "publish_at": "2026-11-15T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "M9nWlEDP61w",
       "topic": "Roman concrete",
@@ -659,6 +651,17 @@
       "format": "classic",
       "question": "What everyday kitchen mystery would you want physics to explain next?",
       "category": "physics in daily life"
+    },
+    {
+      "id": "gSG7JXkEim8",
+      "topic": "Waitomo Glowworm Caves",
+      "article": "Waitomo Glowworm Cave",
+      "url": "https://en.wikipedia.org/wiki/Waitomo_Glowworm_Cave",
+      "publish_at": "2026-12-15T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What is the most surreal underground place you have ever visited in person?",
+      "category": "world geography"
     }
   ],
   "oncelikli": [],
