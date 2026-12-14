@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Derinkuyu underground city",
     "Göbekli Tepe",
     "Roman concrete",
     "Damascus steel",
@@ -60,18 +59,11 @@
     "Silbo Gomero",
     "Antikythera mechanism",
     "Volcanic lightning",
-    "Kelpie"
+    "Kelpie",
+    "Tea leaf paradox"
   ],
-  "last_publish_at": "2026-12-14T18:00:00Z",
+  "last_publish_at": "2026-12-15T01:00:00Z",
   "uploads": [
-    {
-      "id": "01F_9pkCUzs",
-      "topic": "Derinkuyu underground city",
-      "article": "Derinkuyu underground city",
-      "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
-      "publish_at": "2026-11-15T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "D4TpD___X7Q",
       "topic": "Göbekli Tepe",
@@ -656,6 +648,17 @@
       "format": "classic",
       "question": "Which mythical water creature from your region frightened you the most?",
       "category": "oncelikli"
+    },
+    {
+      "id": "1SlfV7qGz4s",
+      "topic": "Tea leaf paradox",
+      "article": "Tea leaf paradox",
+      "url": "https://en.wikipedia.org/wiki/Tea_leaf_paradox",
+      "publish_at": "2026-12-15T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What everyday kitchen mystery would you want physics to explain next?",
+      "category": "physics in daily life"
     }
   ],
   "oncelikli": [],
