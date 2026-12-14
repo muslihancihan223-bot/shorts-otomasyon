@@ -14,9 +14,12 @@
   "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
   "my-town-home-family-playhouse",
   "sprunki-world-online-rp--play-with-friends",
-  "hedgies"
+  "hedgies",
+  "rivals-fps-online-shooter"
  ],
- "skipped": [],
+ "skipped": [
+  "numicolor"
+ ],
  "uploads": [
   {
    "id": "0cezQGkyIfU",
@@ -127,7 +130,8 @@
    "slug": "sprunki-world-online-rp--play-with-friends",
    "title": "Sprunki World Online RP - Play with Friends!",
    "link": "https://hemen-oyna.com/en/game/sprunki-world-online-rp--play-with-friends/?src=yt-games",
-   "publish_at": "2026-12-13T18:00:00Z"
+   "publish_at": "2026-12-13T18:00:00Z",
+   "commented": true
   },
   {
    "id": "8llECnayAfo",
@@ -135,6 +139,13 @@
    "title": "Hedgies: Farming and Building Game",
    "link": "https://hemen-oyna.com/en/game/hedgies/?src=yt-games",
    "publish_at": "2026-12-14T18:00:00Z"
+  },
+  {
+   "id": "tqHxBZUVL0g",
+   "slug": "rivals-fps-online-shooter",
+   "title": "RIVALS FPS: Online Shooter",
+   "link": "https://hemen-oyna.com/en/game/rivals-fps-online-shooter/?src=yt-games",
+   "publish_at": "2026-12-15T18:00:00Z"
   }
  ]
 }
