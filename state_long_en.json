@@ -5,7 +5,8 @@
     "Adipocere",
     "Baghdad Battery",
     "Chand Baori",
-    "Surtsey"
+    "Surtsey",
+    "Buffon's needle problem"
   ],
   "uploads": [
     {
@@ -49,6 +50,13 @@
       "article": "Surtsey",
       "title": "The Quiet Birth of Surtsey from the Ocean Depths | Calm History for Sleep",
       "publish_at": "2026-12-14T01:00:00Z"
+    },
+    {
+      "id": "ckpoQKUn0PU",
+      "week": "2026-W51",
+      "article": "Buffon's needle problem",
+      "title": "The Needle on the Floor: A History of Buffon's Riddle | Calm History for Sleep",
+      "publish_at": "2026-12-21T01:00:00Z"
     }
   ],
   "retired": [
