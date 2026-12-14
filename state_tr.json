@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Crius",
     "Battle of Thermopylae",
     "Leonidas I",
     "Titanomachy",
@@ -60,9 +59,10 @@
     "Apkallu",
     "Kelpie",
     "Typhon",
-    "Enkidu"
+    "Enkidu",
+    "Sleipnir"
   ],
-  "last_publish_at": "2026-12-14T17:00:00Z",
+  "last_publish_at": "2026-12-15T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -428,6 +428,17 @@
       "format": "classic",
       "question": "Sizce vahşi doğada büyüyen Enkidu mu daha güçlüydü, yoksa şehirli kral Gılgamış mı?",
       "category": "Mesopotamian mythology and epics"
+    },
+    {
+      "id": "E7D6cNMxPdE",
+      "topic": "Sleipnir",
+      "article": "Sleipnir",
+      "url": "https://en.wikipedia.org/wiki/Sleipnir",
+      "publish_at": "2026-12-15T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce mitolojilerdeki en sıra dışı binek hayvanı hangisi?",
+      "category": "mythical creatures around the world"
     }
   ],
   "fliki_usage": {
