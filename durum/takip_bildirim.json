@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T06:25:00Z",
+ "guncelleme": "2026-12-15T18:50:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -35,6 +35,12 @@
    "durum": "cozuldu: 09:12Z en isi Gemini 503 yuzunden kirmizi; 18:18Z elle tetiklemeyle telafi edildi (en yuklendi)",
    "telafi": "https://youtube.com/shorts/9UXfdr2jq7w",
    "not": "ayni kosuda tr 60.6 sn sure asimi (kuyruk dolu, yayin kacmadi); kontrol gevsetilmedi. Cihan'a mesaj atilmadi (kural: sessiz cozum bildirimi icin tek mesaj gerekir; bu rutin kucuk olay)."
+  },
+  {
+   "anahtar": "tr-daily-gemini503-2026-12-15",
+   "tarih": "2026-12-15",
+   "durum": "cozuldu: 15:23Z tr isi Gemini 503/429 kesintisi yuzunden kirmizi; elle tetiklemeyle telafi edildi (49613151271, yesil)",
+   "telafi": "https://youtube.com/shorts/yIkizWe_ZeI"
   }
  ],
  "gunluk_kontrol": {
@@ -154,7 +160,8 @@
   },
   "2026-12-15": {
    "not_0917": "09:17 TR kontrolu: 19:02Z daily.yml yesil (en gSG7JXkEim8 yayin 15T18:00Z, tr T3RsDDJpkfc yayin 16T17:00Z yuklendi). Kirmizi is yok. W51 uzun iki kanal kayitli (tr 19T18:00Z, en 21T01:00Z). Kuyruk: en 15T18:00Z, tr 16T17:00Z'ye kadar dolu.",
-   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok",
+   "not_2117": "21:17 TR kontrolu: 15:23Z daily.yml en yesil (M4zzH1dROxE, yayin 16T01:00Z), tr kirmizi (Gemini kesintisi); kanal=tr elle tetiklendi (49613151271, yesil): yIkizWe_ZeI yuklendi (yayin 2026-12-17T17:00:00Z). Yayin kacmadi. Fliki yalniz bilinen 403 plan hatasi. W51 uzun iki kanal kayitli."
   }
  },
  "bekleyen_fliki": {}
