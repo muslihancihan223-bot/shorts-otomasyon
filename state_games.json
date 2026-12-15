@@ -15,7 +15,8 @@
   "my-town-home-family-playhouse",
   "sprunki-world-online-rp--play-with-friends",
   "hedgies",
-  "rivals-fps-online-shooter"
+  "rivals-fps-online-shooter",
+  "aod--art-of-defense"
  ],
  "skipped": [
   "numicolor"
@@ -138,7 +139,8 @@
    "slug": "hedgies",
    "title": "Hedgies: Farming and Building Game",
    "link": "https://hemen-oyna.com/en/game/hedgies/?src=yt-games",
-   "publish_at": "2026-12-14T18:00:00Z"
+   "publish_at": "2026-12-14T18:00:00Z",
+   "commented": true
   },
   {
    "id": "tqHxBZUVL0g",
@@ -146,6 +148,13 @@
    "title": "RIVALS FPS: Online Shooter",
    "link": "https://hemen-oyna.com/en/game/rivals-fps-online-shooter/?src=yt-games",
    "publish_at": "2026-12-15T18:00:00Z"
+  },
+  {
+   "id": "xW6jXw4Gxrk",
+   "slug": "aod--art-of-defense",
+   "title": "AOD - Art Of Defense: Tower Defense Strategy",
+   "link": "https://hemen-oyna.com/en/game/aod--art-of-defense/?src=yt-games",
+   "publish_at": "2026-12-16T18:00:00Z"
   }
  ]
 }
