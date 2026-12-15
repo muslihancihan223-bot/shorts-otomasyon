@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Leonidas I",
     "Titanomachy",
     "Trojan War",
     "Battle of Marathon",
@@ -60,9 +59,10 @@
     "Typhon",
     "Enkidu",
     "Sleipnir",
-    "Jörmungandr"
+    "Jörmungandr",
+    "Democritus"
   ],
-  "last_publish_at": "2026-12-16T17:00:00Z",
+  "last_publish_at": "2026-12-17T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -450,6 +450,17 @@
       "format": "classic",
       "question": "Sizce Odin bu yılanı denize atmak yerine başka bir yere sürseydi kaderi değişir miydi?",
       "category": "mythical creatures around the world"
+    },
+    {
+      "id": "yIkizWe_ZeI",
+      "topic": "Democritus",
+      "article": "Democritus",
+      "url": "https://en.wikipedia.org/wiki/Democritus",
+      "publish_at": "2026-12-17T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce hayatın zorlukları karşısında sürekli neşeli kalmak gerçekten mümkün mü",
+      "category": "famous ancient philosophers and their surprising lives"
     }
   ],
   "fliki_usage": {
