@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T18:25:00Z",
+ "guncelleme": "2026-12-15T06:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -150,6 +150,10 @@
    "not_0917": "09:17 TR kontrolu: 00:50Z daily.yml yesil (tr E7D6cNMxPdE yayin 15T17:00Z, en A-7n9H2dqwA 14T18:00Z), 13:51Z long.yml yesil (W50/W51 kayitli). en 15T01:00Z bos oldugu icin 06:18Z elle tetiklendi (49225944053, yesil): en 1SlfV7qGz4s yuklendi. Fliki 403 bilinen. Kirmizi is yok, mesaj atilmadi.",
    "not_2117": "21:17 TR kontrolu: 06:18Z daily.yml (en 1SlfV7qGz4s) ve 08:16Z long.yml yesil (en W51 ckpoQKUn0PU, yayin 21T01:00Z); tr W51 kayitli. Kuyruk dolu: siradaki bos slot en 15T18:00Z, tr 16T17:00Z; bekleyen siparis yok. Kirmizi is yok, mesaj atilmadi.",
    "actions_butce": "faturalama sayfasi okunamadi (Chrome yok, API kapali); Aralik 1-14: 98 kosu ~1080 dk duvar suresi, tahmini ay sonu ~2400 dk, sinira yakin degil",
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
+  },
+  "2026-12-15": {
+   "not_0917": "09:17 TR kontrolu: 19:02Z daily.yml yesil (en gSG7JXkEim8 yayin 15T18:00Z, tr T3RsDDJpkfc yayin 16T17:00Z yuklendi). Kirmizi is yok. W51 uzun iki kanal kayitli (tr 19T18:00Z, en 21T01:00Z). Kuyruk: en 15T18:00Z, tr 16T17:00Z'ye kadar dolu.",
    "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
   }
  },
