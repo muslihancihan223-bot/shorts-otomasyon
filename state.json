@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Roman concrete",
     "Damascus steel",
     "Baghdad Battery",
     "Anubis",
@@ -60,18 +59,11 @@
     "Volcanic lightning",
     "Kelpie",
     "Tea leaf paradox",
-    "Waitomo Glowworm Caves"
+    "Waitomo Glowworm Caves",
+    "Situs inversus"
   ],
-  "last_publish_at": "2026-12-15T18:00:00Z",
+  "last_publish_at": "2026-12-16T01:00:00Z",
   "uploads": [
-    {
-      "id": "M9nWlEDP61w",
-      "topic": "Roman concrete",
-      "article": "Roman concrete",
-      "url": "https://en.wikipedia.org/wiki/Roman_concrete",
-      "publish_at": "2026-11-16T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "KklTDFhxrxQ",
       "topic": "Damascus steel",
@@ -662,6 +654,17 @@
       "format": "classic",
       "question": "What is the most surreal underground place you have ever visited in person?",
       "category": "world geography"
+    },
+    {
+      "id": "M4zzH1dROxE",
+      "topic": "Situs inversus",
+      "article": "Situs inversus",
+      "url": "https://en.wikipedia.org/wiki/Situs_inversus",
+      "publish_at": "2026-12-16T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "If your internal organs were completely reversed, how long do you think it would take you to find out?",
+      "category": "the human body"
     }
   ],
   "oncelikli": [],
