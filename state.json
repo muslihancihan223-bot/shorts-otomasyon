@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Anubis",
     "Diogenes",
     "Oumuamua",
     "Brine pool",
@@ -60,18 +59,11 @@
     "Waitomo Glowworm Caves",
     "Situs inversus",
     "Yawn",
-    "Lotus Temple"
+    "Lotus Temple",
+    "Cave of the Crystals"
   ],
-  "last_publish_at": "2026-12-17T01:00:00Z",
+  "last_publish_at": "2026-12-17T18:00:00Z",
   "uploads": [
-    {
-      "id": "y4sWl_eNf8I",
-      "topic": "Anubis",
-      "article": "Anubis",
-      "url": "https://en.wikipedia.org/wiki/Anubis",
-      "publish_at": "2026-11-17T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "YaFQ45ObiSQ",
       "topic": "Diogenes",
@@ -671,6 +663,17 @@
       "format": "classic",
       "question": "Which famous building does this architectural marvel remind you of the most",
       "category": "architecture wonders"
+    },
+    {
+      "id": "G5O-2--A-pw",
+      "topic": "Cave of the Crystals",
+      "article": "Cave of the Crystals",
+      "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+      "publish_at": "2026-12-17T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "How would you feel standing beneath crystalline beams weighing twelve tonnes?",
+      "category": "explorers and discoveries"
     }
   ],
   "oncelikli": [],
