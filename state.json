@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Baghdad Battery",
     "Anubis",
     "Diogenes",
     "Oumuamua",
@@ -60,18 +59,11 @@
     "Tea leaf paradox",
     "Waitomo Glowworm Caves",
     "Situs inversus",
-    "Yawn"
+    "Yawn",
+    "Lotus Temple"
   ],
-  "last_publish_at": "2026-12-16T18:00:00Z",
+  "last_publish_at": "2026-12-17T01:00:00Z",
   "uploads": [
-    {
-      "id": "OvTCDGolN_c",
-      "topic": "Baghdad Battery",
-      "article": "Baghdad Battery",
-      "url": "https://en.wikipedia.org/wiki/Baghdad_Battery",
-      "publish_at": "2026-11-17T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "y4sWl_eNf8I",
       "topic": "Anubis",
@@ -668,6 +660,17 @@
       "format": "classic",
       "question": "Why do you think seeing someone else do this action instantly makes you do it too",
       "category": "the human body"
+    },
+    {
+      "id": "2gN1uOfkbAU",
+      "topic": "Lotus Temple",
+      "article": "Lotus Temple",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Temple",
+      "publish_at": "2026-12-17T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Which famous building does this architectural marvel remind you of the most",
+      "category": "architecture wonders"
     }
   ],
   "oncelikli": [],
