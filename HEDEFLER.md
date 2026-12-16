@@ -2,6 +2,12 @@
 
 Kısıt: 0 TL bütçe — ücretsiz Gemini, ücretsiz GitHub Actions, Pexels. Haftalık analiz bu dosyayı okur ve "İlerleme" bölümüne bir satır ekler.
 
+## Cihan'ın kararı (17 Aralık 2026) — aşağıdaki eski hedeflerin önüne geçer
+- **Haftalık uzun videolar iptal (iki kanal).** Telafi etme, yeniden başlatma, uzun video eksik diye uyarma.
+- **Odd Origins günde 1 Short** (NY 20:00 / TR 04:00). Haftalık hedef 14 değil 7; 13:00 NY yayını artık yok.
+- Türkçe kanal değişmedi: günde 1 Short (TR 20:00).
+- Neden: GitHub Actions ücretsiz 2.000 dakikayı aşmamak.
+
 ## Başlangıç
 | Kanal | Abone | Toplam izlenme | Video |
 |---|---|---|---|

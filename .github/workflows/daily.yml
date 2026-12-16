@@ -2,7 +2,7 @@ name: Günlük Şort Üret ve Yükle
 
 on:
   schedule:
-    # en (Odd Origins): 13:00 ve 20:00 New York saatinde yayin; tr (Cihan Muslihan): 20:00 Istanbul.
+    # en (Odd Origins): 20:00 New York saatinde yayin; tr (Cihan Muslihan): 20:00 Istanbul.
     # 3 saatte bir calisir; kuyruk doluysa hemen cikar. Boylece GitHub'in
     # geciktirdigi/atladigi calismalar yayin saatlerini bos birakmaz.
     - cron: "17 */3 * * *"

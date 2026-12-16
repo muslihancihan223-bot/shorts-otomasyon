@@ -1,10 +1,8 @@
 name: Haftalik Uzun Video (uyku formati)
 
 on:
-  schedule:
-    # tr: Cumartesi 21:00 Istanbul, en: Pazar 20:00 New York (make_long.py). GitHub cron gecikebildigi
-    # icin Persembe-Pazar 6 saatte bir denenir; o haftanin videosu yuklendiyse hemen cikar.
-    - cron: "41 */6 * * 4,5,6,0"
+  # 17 Aralik 2026: Cihan haftalik uzun videolari iptal etti (GitHub dakikasi). Zamanlama kaldirildi;
+  # Cihan yeniden istemedikce eklenmez ve calistirilmaz.
   workflow_dispatch:
     inputs:
       kanal:

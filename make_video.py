@@ -84,7 +84,7 @@ CHANNELS = {
                   "bgMusicVolume": 15, "generateSfx": True, "addPauses": True,
                   "monthly_cap": 62,
                   "words": "80 to 110", "scenes": "9 to 12"},   # 115 kelimede Fliki 59-64 sn verebiliyordu
-        "state": "state.json", "tz": "America/New_York", "hours": (13, 20),
+        "state": "state.json", "tz": "America/New_York", "hours": (20,),   # 17 Aralik 2026, Cihan: gunde 2 -> 1 (GitHub dakikasi); NY 20:00 medyan 142, 13:00 medyan 39 izl.
         "blocked": ["dead", "death", "dies", "died", "killed", "kill", "murder", "war"] + _MODERN_SENSITIVE,
         "styles": _STYLES_COMMON,
         "categories": [
@@ -1115,7 +1115,7 @@ def render(video, mp3, ass, out_mp4, dur):
 # GitHub cron'u saatlerce gecikebildigi icin yayin saatini YouTube belirler.
 # Saatler ABD Dogu saatine gore; yaz/kis saati gecisi otomatik izlenir.
 PUBLISH_TZ = ZoneInfo(CFG["tz"])
-PUBLISH_HOURS = CFG["hours"]        # en: NY 13:00/20:00 (kis TR 21:00/04:00), tr: Istanbul 20:00
+PUBLISH_HOURS = CFG["hours"]        # en: NY 20:00 (kis TR 04:00), tr: Istanbul 20:00
 MIN_LEAD = timedelta(minutes=20)    # YouTube'un videoyu islemesi icin pay
 # Kuyruk: siradaki bos yayin saati bundan daha uzaktaysa bu calisma video uretmez.
 # Workflow 3 saatte bir calisir. ~2 gunluk tampon: yapay zeka servisleri (Gemini kota/503)
