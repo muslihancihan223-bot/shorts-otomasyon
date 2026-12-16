@@ -280,10 +280,33 @@ def _gemini_parts(prompt):
             parts.append({"text": c.get("text", "")})
     return parts
 
+# Butun Gemini modelleri ayni anda 503 verirse (15 Aralik'ta tr videosu bu yuzden uretilemedi)
+# vazgecmeden once beklenip liste bastan denenir. Beklemeler calisma basina bir kez kullanilir.
+GEMINI_OUTAGE_WAITS = [120, 240]
+
+def _is_outage(e):
+    return (isinstance(e, urllib.error.HTTPError) and e.code >= 500) or _is_timeout(e)
+
 def ask_gemini(prompt, max_tokens=8192):
+    while True:
+        try:
+            return _ask_gemini_once(prompt, max_tokens)
+        except RuntimeError as e:
+            # yalnizca senaryo gibi metin istekleri: gorsel denetimi bu bekleme hakkini tuketmesin
+            if not (isinstance(prompt, str) and GEMINI_OUTAGE_WAITS and _is_outage(e.__cause__)):
+                raise
+            wait = GEMINI_OUTAGE_WAITS[0]
+            if RUN_BUDGET > 0 and time.time() - RUN_START + wait > RUN_BUDGET:
+                raise
+            GEMINI_OUTAGE_WAITS.pop(0)
+            print("[gemini] butun modeller yogun, %d sn sonra bastan denenecek" % wait)
+            time.sleep(wait)
+
+def _ask_gemini_once(prompt, max_tokens):
     key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key:
         raise RuntimeError("GEMINI_API_KEY yok")
+    last_err = None
     for model in GEMINI_MODELS:
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
                + model + ":generateContent?key=" + key)
@@ -301,9 +324,10 @@ def ask_gemini(prompt, max_tokens=8192):
             text = _with_retry("gemini " + model, call, quick429=(model != GEMINI_MODELS[-1]))
             print("[ai] model calisti:", model)
             return text
-        except Exception:
+        except Exception as e:
+            last_err = e
             continue
-    raise RuntimeError("Gemini modelleri yanit vermedi")
+    raise RuntimeError("Gemini modelleri yanit vermedi") from last_err
 
 GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 GROQ_OFF = False
