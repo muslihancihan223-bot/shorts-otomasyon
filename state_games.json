@@ -16,7 +16,8 @@
   "sprunki-world-online-rp--play-with-friends",
   "hedgies",
   "rivals-fps-online-shooter",
-  "aod--art-of-defense"
+  "aod--art-of-defense",
+  "soccer-random"
  ],
  "skipped": [
   "numicolor"
@@ -147,7 +148,8 @@
    "slug": "rivals-fps-online-shooter",
    "title": "RIVALS FPS: Online Shooter",
    "link": "https://hemen-oyna.com/en/game/rivals-fps-online-shooter/?src=yt-games",
-   "publish_at": "2026-12-15T18:00:00Z"
+   "publish_at": "2026-12-15T18:00:00Z",
+   "commented": true
   },
   {
    "id": "xW6jXw4Gxrk",
@@ -155,6 +157,13 @@
    "title": "AOD - Art Of Defense: Tower Defense Strategy",
    "link": "https://hemen-oyna.com/en/game/aod--art-of-defense/?src=yt-games",
    "publish_at": "2026-12-16T18:00:00Z"
+  },
+  {
+   "id": "TSdTDAmR2xk",
+   "slug": "soccer-random",
+   "title": "Soccer Random: Physics-Based Sports Game",
+   "link": "https://hemen-oyna.com/en/game/soccer-random/?src=yt-games",
+   "publish_at": "2026-12-17T18:00:00Z"
   }
  ]
 }
