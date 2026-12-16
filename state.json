@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Diogenes",
     "Oumuamua",
     "Brine pool",
     "Theremin",
@@ -60,18 +59,11 @@
     "Situs inversus",
     "Yawn",
     "Lotus Temple",
-    "Cave of the Crystals"
+    "Cave of the Crystals",
+    "Magdeburg hemispheres"
   ],
-  "last_publish_at": "2026-12-17T18:00:00Z",
+  "last_publish_at": "2026-12-18T01:00:00Z",
   "uploads": [
-    {
-      "id": "YaFQ45ObiSQ",
-      "topic": "Diogenes",
-      "article": "Diogenes",
-      "url": "https://en.wikipedia.org/wiki/Diogenes",
-      "publish_at": "2026-11-18T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "CU7XDz_NkY8",
       "topic": "Oumuamua",
@@ -674,6 +666,17 @@
       "format": "classic",
       "question": "How would you feel standing beneath crystalline beams weighing twelve tonnes?",
       "category": "explorers and discoveries"
+    },
+    {
+      "id": "qbbGKfVu6U4",
+      "topic": "Magdeburg hemispheres",
+      "article": "Magdeburg hemispheres",
+      "url": "https://en.wikipedia.org/wiki/Magdeburg_hemispheres",
+      "publish_at": "2026-12-18T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Why do you think early onlookers struggled to believe empty air held so much force?",
+      "category": "unbelievable but true facts"
     }
   ],
   "oncelikli": [],
