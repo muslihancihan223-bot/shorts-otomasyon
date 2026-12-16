@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Damascus steel",
     "Baghdad Battery",
     "Anubis",
     "Diogenes",
@@ -60,18 +59,11 @@
     "Kelpie",
     "Tea leaf paradox",
     "Waitomo Glowworm Caves",
-    "Situs inversus"
+    "Situs inversus",
+    "Yawn"
   ],
-  "last_publish_at": "2026-12-16T01:00:00Z",
+  "last_publish_at": "2026-12-16T18:00:00Z",
   "uploads": [
-    {
-      "id": "KklTDFhxrxQ",
-      "topic": "Damascus steel",
-      "article": "Damascus steel",
-      "url": "https://en.wikipedia.org/wiki/Damascus_steel",
-      "publish_at": "2026-11-16T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "OvTCDGolN_c",
       "topic": "Baghdad Battery",
@@ -664,6 +656,17 @@
       "engine": "ucretsiz",
       "format": "classic",
       "question": "If your internal organs were completely reversed, how long do you think it would take you to find out?",
+      "category": "the human body"
+    },
+    {
+      "id": "Jy1Ah7uRkwo",
+      "topic": "Yawn",
+      "article": "Yawn",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "publish_at": "2026-12-16T18:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Why do you think seeing someone else do this action instantly makes you do it too",
       "category": "the human body"
     }
   ],
