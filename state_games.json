@@ -17,10 +17,12 @@
   "hedgies",
   "rivals-fps-online-shooter",
   "aod--art-of-defense",
-  "soccer-random"
+  "soccer-random",
+  "nuts-puzzle-sort-by-color"
  ],
  "skipped": [
-  "numicolor"
+  "numicolor",
+  "age-of-heroes"
  ],
  "uploads": [
   {
@@ -156,7 +158,8 @@
    "slug": "aod--art-of-defense",
    "title": "AOD - Art Of Defense: Tower Defense Strategy",
    "link": "https://hemen-oyna.com/en/game/aod--art-of-defense/?src=yt-games",
-   "publish_at": "2026-12-16T18:00:00Z"
+   "publish_at": "2026-12-16T18:00:00Z",
+   "commented": true
   },
   {
    "id": "TSdTDAmR2xk",
@@ -164,6 +167,13 @@
    "title": "Soccer Random: Physics-Based Sports Game",
    "link": "https://hemen-oyna.com/en/game/soccer-random/?src=yt-games",
    "publish_at": "2026-12-17T18:00:00Z"
+  },
+  {
+   "id": "4sW1QUov8ys",
+   "slug": "nuts-puzzle-sort-by-color",
+   "title": "Nuts Puzzle: Sort By Color",
+   "link": "https://hemen-oyna.com/en/game/nuts-puzzle-sort-by-color/?src=yt-games",
+   "publish_at": "2026-12-18T18:00:00Z"
   }
  ]
 }
