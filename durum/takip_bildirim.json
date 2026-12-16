@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T06:45:00Z",
+ "guncelleme": "2026-12-16T18:20:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -173,7 +173,8 @@
    "not_2117": "21:17 TR kontrolu: 15:23Z daily.yml en yesil (M4zzH1dROxE, yayin 16T01:00Z), tr kirmizi (Gemini kesintisi); kanal=tr elle tetiklendi (49613151271, yesil): yIkizWe_ZeI yuklendi (yayin 2026-12-17T17:00:00Z). Yayin kacmadi. Fliki yalniz bilinen 403 plan hatasi. W51 uzun iki kanal kayitli."
   },
   "2026-12-16": {
-   "not_0917": "09:17 TR kontrolu: 18:18Z'den sonra zamanlayici daily.yml baslatmadi, en 16T18:00Z bostu. Elle is 49733602798 sure hatasiyla kirmizi; 81bea4e sonrasi en Jy1Ah7uRkwo (16T18:00Z) ve 2gN1uOfkbAU (17T01:00Z) yuklendi. tr 17T17:00Z'ye kadar dolu. W51 uzun iki kanal kayitli. fix/ses-suresi dali silinemedi (git push --delete 403)."
+   "not_0917": "09:17 TR kontrolu: 18:18Z'den sonra zamanlayici daily.yml baslatmadi, en 16T18:00Z bostu. Elle is 49733602798 sure hatasiyla kirmizi; 81bea4e sonrasi en Jy1Ah7uRkwo (16T18:00Z) ve 2gN1uOfkbAU (17T01:00Z) yuklendi. tr 17T17:00Z'ye kadar dolu. W51 uzun iki kanal kayitli. fix/ses-suresi dali silinemedi (git push --delete 403).",
+   "not_2117": "21:17 TR kontrolu: kirmizi yeni is yok; 08:29Z daily.yml yesil (en G5O-2--A-pw, yayin 17T18:00Z). Kuyruk: en 17T18:00Z, tr 17T17:00Z'ye kadar dolu; bekleyen siparis yok. W51 uzun iki kanal kayitli. Fliki yalniz bilinen 403 plan hatasi, kredi/kota hatasi yok. Mesaj atilmadi."
   }
  },
  "bekleyen_fliki": {}
