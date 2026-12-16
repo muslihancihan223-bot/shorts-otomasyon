@@ -1197,6 +1197,18 @@ def build_free(scenes, mp4):
     mp3 = os.path.join(WORK, "voice.mp3")
     ass = os.path.join(WORK, "subs.ass")
     words, durations, dur = tts_scenes(scenes, VOICE, mp3)
+    if MAX_SECONDS < dur <= MAX_SECONDS * FLIKI_MAX_SPEEDUP:
+        # Sinirdan en fazla %10 uzun ses: ayni metni biraz daha hizli bir kez yeniden seslendir.
+        # Altyazi zamanlari da yeni sesten gelir; sure siniri asagida yine denetlenir.
+        global VOICE_RATE
+        base = int(VOICE_RATE.rstrip("%"))
+        fast = math.ceil(((100 + base) * dur / (MAX_SECONDS - 1.0)) - 100)
+        print("[main] ses %.1f sn, hiz %s -> %+d%% ile yeniden seslendiriliyor" % (dur, VOICE_RATE, fast))
+        old, VOICE_RATE = VOICE_RATE, "%+d%%" % fast
+        try:
+            words, durations, dur = tts_scenes(scenes, VOICE, mp3)
+        finally:
+            VOICE_RATE = old
     print("[main] ses: %s, %.1f sn, %d sahne" % (VOICE, dur, len(scenes)))
     print("[main] stil:", ILLUSTRATION_STYLE[:40])
     if not MIN_SECONDS <= dur <= MAX_SECONDS:
