@@ -175,6 +175,9 @@
   "2026-12-16": {
    "not_0917": "09:17 TR kontrolu: 18:18Z'den sonra zamanlayici daily.yml baslatmadi, en 16T18:00Z bostu. Elle is 49733602798 sure hatasiyla kirmizi; 81bea4e sonrasi en Jy1Ah7uRkwo (16T18:00Z) ve 2gN1uOfkbAU (17T01:00Z) yuklendi. tr 17T17:00Z'ye kadar dolu. W51 uzun iki kanal kayitli. fix/ses-suresi dali silinemedi (git push --delete 403).",
    "not_2117": "21:17 TR kontrolu: kirmizi yeni is yok; 08:29Z daily.yml yesil (en G5O-2--A-pw, yayin 17T18:00Z). Kuyruk: en 17T18:00Z, tr 17T17:00Z'ye kadar dolu; bekleyen siparis yok. W51 uzun iki kanal kayitli. Fliki yalniz bilinen 403 plan hatasi, kredi/kota hatasi yok. Mesaj atilmadi."
+  },
+  "2026-12-17": {
+   "not_0917": "09:17 TR kontrolu: kirmizi is yok. 19:25Z is: en qbbGKfVu6U4, tr EuQ60bGbmtA; 01:46Z is: en yMmd-NxG3fc. Kuyruk: en 19T01:00Z, tr 18T17:00Z ye kadar dolu; bekleyen siparis yok. Uzun video iptal. Fliki yalniz bilinen 403 plan hatasi. Mesaj atilmadi."
   }
  },
  "bekleyen_fliki": {}
