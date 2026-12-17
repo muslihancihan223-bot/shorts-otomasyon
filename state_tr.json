@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Trojan War",
     "Battle of Marathon",
     "Caligula",
     "Augustus",
@@ -60,9 +59,10 @@
     "Sleipnir",
     "Jörmungandr",
     "Democritus",
-    "Opening of the mouth ceremony"
+    "Opening of the mouth ceremony",
+    "Bocca della Verità"
   ],
-  "last_publish_at": "2026-12-18T17:00:00Z",
+  "last_publish_at": "2026-12-19T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -472,6 +472,17 @@
       "format": "classic",
       "question": "Sizce antik Mısırlıların ölümü bir doğum olarak görmesi nasıl bir inancı gösteriyor?",
       "category": "Egyptian mythology"
+    },
+    {
+      "id": "a5IwAqDmMYA",
+      "topic": "Bocca della Verità",
+      "article": "Bocca della Verità",
+      "url": "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0",
+      "publish_at": "2026-12-19T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce bu antik taş maske yağmur kapağı mıydı, yoksa kurban sunaklarının bir parçası mı?",
+      "category": "Roman history curiosities"
     }
   ],
   "fliki_usage": {
