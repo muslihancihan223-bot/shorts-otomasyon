@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Oumuamua",
     "Brine pool",
     "Theremin",
     "HD 189733 b",
@@ -60,18 +59,11 @@
     "Yawn",
     "Lotus Temple",
     "Cave of the Crystals",
-    "Magdeburg hemispheres"
+    "Magdeburg hemispheres",
+    "Milky seas effect"
   ],
-  "last_publish_at": "2026-12-18T01:00:00Z",
+  "last_publish_at": "2026-12-19T01:00:00Z",
   "uploads": [
-    {
-      "id": "CU7XDz_NkY8",
-      "topic": "Oumuamua",
-      "article": "1I/ʻOumuamua",
-      "url": "https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua",
-      "publish_at": "2026-11-18T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "DhNvXSwGwfA",
       "topic": "Brine pool",
@@ -677,6 +669,17 @@
       "format": "classic",
       "question": "Why do you think early onlookers struggled to believe empty air held so much force?",
       "category": "unbelievable but true facts"
+    },
+    {
+      "id": "yMmd-NxG3fc",
+      "topic": "Milky seas effect",
+      "article": "Milky seas effect",
+      "url": "https://en.wikipedia.org/wiki/Milky_seas_effect",
+      "publish_at": "2026-12-19T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What would you think if you sailed into a glowing blue ocean at night?",
+      "category": "oceans and earth science"
     }
   ],
   "oncelikli": [],
