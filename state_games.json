@@ -19,7 +19,8 @@
   "aod--art-of-defense",
   "soccer-random",
   "nuts-puzzle-sort-by-color",
-  "find-match-3d"
+  "find-match-3d",
+  "build-your-zombie-horde"
  ],
  "skipped": [
   "numicolor",
@@ -175,7 +176,8 @@
    "slug": "nuts-puzzle-sort-by-color",
    "title": "Nuts Puzzle: Sort By Color",
    "link": "https://hemen-oyna.com/en/game/nuts-puzzle-sort-by-color/?src=yt-games",
-   "publish_at": "2026-12-18T18:00:00Z"
+   "publish_at": "2026-12-18T18:00:00Z",
+   "commented": true
   },
   {
    "id": "GcdfEdP0o5Q",
@@ -183,6 +185,13 @@
    "title": "Find Match 3D: Matching Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/find-match-3d/?src=yt-games",
    "publish_at": "2026-12-19T18:00:00Z"
+  },
+  {
+   "id": "OT2OZ9S5qUE",
+   "slug": "build-your-zombie-horde",
+   "title": "Build Your Zombie Horde: Strategy Autobattler",
+   "link": "https://hemen-oyna.com/en/game/build-your-zombie-horde/?src=yt-games",
+   "publish_at": "2026-12-20T18:00:00Z"
   }
  ]
 }
