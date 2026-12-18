@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Battle of Marathon",
     "Caligula",
     "Augustus",
     "Book of Dede Korkut",
@@ -60,9 +59,10 @@
     "Jörmungandr",
     "Democritus",
     "Opening of the mouth ceremony",
-    "Bocca della Verità"
+    "Bocca della Verità",
+    "Cleanthes"
   ],
-  "last_publish_at": "2026-12-19T17:00:00Z",
+  "last_publish_at": "2026-12-20T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -483,6 +483,17 @@
       "format": "classic",
       "question": "Sizce bu antik taş maske yağmur kapağı mıydı, yoksa kurban sunaklarının bir parçası mı?",
       "category": "Roman history curiosities"
+    },
+    {
+      "id": "OilGPO7Q2XE",
+      "topic": "Cleanthes",
+      "article": "Cleanthes",
+      "url": "https://en.wikipedia.org/wiki/Cleanthes",
+      "publish_at": "2026-12-20T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Bir boksörün felsefe okulunun başına geçmesi hakkında ne düşünüyorsunuz?",
+      "category": "famous ancient philosophers and their surprising lives"
     }
   ],
   "fliki_usage": {
