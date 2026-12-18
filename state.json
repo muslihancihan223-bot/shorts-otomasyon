@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Brine pool",
     "Theremin",
     "HD 189733 b",
     "Talking drum",
@@ -60,18 +59,11 @@
     "Lotus Temple",
     "Cave of the Crystals",
     "Magdeburg hemispheres",
-    "Milky seas effect"
+    "Milky seas effect",
+    "Acoustic mirror"
   ],
-  "last_publish_at": "2026-12-19T01:00:00Z",
+  "last_publish_at": "2026-12-20T01:00:00Z",
   "uploads": [
-    {
-      "id": "DhNvXSwGwfA",
-      "topic": "Brine pool",
-      "article": "Brine pool",
-      "url": "https://en.wikipedia.org/wiki/Brine_pool",
-      "publish_at": "2026-11-19T01:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "BuHMkNRl8P8",
       "topic": "Theremin",
@@ -680,6 +672,17 @@
       "format": "classic",
       "question": "What would you think if you sailed into a glowing blue ocean at night?",
       "category": "oceans and earth science"
+    },
+    {
+      "id": "zBb50Dd-w7w",
+      "topic": "Acoustic mirror",
+      "article": "Acoustic mirror",
+      "url": "https://en.wikipedia.org/wiki/Acoustic_mirror",
+      "publish_at": "2026-12-20T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Would you have trusted giant concrete ears to warn you of an attack?",
+      "category": "world history curiosities"
     }
   ],
   "oncelikli": [],
