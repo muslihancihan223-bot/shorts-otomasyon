@@ -20,7 +20,8 @@
   "soccer-random",
   "nuts-puzzle-sort-by-color",
   "find-match-3d",
-  "build-your-zombie-horde"
+  "build-your-zombie-horde",
+  "scary-rooms-idle-horror"
  ],
  "skipped": [
   "numicolor",
@@ -184,7 +185,8 @@
    "slug": "find-match-3d",
    "title": "Find Match 3D: Matching Puzzle Game",
    "link": "https://hemen-oyna.com/en/game/find-match-3d/?src=yt-games",
-   "publish_at": "2026-12-19T18:00:00Z"
+   "publish_at": "2026-12-19T18:00:00Z",
+   "commented": true
   },
   {
    "id": "OT2OZ9S5qUE",
@@ -192,6 +194,13 @@
    "title": "Build Your Zombie Horde: Strategy Autobattler",
    "link": "https://hemen-oyna.com/en/game/build-your-zombie-horde/?src=yt-games",
    "publish_at": "2026-12-20T18:00:00Z"
+  },
+  {
+   "id": "DXCsk_MVFFw",
+   "slug": "scary-rooms-idle-horror",
+   "title": "Scary Rooms: Idle Horror",
+   "link": "https://hemen-oyna.com/en/game/scary-rooms-idle-horror/?src=yt-games",
+   "publish_at": "2026-12-21T18:00:00Z"
   }
  ]
 }
