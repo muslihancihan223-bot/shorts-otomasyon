@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Theremin",
     "HD 189733 b",
     "Talking drum",
     "Sailing stones",
@@ -60,18 +59,11 @@
     "Cave of the Crystals",
     "Magdeburg hemispheres",
     "Milky seas effect",
-    "Acoustic mirror"
+    "Acoustic mirror",
+    "Kawah Ijen"
   ],
-  "last_publish_at": "2026-12-20T01:00:00Z",
+  "last_publish_at": "2026-12-21T01:00:00Z",
   "uploads": [
-    {
-      "id": "BuHMkNRl8P8",
-      "topic": "Theremin",
-      "article": "Theremin",
-      "url": "https://en.wikipedia.org/wiki/Theremin",
-      "publish_at": "2026-11-19T18:00:00Z",
-      "engine": "fliki"
-    },
     {
       "id": "1JW8h4ekod4",
       "topic": "HD 189733 b",
@@ -683,6 +675,17 @@
       "format": "classic",
       "question": "Would you have trusted giant concrete ears to warn you of an attack?",
       "category": "world history curiosities"
+    },
+    {
+      "id": "i-Ykho-YSDY",
+      "topic": "Kawah Ijen",
+      "article": "Ijen",
+      "url": "https://en.wikipedia.org/wiki/Ijen",
+      "publish_at": "2026-12-21T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What would you think if you saw blue flames rising from an active volcano?",
+      "category": "world geography"
     }
   ],
   "oncelikli": [],
