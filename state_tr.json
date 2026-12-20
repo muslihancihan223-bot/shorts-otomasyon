@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Caligula",
     "Augustus",
     "Book of Dede Korkut",
     "Prometheus",
@@ -60,9 +59,10 @@
     "Democritus",
     "Opening of the mouth ceremony",
     "Bocca della Verità",
-    "Cleanthes"
+    "Cleanthes",
+    "Umay"
   ],
-  "last_publish_at": "2026-12-20T17:00:00Z",
+  "last_publish_at": "2026-12-21T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -494,6 +494,17 @@
       "format": "classic",
       "question": "Bir boksörün felsefe okulunun başına geçmesi hakkında ne düşünüyorsunuz?",
       "category": "famous ancient philosophers and their surprising lives"
+    },
+    {
+      "id": "BS64_g6IR7Q",
+      "topic": "Umay",
+      "article": "Umay",
+      "url": "https://en.wikipedia.org/wiki/Umay",
+      "publish_at": "2026-12-21T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce Umay Ana'nın hem koruyucu hem de can alıcı bir güç sayılması neyi simgeliyor?",
+      "category": "Book of Dede Korkut and Turkic epics"
     }
   ],
   "fliki_usage": {
