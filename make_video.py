@@ -720,7 +720,16 @@ def tts_scenes(scenes, voice, final_mp3):
     offset = 0.0
     for i, sc in enumerate(scenes):
         seg = os.path.join(WORK, "line_%02d.mp3" % i)
-        words = asyncio.run(_tts_line(sc["text"], voice, seg))
+        words = None
+        for deneme in range(4):
+            try:
+                words = asyncio.run(_tts_line(sc["text"], voice, seg))
+                break
+            except Exception as e:
+                print("[tts] sahne %d deneme %d hata: %s" % (i, deneme + 1, str(e)[:120]))
+                if deneme == 3:
+                    raise
+                time.sleep(3 * (deneme + 1))
         dur = media_duration(seg)
         if not words:
             toks = sc["text"].split()
