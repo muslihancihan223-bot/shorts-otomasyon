@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T18:20:00Z",
+ "guncelleme": "2026-12-20T06:35:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -50,6 +50,12 @@
     "https://youtube.com/shorts/Jy1Ah7uRkwo",
     "https://youtube.com/shorts/2gN1uOfkbAU"
    ]
+  },
+  {
+   "anahtar": "tr-daily-edgetts-noaudio-2026-12-19",
+   "tarih": "2026-12-20",
+   "durum": "cozuldu: 19:05Z tr isi edge-tts NoAudioReceived ile kirmizi; 00:17Z tr isi BS64_g6IR7Q yukledi (yayin kacmadi). Sahne basina 4 denemeli yeniden deneme eklendi, dry_run yesil",
+   "telafi": "https://youtube.com/shorts/BS64_g6IR7Q"
   }
  ],
  "gunluk_kontrol": {
@@ -178,6 +184,9 @@
   },
   "2026-12-17": {
    "not_0917": "09:17 TR kontrolu: kirmizi is yok. 19:25Z is: en qbbGKfVu6U4, tr EuQ60bGbmtA; 01:46Z is: en yMmd-NxG3fc. Kuyruk: en 19T01:00Z, tr 18T17:00Z ye kadar dolu; bekleyen siparis yok. Uzun video iptal. Fliki yalniz bilinen 403 plan hatasi. Mesaj atilmadi."
+  },
+  "2026-12-20_0917": {
+   "not": "en 00:17Z/23:51Z uTbXFkoj3q8 yuklendi, 04:53Z isleri yesil (kuyruk dolu: en 2026-12-23T01:00Z, tr 2026-12-22T17:00Z bos). Mesaj atilmadi."
   }
  },
  "bekleyen_fliki": {}
