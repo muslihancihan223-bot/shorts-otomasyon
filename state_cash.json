@@ -1,5 +1,5 @@
 {
- "next": 2,
+ "next": 3,
  "uploads": [
   {
    "id": "swqhcMrFAcI",
@@ -13,6 +13,12 @@
    "n": 1,
    "title": "The honest truth about earning bots",
    "publish_at": "2026-12-21T15:00:00Z"
+  },
+  {
+   "id": "FHK3MCIDX7I",
+   "n": 2,
+   "title": "1,000 points = $1: TaskCash explained",
+   "publish_at": "2026-12-22T15:00:00Z"
   }
  ]
 }
