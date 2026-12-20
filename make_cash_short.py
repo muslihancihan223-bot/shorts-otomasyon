@@ -53,8 +53,20 @@ def probe(path):
 
 
 async def tts(text, mp3):
+    """edge-tts ara sira 'NoAudioReceived' doner: 4 kez dene, sonra yedek sese gec."""
     import edge_tts
-    await edge_tts.Communicate(text, VOICE, rate="+6%").save(mp3)
+    last = None
+    for voice in (VOICE, "en-US-ChristopherNeural"):
+        for i in range(4):
+            try:
+                await edge_tts.Communicate(text, voice, rate="+6%").save(mp3)
+                if os.path.exists(mp3) and os.path.getsize(mp3) > 2000:
+                    return
+            except Exception as e:
+                last = e
+                log("tts tekrar:", voice, i + 1, str(e)[:80])
+            await asyncio.sleep(3 * (i + 1))
+    raise last or RuntimeError("tts ses uretemedi")
 
 
 def wrap(draw, text, font, maxw):
