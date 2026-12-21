@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Talking drum",
     "Sailing stones",
     "Human echolocation",
     "Ball's Pyramid",
@@ -60,20 +59,11 @@
     "Milky seas effect",
     "Acoustic mirror",
     "Kawah Ijen",
-    "Aeolipile"
+    "Aeolipile",
+    "Bocca della Verità"
   ],
-  "last_publish_at": "2026-12-22T01:00:00Z",
+  "last_publish_at": "2026-12-23T01:00:00Z",
   "uploads": [
-    {
-      "id": "EYwhDnuRVjM",
-      "topic": "Talking drum",
-      "article": "Talking drum",
-      "url": "https://en.wikipedia.org/wiki/Talking_drum",
-      "publish_at": "2026-11-20T18:00:00Z",
-      "engine": "fliki",
-      "format": "story",
-      "question": "Which modern communication technology do you think this acoustic relay network resembles most?"
-    },
     {
       "id": "Cvlh7-5UP6c",
       "topic": "Sailing stones",
@@ -687,11 +677,20 @@
       "format": "classic",
       "question": "Why do you think ancient engineers never used this turbine for practical work?",
       "category": "famous inventions"
+    },
+    {
+      "id": "C3tmP6yn_QM",
+      "topic": "Bocca della Verità",
+      "article": "Bocca della Verità",
+      "url": "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0",
+      "publish_at": "2026-12-23T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What do you think this ancient stone disc was originally carved for?",
+      "category": "oncelikli"
     }
   ],
-  "oncelikli": [
-    "Bocca della Verità"
-  ],
+  "oncelikli": [],
   "fliki_usage": {
     "month": "2026-12",
     "count": 18
