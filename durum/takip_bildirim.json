@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T06:35:00Z",
+ "guncelleme": "2026-12-21T18:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -187,6 +187,11 @@
   },
   "2026-12-20_0917": {
    "not": "en 00:17Z/23:51Z uTbXFkoj3q8 yuklendi, 04:53Z isleri yesil (kuyruk dolu: en 2026-12-23T01:00Z, tr 2026-12-22T17:00Z bos). Mesaj atilmadi."
+  },
+  "2026-12-21_2117": {
+   "not": "21:17 TR: kirmizi is yok; en C3tmP6yn_QM, tr 8UCflK0Eg1k yuklendi. Kuyruk en 2026-12-23T01:00Z, tr 2026-12-23T17:00Z. Mesaj atilmadi.",
+   "actions_butce": "Chrome yok; Gmail: 20 Aralik itibariyla dahil 2000 dk nin %90 i kullanilmis, tahmini ay sonu ~2850 dk (asim yaklasik 5 $, 20 $ butcenin altinda). 16 Aralik odeme hatasi ayni gun cozulmus (makbuz 11.63 $).",
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
   }
  },
  "bekleyen_fliki": {}
