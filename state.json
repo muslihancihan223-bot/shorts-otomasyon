@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Human echolocation",
     "Ball's Pyramid",
     "Kailasa Temple, Ellora",
     "Osiris",
@@ -60,20 +59,11 @@
     "Kawah Ijen",
     "Aeolipile",
     "Bocca della Verità",
-    "Franklin's lost expedition"
+    "Franklin's lost expedition",
+    "Bubble wrap"
   ],
-  "last_publish_at": "2026-12-24T01:00:00Z",
+  "last_publish_at": "2026-12-25T01:00:00Z",
   "uploads": [
-    {
-      "id": "7wo3aQf6m7E",
-      "topic": "Human echolocation",
-      "article": "Human echolocation",
-      "url": "https://en.wikipedia.org/wiki/Human_echolocation",
-      "publish_at": "2026-11-21T18:00:00Z",
-      "engine": "fliki",
-      "format": "three",
-      "question": "What is the most unusual way you think humans could adapt their senses?"
-    },
     {
       "id": "TelY3FYaSgQ",
       "topic": "Ball's Pyramid",
@@ -689,6 +679,17 @@
       "format": "classic",
       "question": "What do you think was the biggest mistake Franklin's crew made?",
       "category": "explorers and discoveries"
+    },
+    {
+      "id": "8aCIfqQOYZY",
+      "topic": "Bubble wrap",
+      "article": "Bubble wrap",
+      "url": "https://en.wikipedia.org/wiki/Bubble_wrap",
+      "publish_at": "2026-12-25T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Would you have ever put textured plastic wallpaper in your home?",
+      "category": "origins of everyday objects"
     }
   ],
   "oncelikli": [],
