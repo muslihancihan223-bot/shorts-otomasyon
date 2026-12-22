@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T18:25:00Z",
+ "guncelleme": "2026-12-22T18:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -56,6 +56,11 @@
    "tarih": "2026-12-20",
    "durum": "cozuldu: 19:05Z tr isi edge-tts NoAudioReceived ile kirmizi; 00:17Z tr isi BS64_g6IR7Q yukledi (yayin kacmadi). Sahne basina 4 denemeli yeniden deneme eklendi, dry_run yesil",
    "telafi": "https://youtube.com/shorts/BS64_g6IR7Q"
+  },
+  {
+   "anahtar": "tr-daily-gorsel-gemini429-2026-12-22",
+   "tarih": "2026-12-22",
+   "durum": "izleniyor: 16:42Z tr isi Gemini 429 (gorsel uygunluk kontrolu) yuzunden 4/8 gorsel ile kirmizi; yayin kacmadi (tr kuyrugu 23 Aralik 17:00Z'ye kadar dolu, en 24 Aralik'a kadar). Sonraki turda kuyruk tamamlanacak; tekrar ederse kok neden arastirilacak. Cihan'a mesaj atilmadi."
   }
  ],
  "gunluk_kontrol": {
