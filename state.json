@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Sailing stones",
     "Human echolocation",
     "Ball's Pyramid",
     "Kailasa Temple, Ellora",
@@ -60,20 +59,11 @@
     "Acoustic mirror",
     "Kawah Ijen",
     "Aeolipile",
-    "Bocca della Verità"
+    "Bocca della Verità",
+    "Franklin's lost expedition"
   ],
-  "last_publish_at": "2026-12-23T01:00:00Z",
+  "last_publish_at": "2026-12-24T01:00:00Z",
   "uploads": [
-    {
-      "id": "Cvlh7-5UP6c",
-      "topic": "Sailing stones",
-      "article": "Sailing stones",
-      "url": "https://en.wikipedia.org/wiki/Sailing_stones",
-      "publish_at": "2026-11-21T01:00:00Z",
-      "engine": "fliki",
-      "format": "assumption",
-      "question": "What other strange natural mysteries do you think science has yet to explain?"
-    },
     {
       "id": "7wo3aQf6m7E",
       "topic": "Human echolocation",
@@ -688,6 +678,17 @@
       "format": "classic",
       "question": "What do you think this ancient stone disc was originally carved for?",
       "category": "oncelikli"
+    },
+    {
+      "id": "_MRkcZomYTE",
+      "topic": "Franklin's lost expedition",
+      "article": "Franklin's lost expedition",
+      "url": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+      "publish_at": "2026-12-24T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What do you think was the biggest mistake Franklin's crew made?",
+      "category": "explorers and discoveries"
     }
   ],
   "oncelikli": [],
