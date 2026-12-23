@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Zeus",
     "Achilles",
     "Hector",
     "Atlas (mythology)",
@@ -60,9 +59,10 @@
     "Umay",
     "Skíðblaðnir",
     "Lotus-eaters",
-    "Antikythera mechanism"
+    "Antikythera mechanism",
+    "Gjallarbrú"
   ],
-  "last_publish_at": "2026-12-24T17:00:00Z",
+  "last_publish_at": "2026-12-25T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -538,6 +538,17 @@
       "format": "classic",
       "question": "Sizce antik çağda böyle karmaşık bir cihazı yapmak nasıl mümkün olabildi",
       "category": "ancient Greek history"
+    },
+    {
+      "id": "IljsJBOFi1I",
+      "topic": "Gjallarbrú",
+      "article": "Gjallarbrú",
+      "url": "https://en.wikipedia.org/wiki/Gjallarbr%C3%BA",
+      "publish_at": "2026-12-25T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce canlı bir insanın adımları, neden binlerce ruhun geçişinden daha fazla yankı yapmış olabilir?",
+      "category": "Norse mythology"
     }
   ],
   "fliki_usage": {
