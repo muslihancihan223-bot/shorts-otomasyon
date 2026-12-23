@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Prometheus",
     "Zeus",
     "Achilles",
     "Hector",
@@ -60,9 +59,10 @@
     "Cleanthes",
     "Umay",
     "Skíðblaðnir",
-    "Lotus-eaters"
+    "Lotus-eaters",
+    "Antikythera mechanism"
   ],
-  "last_publish_at": "2026-12-23T17:00:00Z",
+  "last_publish_at": "2026-12-24T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -527,6 +527,17 @@
       "format": "classic",
       "question": "Siz olsaydınız tüm dertleri unutturan ama evi kaybettiren bu meyveyi yer miydiniz?",
       "category": "Trojan War and Homeric epics"
+    },
+    {
+      "id": "eRZ04ES_D38",
+      "topic": "Antikythera mechanism",
+      "article": "Antikythera mechanism",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "publish_at": "2026-12-24T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce antik çağda böyle karmaşık bir cihazı yapmak nasıl mümkün olabildi",
+      "category": "ancient Greek history"
     }
   ],
   "fliki_usage": {
