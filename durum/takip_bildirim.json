@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T18:25:00Z",
+ "guncelleme": "2026-12-23T06:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -61,6 +61,11 @@
    "anahtar": "tr-daily-gorsel-gemini429-2026-12-22",
    "tarih": "2026-12-22",
    "durum": "izleniyor: 16:42Z tr isi Gemini 429 (gorsel uygunluk kontrolu) yuzunden 4/8 gorsel ile kirmizi; yayin kacmadi (tr kuyrugu 23 Aralik 17:00Z'ye kadar dolu, en 24 Aralik'a kadar). Sonraki turda kuyruk tamamlanacak; tekrar ederse kok neden arastirilacak. Cihan'a mesaj atilmadi."
+  },
+  {
+   "anahtar": "tr-daily-kirmizi-2026-12-22-23",
+   "tarih": "2026-12-23",
+   "durum": "cozuldu (kendiliginden): 16:42Z tr Gemini 429, 23:00Z tr edge-tts NoAudioReceived ile kirmizi; 05:55Z isi eRZ04ES_D38 yukledi, tr kuyrugu 24 Aralik 17:00Z'ye, en 25 Aralik 01:00Z'ye dolu. Yayin kacmadi. Tekrar ederse kok neden arastirilacak."
   }
  ],
  "gunluk_kontrol": {
