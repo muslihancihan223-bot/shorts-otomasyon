@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T06:25:00Z",
+ "guncelleme": "2026-12-24T18:20:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -201,6 +201,11 @@
   "2026-12-21_2117": {
    "not": "21:17 TR: kirmizi is yok; en C3tmP6yn_QM, tr 8UCflK0Eg1k yuklendi. Kuyruk en 2026-12-23T01:00Z, tr 2026-12-23T17:00Z. Mesaj atilmadi.",
    "actions_butce": "Chrome yok; Gmail: 20 Aralik itibariyla dahil 2000 dk nin %90 i kullanilmis, tahmini ay sonu ~2850 dk (asim yaklasik 5 $, 20 $ butcenin altinda). 16 Aralik odeme hatasi ayni gun cozulmus (makbuz 11.63 $).",
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
+  },
+  "2026-12-24": {
+   "not_2117": "21:17 TR kontrolu: main'de kirmizi is yok. 10:13Z daily.yml yesil (kuyruk dolu), 11:24Z elle dry_run yesil. Kuyruk: en 26T01:00Z, tr 25T17:00Z'ye kadar dolu. Hareket testi (elle, 12:12Z) kirmizi: yayin disi test is akisi, etkisiz. Mesaj atilmadi.",
+   "actions_butce": "faturalama okunamadi (Chrome yok, API kapali); son 100 kosu ~840 dk, 20 $ sinirinin cok altinda",
    "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
   }
  },
