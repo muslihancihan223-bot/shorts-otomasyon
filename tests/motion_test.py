@@ -13,5 +13,6 @@ mv.build_ass(words, W + "/s.ass", "")
 t = time.time(); hook = motion.hook_frames("Olympos'tan Düşen Demirci Tanrı", mv.HOOK_SECONDS, W); print("kanca", round(time.time() - t, 1), hook)
 t = time.time(); mv.render(W + "/v.mp4", W + "/a.mp3", W + "/s.ass", W + "/r.mp4", 44.7, hook); print("render", round(time.time() - t, 1))
 t = time.time(); ok = motion.finish(W + "/r.mp4", video_done=True); print("ses", ok, round(time.time() - t, 1))
-t = time.time(); ok2 = motion.finish(W + "/v.mp4", hook); print("fliki-yolu", ok2, round(time.time() - t, 1))
+run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", W + "/v.mp4", "-i", W + "/a.mp3", "-c:v", "copy", "-shortest", W + "/fl.mp4"])
+t = time.time(); ok2 = motion.finish(W + "/fl.mp4", hook); print("fliki-yolu", ok2, round(time.time() - t, 1))
 assert hook and ok and ok2
