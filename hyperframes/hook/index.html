@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      :root { --accent: __ACCENT__; --ink: #ffffff; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "DejaVu Sans", sans-serif; }
+      #card {
+        position: absolute; left: 70px; right: 70px; top: 250px;
+        display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start;
+        gap: 6px 22px; text-align: center;
+      }
+      .w {
+        display: inline-block; position: relative;
+        color: var(--ink); font-weight: 800; font-size: __SIZE__px; line-height: 1.12;
+        text-transform: uppercase; letter-spacing: -0.01em;
+        -webkit-text-stroke: 3px rgba(0,0,0,.55); paint-order: stroke fill;
+        text-shadow: 0 8px 0 rgba(0,0,0,.45), 0 0 40px rgba(0,0,0,.55);
+      }
+      .w.hi { color: var(--accent); }
+      #bar {
+        position: absolute; left: 90px; right: 90px; top: 214px; height: 14px;
+        border-radius: 7px; background: var(--accent); transform-origin: left center;
+        box-shadow: 0 0 30px var(--accent);
+      }
+      .spark {
+        position: absolute; width: 10px; height: 80px; border-radius: 5px;
+        background: var(--accent); top: 150px; transform-origin: 50% 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__"
+         data-width="1080" data-height="1920">
+      <div id="layer" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0">
+        <div id="bar"></div>
+        <div class="spark" id="s1" style="left:110px"></div>
+        <div class="spark" id="s2" style="left:530px"></div>
+        <div class="spark" id="s3" style="left:950px"></div>
+        <div id="card">__WORDS__</div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const D = __DUR__;
+      const tl = gsap.timeline({ paused: true });
+      const words = gsap.utils.toArray(".w");
+      const step = Math.min(0.11, 0.9 / Math.max(words.length, 1));
+      // kelimeler tek tek ustten carpar gibi gelir
+      tl.fromTo(words,
+        { yPercent: -120, scale: 1.9, opacity: 0, rotation: (i) => (i % 2 ? 6 : -6) },
+        { yPercent: 0, scale: 1, opacity: 1, rotation: 0, duration: 0.42, ease: "back.out(2.2)", stagger: step }, 0.05);
+      // vurgu kelimesi ziplar
+      tl.fromTo(".w.hi", { scale: 1 }, { scale: 1.12, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, 0.55 + step * words.length);
+      // ust cizgi soldan dolar
+      tl.fromTo("#bar", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+      // kivilcimlar
+      tl.fromTo(".spark", { scaleY: 0, opacity: 1, y: 40 },
+        { scaleY: 1, y: -30, opacity: 0, duration: 0.55, ease: "power2.out", stagger: 0.08 }, 0.15);
+      tl.fromTo("#s1", { rotation: -35 }, { rotation: -35, duration: 0.01 }, 0);
+      tl.fromTo("#s3", { rotation: 35 }, { rotation: 35, duration: 0.01 }, 0);
+      // hafif nefes alma, sonra cikis
+      tl.to("#card", { scale: 1.04, duration: Math.max(D - 1.4, 0.3), ease: "sine.inOut" }, 1.0);
+      tl.to(["#card", "#bar"], { opacity: 0, y: -40, duration: 0.35, ease: "power2.in" }, D - 0.4);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

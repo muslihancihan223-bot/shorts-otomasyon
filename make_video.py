@@ -11,6 +11,7 @@ Akis:
 DRY_RUN=1 ise video uretilir ama yuklenmez.
 """
 import os
+import motion   # 24 Ara 2026: HyperFrames kanca animasyonu, ilerleme cubugu, -14 LUFS
 import sys
 import json
 import re
@@ -789,7 +790,9 @@ def build_ass(words, path, hook=""):
                 end = start + 0.05
             parts = []
             for m, x in enumerate(grp):
-                parts.append(("{\\c&H0000E5FF&}%s{\\c&H00FFFFFF&}" % clean(x["word"]))
+                # konusulan kelime sari ve "pop" eder: buyuk baslar, 0.14 sn'de yerine oturur
+                parts.append(("{\\c&H0000E5FF&\\fscx122\\fscy122\\t(0,140,\\fscx106\\fscy106)}%s"
+                              "{\\c&H00FFFFFF&\\fscx100\\fscy100}" % clean(x["word"]))
                              if m == k else clean(x["word"]))
             events.append("Dialogue: 0,%s,%s,Main,,0,0,0,,%s" % (ts(start), ts(end), " ".join(parts)))
     hook = re.sub(r"[{}\\]", "", hook or "").strip()
@@ -1251,9 +1254,14 @@ def build_free(scenes, mp4):
         raise SureHatasi("video suresi uygun degil: %.1f sn" % dur)
     return words, durations, dur, mp3, ass
 
+LAST_HOOK = None   # produce_free'in hazirladigi hareketli kanca kareleri (publish kullanir)
+
 def produce_free(story, mp4):
+    global LAST_HOOK
     words, durations, dur, mp3, ass = build_free(story["scenes"], mp4)
-    build_ass(words, ass, story.get("hook_text", ""))
+    # Hareketli kanca hazirsa eski duz kanca yazisi altyaziya eklenmez (iki kez gorunmesin)
+    LAST_HOOK = motion.hook_frames(story.get("hook_text", ""), HOOK_SECONDS, WORK)
+    build_ass(words, ass, "" if LAST_HOOK else story.get("hook_text", ""))
     video, real = build_visuals(story["scenes"], durations)
     if real < math.ceil(len(story["scenes"]) * MIN_REAL_CLIP_RATIO):
         stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(story["scenes"])))
@@ -1319,6 +1327,10 @@ def publish(story, mp4, engine, state, priority=None):
                     + credit + "\n\n%s")
     desc = desc_tpl % (" ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
                        " ".join(hashtags))
+    global LAST_HOOK
+    hook = LAST_HOOK if engine != "fliki" else motion.hook_frames(story.get("hook_text", ""), HOOK_SECONDS, WORK)
+    LAST_HOOK = None
+    motion.finish(mp4, hook)
     print("[main] uretim yontemi:", engine, "| baslik:", title)
     print("[main] Metin:", " ".join(s["text"] for s in scenes))
     if DRY_RUN:

@@ -98,9 +98,26 @@ jobs:
         if: steps.q.outputs.need == 'true'
         run: pip install -r requirements.txt
 
+      # 24 Ara 2026: hareketli kanca yazisi (HyperFrames, HTML+GSAP -> video). Kurulamazsa
+      # make_video eski duz kanca yazisiyla devam eder; yayin durmaz.
+      - name: Setup Node (HyperFrames)
+        if: steps.q.outputs.need == 'true'
+        continue-on-error: true
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install HyperFrames
+        if: steps.q.outputs.need == 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: npm install -g --no-fund --no-audit hyperframes@0.10.68 && hyperframes --version
+
       - name: Make and upload video
         if: steps.q.outputs.need == 'true'
         env:
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
+          CHROME_PATH: /usr/bin/google-chrome
           CHANNEL: ${{ matrix.channel }}
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
           CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
