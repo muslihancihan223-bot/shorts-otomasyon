@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Ball's Pyramid",
     "Kailasa Temple, Ellora",
     "Osiris",
     "Door to Hell",
@@ -60,20 +59,11 @@
     "Aeolipile",
     "Bocca della Verità",
     "Franklin's lost expedition",
-    "Bubble wrap"
+    "Bubble wrap",
+    "Cross sea"
   ],
-  "last_publish_at": "2026-12-25T01:00:00Z",
+  "last_publish_at": "2026-12-26T01:00:00Z",
   "uploads": [
-    {
-      "id": "TelY3FYaSgQ",
-      "topic": "Ball's Pyramid",
-      "article": "Ball's Pyramid",
-      "url": "https://en.wikipedia.org/wiki/Ball%27s_Pyramid",
-      "publish_at": "2026-11-22T01:00:00Z",
-      "engine": "fliki",
-      "format": "mystery",
-      "question": "What other hidden species do you think might still be surviving in extreme remote locations?"
-    },
     {
       "id": "IabhDDn1TXQ",
       "topic": "Kailasa Temple, Ellora",
@@ -690,6 +680,17 @@
       "format": "classic",
       "question": "Would you have ever put textured plastic wallpaper in your home?",
       "category": "origins of everyday objects"
+    },
+    {
+      "id": "iAeWhb_bERU",
+      "topic": "Cross sea",
+      "article": "Cross sea",
+      "url": "https://en.wikipedia.org/wiki/Cross_sea",
+      "publish_at": "2026-12-26T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What would you do if you spotted square waves while swimming offshore?",
+      "category": "oceans and earth science"
     }
   ],
   "oncelikli": [],
