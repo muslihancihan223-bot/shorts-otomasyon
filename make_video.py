@@ -1117,14 +1117,19 @@ def fliki_count(state):
     usage["count"] = usage.get("count", 0) + 1
     state["fliki_usage"] = usage
 
-def render(video, mp3, ass, out_mp4, dur):
-    subprocess.check_call([
-        "ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", mp3,
-        "-t", "%.2f" % (dur + 0.3), "-vf", "ass=" + ass,
-        "-map", "0:v", "-map", "1:a",
+def render(video, mp3, ass, out_mp4, dur, hook=None):
+    """hook: hareketli kanca kareleri. Kanca + ilerleme cubugu altyaziyla ayni kodlamada eklenir."""
+    total = dur + 0.3
+    inputs = ["-i", video, "-i", mp3] + (["-framerate", "30", "-i", hook] if hook else [])
+    chain, last = motion.overlay_filters("0:v", 2 if hook else None, total)
+    chain.append("[%s]ass=%s[vo]" % (last, ass))
+    subprocess.run([
+        "ffmpeg", "-nostdin", "-y", "-loglevel", "error"] + inputs + [
+        "-t", "%.2f" % total, "-filter_complex", ";".join(chain),
+        "-map", "[vo]", "-map", "1:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20",
         "-pix_fmt", "yuv420p", "-r", "30",
-        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out_mp4])
+        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out_mp4], check=True, timeout=900)
 
 # ---------------------------------------------------------------- yayin saati
 # GitHub cron'u saatlerce gecikebildigi icin yayin saatini YouTube belirler.
@@ -1265,8 +1270,15 @@ def produce_free(story, mp4):
     video, real = build_visuals(story["scenes"], durations)
     if real < math.ceil(len(story["scenes"]) * MIN_REAL_CLIP_RATIO):
         stop("yeterli gorsel bulunamadi: %d/%d" % (real, len(story["scenes"])))
-    render(video, mp3, ass, mp4, dur)
-
+    try:
+        render(video, mp3, ass, mp4, dur, LAST_HOOK)
+    except Exception as e:
+        # hareket katmanlari sorun cikarirsa eski yol: duz kanca yazisi altyazida
+        print("[hareket] katmanli kodlama basarisiz, eski yontemle devam:", e)
+        if LAST_HOOK:
+            build_ass(words, ass, story.get("hook_text", ""))
+        LAST_HOOK = None
+        render(video, mp3, ass, mp4, dur)
 FLIKI_MAX_SPEEDUP = 1.10   # sinirdan biraz uzun Fliki videosu en fazla %10 hizlandirilip sigdirilir
 
 def _fliki_fit(mp4, dur):
@@ -1328,9 +1340,12 @@ def publish(story, mp4, engine, state, priority=None):
     desc = desc_tpl % (" ".join(s["text"] for s in scenes), CHANNEL_NAME, src["article"], src["url"],
                        " ".join(hashtags))
     global LAST_HOOK
-    hook = LAST_HOOK if engine != "fliki" else motion.hook_frames(story.get("hook_text", ""), HOOK_SECONDS, WORK)
+    if engine == "fliki":
+        motion.finish(mp4, motion.hook_frames(story.get("hook_text", ""), HOOK_SECONDS, WORK))
+    else:
+        # ucretsiz yol: kanca ve ilerleme cubugu render() icinde eklendi, burada yalnizca ses
+        motion.finish(mp4, video_done=True)
     LAST_HOOK = None
-    motion.finish(mp4, hook)
     print("[main] uretim yontemi:", engine, "| baslik:", title)
     print("[main] Metin:", " ".join(s["text"] for s in scenes))
     if DRY_RUN:

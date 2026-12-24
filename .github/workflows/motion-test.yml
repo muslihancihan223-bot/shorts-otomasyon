@@ -1,0 +1,19 @@
+name: Hareket testi (elle)
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && ffmpeg -version | head -1
+      - run: pip install -q -r requirements.txt && npm install -g --no-fund --no-audit hyperframes@0.10.68
+      - env:
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
+          CHROME_PATH: /usr/bin/google-chrome
+          PYTHONUNBUFFERED: "1"
+        run: python tests/motion_test.py

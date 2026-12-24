@@ -79,15 +79,31 @@ def _loudnorm_args():
 
 def _measure(path):
     """1. gecis: sesin olculen degerleri (loudnorm linear modu icin)."""
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-vn",
+    r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-i", path, "-vn",
                         "-af", _loudnorm_args() + ":print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True, timeout=180)
     m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S)
     return json.loads(m.group(0)) if m else None
 
 
-def finish(mp4, hook=None, progress=True):
-    """mp4'u yerinde gunceller. Donus: True (islendi) / False (oldugu gibi kaldi)."""
+def overlay_filters(src, hook_idx, dur, progress=True):
+    """Kanca katmani (hook_idx girdisi) ve ilerleme cubugu icin filtre zinciri. Donus: (parcalar, son etiket).
+    Renk kaynagi sureyle sinirlidir: sonsuz kaynak + shortest, runner'daki ffmpeg 8.0'da donmaya yol acti."""
+    chain, last = [], src
+    if hook_idx is not None:
+        chain.append("[%s][%d:v]overlay=0:0:eof_action=pass:format=auto[vh]" % (last, hook_idx))
+        last = "vh"
+    if progress and dur > 3:
+        # ustte ince sari cubuk: video ilerledikce soldan saga dolar
+        chain.append("color=c=0xFFE500@0.85:s=1080x10:r=30:d=%.3f,format=rgba[pb]" % (dur + 1))
+        chain.append("[%s][pb]overlay=x='-W+W*t/%.3f':y=0:eof_action=pass:format=auto[vp]" % (last, dur))
+        last = "vp"
+    return chain, last
+
+
+def finish(mp4, hook=None, progress=True, video_done=False):
+    """mp4'u yerinde gunceller. video_done: goruntu katmanlari zaten islendi, yalnizca ses ayarlanir.
+    Donus: True (islendi) / False (oldugu gibi kaldi)."""
     tmp = mp4 + ".fin.mp4"
     try:
         dur = _duration(mp4)
@@ -101,17 +117,12 @@ def finish(mp4, hook=None, progress=True):
         af += ",aresample=48000"
 
         inputs = ["-i", mp4]
-        chain, last = [], "0:v"
+        if video_done:
+            hook, progress = None, False
         if hook:
             inputs += ["-framerate", "30", "-i", hook]
-            chain.append("[%s][1:v]overlay=0:0:eof_action=pass:format=auto[vh]" % last)
-            last = "vh"
-        if progress and dur > 3:
-            # ustte ince sari cubuk: video ilerledikce soldan saga dolar
-            chain.append("color=c=0xFFE500@0.85:s=1080x10:r=30,format=rgba[pb]")
-            chain.append("[%s][pb]overlay=x='-W+W*t/%.3f':y=0:shortest=1:format=auto[vp]" % (last, dur))
-            last = "vp"
-        cmd = ["ffmpeg", "-y", "-v", "error"] + inputs
+        chain, last = overlay_filters("0:v", 1 if hook else None, dur, progress)
+        cmd = ["ffmpeg", "-nostdin", "-y", "-v", "error"] + inputs
         if chain:
             chain.append("[%s]format=yuv420p[vo]" % last)
             cmd += ["-filter_complex", ";".join(chain), "-map", "[vo]", "-map", "0:a",
@@ -120,7 +131,7 @@ def finish(mp4, hook=None, progress=True):
             cmd += ["-map", "0:v", "-map", "0:a", "-c:v", "copy"]
         cmd += ["-af", af, "-c:a", "aac", "-b:a", "192k", "-t", "%.3f" % dur,
                 "-movflags", "+faststart", tmp]
-        subprocess.run(cmd, check=True, timeout=600)
+        subprocess.run(cmd, check=True, timeout=240)
         new = _duration(tmp)
         if abs(new - dur) > 0.5:
             print("[son islem] sure degisti (%.1f -> %.1f), iptal" % (dur, new))
