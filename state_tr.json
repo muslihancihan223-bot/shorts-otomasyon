@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Hector",
     "Atlas (mythology)",
     "Perseus",
     "Medusa",
@@ -60,9 +59,10 @@
     "Lotus-eaters",
     "Antikythera mechanism",
     "Gjallarbrú",
-    "Circe"
+    "Circe",
+    "Auðumbla"
   ],
-  "last_publish_at": "2026-12-26T17:00:00Z",
+  "last_publish_at": "2026-12-27T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -560,6 +560,17 @@
       "format": "classic",
       "question": "Kirke'nin büyülü adasında kalsaydınız onu ikna etmek için siz ne yapardınız?",
       "category": "Trojan War and Homeric epics"
+    },
+    {
+      "id": "NF_ILXn-VRQ",
+      "topic": "Auðumbla",
+      "article": "Auðumbla",
+      "url": "https://en.wikipedia.org/wiki/Au%C3%B0umbla",
+      "publish_at": "2026-12-27T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce İskandinav anlatılarında tanrıların kökeninin bir ineğe dayandırılması neyi simgeliyor olabilir?",
+      "category": "Norse mythology"
     }
   ],
   "fliki_usage": {
