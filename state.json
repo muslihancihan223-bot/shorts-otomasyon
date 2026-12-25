@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Kailasa Temple, Ellora",
     "Osiris",
     "Door to Hell",
     "Lunar distance",
@@ -60,20 +59,11 @@
     "Bocca della Verità",
     "Franklin's lost expedition",
     "Bubble wrap",
-    "Cross sea"
+    "Cross sea",
+    "Roman dodecahedron"
   ],
-  "last_publish_at": "2026-12-26T01:00:00Z",
+  "last_publish_at": "2026-12-27T01:00:00Z",
   "uploads": [
-    {
-      "id": "IabhDDn1TXQ",
-      "topic": "Kailasa Temple, Ellora",
-      "article": "Kailasa Temple, Ellora",
-      "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
-      "publish_at": "2026-11-22T18:00:00Z",
-      "engine": "fliki",
-      "format": "story",
-      "question": "What would be the hardest part of carving a temple from top to bottom?"
-    },
     {
       "id": "RQIoTKwDZBs",
       "topic": "Osiris",
@@ -691,6 +681,17 @@
       "format": "classic",
       "question": "What would you do if you spotted square waves while swimming offshore?",
       "category": "oceans and earth science"
+    },
+    {
+      "id": "uPF1KhBqolI",
+      "topic": "Roman dodecahedron",
+      "article": "Roman dodecahedron",
+      "url": "https://en.wikipedia.org/wiki/Roman_dodecahedron",
+      "publish_at": "2026-12-27T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What do you think these mysterious twelve-sided objects were actually used for",
+      "category": "ancient civilizations"
     }
   ],
   "oncelikli": [],
