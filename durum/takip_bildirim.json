@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T18:20:00Z",
+ "guncelleme": "2026-12-25T06:25:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -206,6 +206,10 @@
   "2026-12-24": {
    "not_2117": "21:17 TR kontrolu: main'de kirmizi is yok. 10:13Z daily.yml yesil (kuyruk dolu), 11:24Z elle dry_run yesil. Kuyruk: en 26T01:00Z, tr 25T17:00Z'ye kadar dolu. Hareket testi (elle, 12:12Z) kirmizi: yayin disi test is akisi, etkisiz. Mesaj atilmadi.",
    "actions_butce": "faturalama okunamadi (Chrome yok, API kapali); son 100 kosu ~840 dk, 20 $ sinirinin cok altinda",
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
+  },
+  "2026-12-25": {
+   "not_0917": "09:17 TR kontrolu: main'de kirmizi is yok. 18:42Z (tr 3PzFBZjS-3k) ve 01:17Z (en uPF1KhBqolI) daily.yml yesil, yukleme var. Kuyruk: en 27T01:00Z, tr 26T17:00Z'ye kadar dolu. Fliki yalniz bilinen 403 plan hatasi. Mesaj atilmadi.",
    "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
   }
  },
