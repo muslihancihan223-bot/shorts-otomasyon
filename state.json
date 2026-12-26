@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Osiris",
     "Door to Hell",
     "Lunar distance",
     "Pando (tree)",
@@ -60,20 +59,11 @@
     "Franklin's lost expedition",
     "Bubble wrap",
     "Cross sea",
-    "Roman dodecahedron"
+    "Roman dodecahedron",
+    "Singing sand"
   ],
-  "last_publish_at": "2026-12-27T01:00:00Z",
+  "last_publish_at": "2026-12-28T01:00:00Z",
   "uploads": [
-    {
-      "id": "RQIoTKwDZBs",
-      "topic": "Osiris",
-      "article": "Osiris",
-      "url": "https://en.wikipedia.org/wiki/Osiris",
-      "publish_at": "2026-11-23T01:00:00Z",
-      "engine": "fliki",
-      "format": "assumption",
-      "question": "What is the most surprising artifact or tradition you have ever learned about in ancient history?"
-    },
     {
       "id": "G9FyxLYH_m4",
       "topic": "Door to Hell",
@@ -692,6 +682,17 @@
       "format": "classic",
       "question": "What do you think these mysterious twelve-sided objects were actually used for",
       "category": "ancient civilizations"
+    },
+    {
+      "id": "ecyI0htAVak",
+      "topic": "Singing sand",
+      "article": "Singing sand",
+      "url": "https://en.wikipedia.org/wiki/Singing_sand",
+      "publish_at": "2026-12-28T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What is the most unusual natural sound you have ever heard in the wild?",
+      "category": "music history"
     }
   ],
   "oncelikli": [],
