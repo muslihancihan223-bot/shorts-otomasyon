@@ -90,15 +90,19 @@ CHANNELS = {
         "styles": _STYLES_COMMON,
         "categories": [
             "ancient civilizations", "world history curiosities", "famous inventions", "astronomy and space",
-            "the human body", "animals and nature", "world geography", "famous works of art",
+            "animals and nature", "world geography", "famous works of art",
+            # 27 Aralik 2026 haftalik degisiklik: 3 hafta ust uste zayif giden 3 alan cikarildi (28 gun medyani ~96):
+            # "the human body" (Yawn 6, Blood cells 21, Situs inversus 83; n=3 medyan 21), "physics in daily life"
+            # (Tea leaf 21, Kaye 38; medyan 30), "explorers and discoveries" (Franklin 25, Pigeon 21; medyan 24).
+            # Olcum: 3 Ocak'ta en medyani (20-26 Ara: 6) ve kalan alanlarin medyani.
             # "classic literature" 15 Kasim 2026'da cikarildi: bu alandan gelen 3 Short (Chained library,
             # Action Park, Frankenstein) 39-50 izlenmede kaldi (kanal ort. ~314). Etki 22 Kasim'da olculecek.
             # 20 Aralik 2026 haftalik degisiklik: matematik Short'lari kanalin en iyileri (Buffon 967, Reuleaux 836,
             # Mobius 283; 28 gun medyani ~100) ve 17 Aralik'tan beri tek yayin saati (01:00 UTC) oldugu icin saat
             # etkisi karismiyor. "mathematics in daily life" ikinci kez (2 kat agirlik). Olcum: 27 Aralik.
             "origins of everyday objects", "mathematics in daily life", "mathematics in daily life",
-            "physics in daily life", "architecture wonders", "origins of words and languages",
-            "history of food", "music history", "oceans and earth science", "explorers and discoveries",
+            "architecture wonders", "origins of words and languages",
+            "history of food", "music history", "oceans and earth science",
             # 23 Kasim 2026, Cihan istegi: "inanilmaz ama gercek" konsepti (or. tum gezegenler Dunya ile Ay
             # arasina sigar). Iki kez agirlik: digerlerinin 2 kati sik secilir. Etki 30 Kasim olcumunde.
             "unbelievable but true facts", "mind-blowing scale comparisons in nature and space",
