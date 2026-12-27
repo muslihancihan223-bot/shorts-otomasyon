@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Door to Hell",
     "Lunar distance",
     "Pando (tree)",
     "Coral Castle",
@@ -60,20 +59,11 @@
     "Bubble wrap",
     "Cross sea",
     "Roman dodecahedron",
-    "Singing sand"
+    "Singing sand",
+    "Catatumbo lightning"
   ],
-  "last_publish_at": "2026-12-28T01:00:00Z",
+  "last_publish_at": "2026-12-29T01:00:00Z",
   "uploads": [
-    {
-      "id": "G9FyxLYH_m4",
-      "topic": "Door to Hell",
-      "article": "Darvaza gas crater",
-      "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
-      "publish_at": "2026-11-23T18:00:00Z",
-      "engine": "fliki",
-      "format": "three",
-      "question": "What would you do if you stumbled upon a burning pit in the middle of the desert?"
-    },
     {
       "id": "Bp5spwT3XGU",
       "topic": "Lunar distance",
@@ -693,6 +683,17 @@
       "format": "classic",
       "question": "What is the most unusual natural sound you have ever heard in the wild?",
       "category": "music history"
+    },
+    {
+      "id": "UGSRrzAc7pw",
+      "topic": "Catatumbo lightning",
+      "article": "Catatumbo lightning",
+      "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+      "publish_at": "2026-12-29T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Would you ever dare to take a boat onto Lake Maracaibo during this storm?",
+      "category": "unbelievable but true facts"
     }
   ],
   "oncelikli": [],
