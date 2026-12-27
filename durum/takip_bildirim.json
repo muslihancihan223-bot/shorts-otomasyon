@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T06:30:00Z",
+ "guncelleme": "2026-12-27T18:30:00Z",
  "bildirilenler": [
   {
    "anahtar": "en-kuyruk-tukenmesi-2026-11-23",
@@ -214,6 +214,10 @@
   },
   "2026-12-27_0917": {
    "not": "09:17 TR: main'de kirmizi is yok. tr 2ad7ejz8PYo (26T18:18Z), en UGSRrzAc7pw (27T06:03Z) yuklendi; 21:44Z isi kuyruk dolu. Kuyruk: en 29T01:00Z, tr 28T17:00Z'ye kadar dolu. Fliki yalniz bilinen 403 plan hatasi. Mesaj atilmadi.",
+   "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
+  },
+  "2026-12-27_2117": {
+   "not": "21:17 TR: main'de kirmizi is yok (05:37Z ve 13:06Z daily.yml yesil; 13:06Z kuyruk dolu, yukleme yok normal). tr 2ad7ejz8PYo (28T17:00Z), en UGSRrzAc7pw (29T01:00Z). Kuyruk: en 29T01:00Z, tr 28T17:00Z'ye kadar dolu. Mesaj atilmadi.",
    "fliki": "yalniz bilinen 403 plan hatasi (ucretsiz yontem), kredi/kota hatasi yok"
   }
  },
