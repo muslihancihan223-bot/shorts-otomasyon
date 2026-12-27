@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Perseus",
     "Medusa",
     "Nefertiti",
     "Alexander the Great",
@@ -60,9 +59,10 @@
     "Gjallarbrú",
     "Circe",
     "Auðumbla",
-    "Erlik"
+    "Erlik",
+    "Baku (mythology)"
   ],
-  "last_publish_at": "2026-12-28T17:00:00Z",
+  "last_publish_at": "2026-12-29T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -582,6 +582,17 @@
       "format": "classic",
       "question": "Eski bozkır insanlarının yerin altındaki bu karanlık hükümdara bakışı sizce neden bu kadar güçlüydü?",
       "category": "Turkic and Central Asian mythology"
+    },
+    {
+      "id": "qqUneZHfUE4",
+      "topic": "Baku (mythology)",
+      "article": "Baku (mythology)",
+      "url": "https://en.wikipedia.org/wiki/Baku_(mythology)",
+      "publish_at": "2026-12-29T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Kâbuslarınızı alıp yok eden bir koruyucunuz olsun ister miydiniz?",
+      "category": "mythical creatures around the world"
     }
   ],
   "fliki_usage": {
