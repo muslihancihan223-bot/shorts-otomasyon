@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Lunar distance",
     "Pando (tree)",
     "Coral Castle",
     "10199 Chariklo",
@@ -60,20 +59,11 @@
     "Cross sea",
     "Roman dodecahedron",
     "Singing sand",
-    "Catatumbo lightning"
+    "Catatumbo lightning",
+    "Sun pillar"
   ],
-  "last_publish_at": "2026-12-29T01:00:00Z",
+  "last_publish_at": "2026-12-30T01:00:00Z",
   "uploads": [
-    {
-      "id": "Bp5spwT3XGU",
-      "topic": "Lunar distance",
-      "article": "Lunar distance",
-      "url": "https://en.wikipedia.org/wiki/Lunar_distance",
-      "publish_at": "2026-11-24T01:00:00Z",
-      "engine": "ucretsiz",
-      "format": "mystery",
-      "question": "What other celestial measurement do you find most surprising in astronomy"
-    },
     {
       "id": "P-9BguKaJ8A",
       "topic": "Pando (tree)",
@@ -694,6 +684,17 @@
       "format": "classic",
       "question": "Would you ever dare to take a boat onto Lake Maracaibo during this storm?",
       "category": "unbelievable but true facts"
+    },
+    {
+      "id": "MpTNLF16zw0",
+      "topic": "Sun pillar",
+      "article": "Light pillar",
+      "url": "https://en.wikipedia.org/wiki/Light_pillar",
+      "publish_at": "2026-12-30T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What is the most unusual atmospheric phenomenon you have ever witnessed with your own eyes",
+      "category": "astronomy and space"
     }
   ],
   "oncelikli": [],
