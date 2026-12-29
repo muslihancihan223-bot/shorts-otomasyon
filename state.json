@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Pando (tree)",
     "Coral Castle",
     "10199 Chariklo",
     "Chand Baori",
@@ -60,20 +59,11 @@
     "Roman dodecahedron",
     "Singing sand",
     "Catatumbo lightning",
-    "Sun pillar"
+    "Sun pillar",
+    "Tree of Ténéré"
   ],
-  "last_publish_at": "2026-12-30T01:00:00Z",
+  "last_publish_at": "2026-12-31T01:00:00Z",
   "uploads": [
-    {
-      "id": "P-9BguKaJ8A",
-      "topic": "Pando (tree)",
-      "article": "Pando (tree)",
-      "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
-      "publish_at": "2026-11-24T18:00:00Z",
-      "engine": "fliki",
-      "format": "story",
-      "question": "How long do you think ancient clonal organisms can survive in the wild"
-    },
     {
       "id": "1ODphz9NwEw",
       "topic": "Coral Castle",
@@ -695,6 +685,17 @@
       "format": "classic",
       "question": "What is the most unusual atmospheric phenomenon you have ever witnessed with your own eyes",
       "category": "astronomy and space"
+    },
+    {
+      "id": "tKYdxhArNDo",
+      "topic": "Tree of Ténéré",
+      "article": "Tree of Ténéré",
+      "url": "https://en.wikipedia.org/wiki/Tree_of_T%C3%A9n%C3%A9r%C3%A9",
+      "publish_at": "2026-12-31T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "How do you think a driver managed to hit the only tree in the entire desert?",
+      "category": "unbelievable but true facts"
     }
   ],
   "oncelikli": [],
