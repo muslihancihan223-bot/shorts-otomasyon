@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Alexander the Great",
     "Cleopatra",
     "Lucifer",
     "Egyptian pyramids",
@@ -60,9 +59,10 @@
     "Erlik",
     "Baku (mythology)",
     "Catoblepas",
-    "Ratatoskr"
+    "Ratatoskr",
+    "Minos"
   ],
-  "last_publish_at": "2026-12-31T17:00:00Z",
+  "last_publish_at": "2027-01-01T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -615,6 +615,17 @@
       "format": "classic",
       "question": "Sizce kartal ile ejderha arasında ağaç boyunca ne tür mesajlar gidip geliyordu?",
       "category": "Norse mythology"
+    },
+    {
+      "id": "ZSCn6dIBNW8",
+      "topic": "Minos",
+      "article": "Minos",
+      "url": "https://en.wikipedia.org/wiki/Minos",
+      "publish_at": "2027-01-01T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce Minos gibi acımasız bir kralın ölümden sonra yargıç makamına geçmesi adil mi?",
+      "category": "legendary kings and queens of antiquity"
     }
   ],
   "fliki_usage": {
