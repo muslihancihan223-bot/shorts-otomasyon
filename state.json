@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "10199 Chariklo",
     "Chand Baori",
     "Kiki and Bouba effect",
     "Vestibulo-ocular reflex",
@@ -60,20 +59,11 @@
     "Catatumbo lightning",
     "Sun pillar",
     "Tree of Ténéré",
-    "Voynich manuscript"
+    "Voynich manuscript",
+    "The Great Stink"
   ],
-  "last_publish_at": "2027-01-01T01:00:00Z",
+  "last_publish_at": "2027-01-02T01:00:00Z",
   "uploads": [
-    {
-      "id": "FWfUtypoPZg",
-      "topic": "10199 Chariklo",
-      "article": "10199 Chariklo",
-      "url": "https://en.wikipedia.org/wiki/10199_Chariklo",
-      "publish_at": "2026-11-25T18:00:00Z",
-      "engine": "fliki",
-      "format": "three",
-      "question": "What do you think is keeping Chariklo's rings together out in deep space?"
-    },
     {
       "id": "_KPndBJ0j1Y",
       "topic": "Chand Baori",
@@ -697,6 +687,17 @@
       "format": "classic",
       "question": "Do you think the Voynich manuscript is a secret code or an elaborate medieval hoax?",
       "category": "ancient civilizations"
+    },
+    {
+      "id": "9Gdx2xSHX7w",
+      "topic": "The Great Stink",
+      "article": "Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink",
+      "publish_at": "2027-01-02T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "What historical invention do you think had the biggest impact on city life?",
+      "category": "music history"
     }
   ],
   "oncelikli": [],
