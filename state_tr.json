@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Cleopatra",
     "Lucifer",
     "Egyptian pyramids",
     "Hattusa",
@@ -60,9 +59,10 @@
     "Baku (mythology)",
     "Catoblepas",
     "Ratatoskr",
-    "Minos"
+    "Minos",
+    "Ophiotaurus"
   ],
-  "last_publish_at": "2027-01-01T17:00:00Z",
+  "last_publish_at": "2027-01-02T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -626,6 +626,17 @@
       "format": "classic",
       "question": "Sizce Minos gibi acımasız bir kralın ölümden sonra yargıç makamına geçmesi adil mi?",
       "category": "legendary kings and queens of antiquity"
+    },
+    {
+      "id": "UBNIOyfSUBg",
+      "topic": "Ophiotaurus",
+      "article": "Ophiotaurus",
+      "url": "https://en.wikipedia.org/wiki/Ophiotaurus",
+      "publish_at": "2027-01-02T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce o kuşlar alevlere yetişemeseydi Olimpos tanrılarının sonu ne olurdu?",
+      "category": "Greek mythology monsters and creatures"
     }
   ],
   "fliki_usage": {
