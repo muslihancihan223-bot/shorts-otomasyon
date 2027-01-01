@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Kiki and Bouba effect",
     "Vestibulo-ocular reflex",
     "Surtsey",
     "Lençóis Maranhenses National Park",
@@ -60,20 +59,11 @@
     "Tree of Ténéré",
     "Voynich manuscript",
     "The Great Stink",
-    "Treadmill"
+    "Treadmill",
+    "Droste effect"
   ],
-  "last_publish_at": "2027-01-03T01:00:00Z",
+  "last_publish_at": "2027-01-04T01:00:00Z",
   "uploads": [
-    {
-      "id": "eye0nNn1oy0",
-      "topic": "Kiki and Bouba effect",
-      "article": "Bouba/kiki effect",
-      "url": "https://en.wikipedia.org/wiki/Bouba/kiki_effect",
-      "publish_at": "2026-11-26T18:00:00Z",
-      "engine": "fliki",
-      "format": "story",
-      "question": "Which nonsense word feels more natural to you for a rounded shape"
-    },
     {
       "id": "g3EXnkjwEUU",
       "topic": "Vestibulo-ocular reflex",
@@ -699,6 +689,17 @@
       "format": "classic",
       "question": "How do you feel about running on a machine once used for hard labour?",
       "category": "origins of everyday objects"
+    },
+    {
+      "id": "qA8vtcIYlFU",
+      "topic": "Droste effect",
+      "article": "Droste effect",
+      "url": "https://en.wikipedia.org/wiki/Droste_effect",
+      "publish_at": "2027-01-04T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Where have you noticed this infinite picture effect in everyday life?",
+      "category": "mathematics in daily life"
     }
   ],
   "oncelikli": [],
