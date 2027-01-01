@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Chand Baori",
     "Kiki and Bouba effect",
     "Vestibulo-ocular reflex",
     "Surtsey",
@@ -60,20 +59,11 @@
     "Sun pillar",
     "Tree of Ténéré",
     "Voynich manuscript",
-    "The Great Stink"
+    "The Great Stink",
+    "Treadmill"
   ],
-  "last_publish_at": "2027-01-02T01:00:00Z",
+  "last_publish_at": "2027-01-03T01:00:00Z",
   "uploads": [
-    {
-      "id": "_KPndBJ0j1Y",
-      "topic": "Chand Baori",
-      "article": "Chand Baori",
-      "url": "https://en.wikipedia.org/wiki/Chand_Baori",
-      "publish_at": "2026-11-26T01:00:00Z",
-      "engine": "fliki",
-      "format": "mystery",
-      "question": "Would you dare to walk all the way down these thirty-five hundred steps?"
-    },
     {
       "id": "eye0nNn1oy0",
       "topic": "Kiki and Bouba effect",
@@ -698,6 +688,17 @@
       "format": "classic",
       "question": "What historical invention do you think had the biggest impact on city life?",
       "category": "music history"
+    },
+    {
+      "id": "1xV5XJQtCSE",
+      "topic": "Treadmill",
+      "article": "Treadmill",
+      "url": "https://en.wikipedia.org/wiki/Treadmill",
+      "publish_at": "2027-01-03T01:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "How do you feel about running on a machine once used for hard labour?",
+      "category": "origins of everyday objects"
     }
   ],
   "oncelikli": [],
