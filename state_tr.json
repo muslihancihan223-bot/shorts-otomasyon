@@ -1,7 +1,6 @@
 {
   "pending": null,
   "used_topics": [
-    "Lucifer",
     "Egyptian pyramids",
     "Hattusa",
     "Diogenes",
@@ -60,9 +59,10 @@
     "Catoblepas",
     "Ratatoskr",
     "Minos",
-    "Ophiotaurus"
+    "Ophiotaurus",
+    "Lamassu"
   ],
-  "last_publish_at": "2027-01-02T17:00:00Z",
+  "last_publish_at": "2027-01-03T17:00:00Z",
   "uploads": [
     {
       "id": "bm5H3fNjREE",
@@ -637,6 +637,17 @@
       "format": "classic",
       "question": "Sizce o kuşlar alevlere yetişemeseydi Olimpos tanrılarının sonu ne olurdu?",
       "category": "Greek mythology monsters and creatures"
+    },
+    {
+      "id": "3Cl7raCdk1c",
+      "topic": "Lamassu",
+      "article": "Lamassu",
+      "url": "https://en.wikipedia.org/wiki/Lamassu",
+      "publish_at": "2027-01-03T17:00:00Z",
+      "engine": "ucretsiz",
+      "format": "classic",
+      "question": "Sizce kadim insanlar bu dev koruyucuları neden hem insan hem hayvan şeklinde tasarladı?",
+      "category": "mythical creatures around the world"
     }
   ],
   "fliki_usage": {
